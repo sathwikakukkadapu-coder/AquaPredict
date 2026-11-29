@@ -1,0 +1,3334 @@
+district,is_study_district,date,daily_rainfall_mm,daily_normal_mm,departure_percentage,rainfall_category,rainfall_7d_mm,rainfall_30d_mm
+Adilabad,False,2026-08-19,5.6,6.4,0.0,N,5.6,5.6
+Adilabad,False,2026-08-20,0.3,10.2,0.0,LD,5.9,5.9
+Adilabad,False,2026-08-21,0.1,8.9,0.0,LD,6.0,6.0
+Adilabad,False,2026-08-22,0.1,9.3,0.0,LD,6.1,6.1
+Adilabad,False,2026-08-23,11.9,9.9,0.0,E,18.0,18.0
+Adilabad,False,2026-08-24,7.7,8.5,0.0,N,25.7,25.7
+Adilabad,False,2026-08-25,2.7,9.6,0.0,LD,28.4,28.4
+Adilabad,False,2026-08-26,2.2,6.5,0.0,LD,25.0,30.6
+Adilabad,False,2026-08-27,2.5,6.8,0.0,LD,27.2,33.1
+Adilabad,False,2026-08-28,0.0,6.0,0.0,NR,27.1,33.1
+Adilabad,False,2026-08-29,0.0,9.0,0.0,LD,27.0,33.1
+Adilabad,False,2026-08-30,1.7,7.1,0.0,LD,16.8,34.8
+Adilabad,False,2026-08-31,0.4,12.3,0.0,LD,9.5,35.2
+Adilabad,False,2026-09-01,0.0,7.4,0.0,NR,6.8,35.2
+Adilabad,False,2026-09-02,0.1,7.3,0.0,LD,4.7,35.3
+Adilabad,False,2026-09-03,5.3,8.8,0.0,D,7.5,40.6
+Adilabad,False,2026-09-04,0.9,6.1,0.0,LD,8.4,41.5
+Adilabad,False,2026-09-05,0.0,6.9,0.0,NR,8.4,41.5
+Adilabad,False,2026-09-06,0.0,7.2,0.0,LD,6.7,41.5
+Adilabad,False,2026-09-07,0.0,6.9,0.0,NR,6.3,41.5
+Adilabad,False,2026-09-08,0.0,8.6,0.0,NR,6.3,41.5
+Adilabad,False,2026-09-09,0.0,2.9,0.0,NR,6.2,41.5
+Adilabad,False,2026-09-10,0.2,5.3,0.0,LD,1.1,41.7
+Adilabad,False,2026-09-11,0.0,4.1,0.0,NR,0.2,41.7
+Adilabad,False,2026-09-12,8.8,4.4,0.0,LE,9.0,50.5
+Adilabad,False,2026-09-13,26.7,3.9,0.0,LE,35.7,77.2
+Adilabad,False,2026-09-14,1.8,2.7,0.0,D,37.5,79.0
+Adilabad,False,2026-09-15,1.3,5.3,0.0,LD,38.8,80.3
+Adilabad,False,2026-09-16,6.2,6.8,0.0,N,45.0,86.5
+Adilabad,False,2026-09-17,0.1,5.6,0.0,LD,44.9,86.6
+Adilabad,False,2026-09-18,4.1,6.1,0.0,D,49.0,85.1
+Adilabad,False,2026-09-19,0.0,5.3,0.0,NR,40.2,84.8
+Adilabad,False,2026-09-20,0.2,5.2,0.0,LD,13.7,84.9
+Adilabad,False,2026-09-21,8.6,6.2,0.0,E,20.5,93.4
+Adilabad,False,2026-09-22,0.1,7.9,0.0,LD,19.3,81.6
+Adilabad,False,2026-09-23,1.8,3.8,0.0,D,14.9,75.7
+Adilabad,False,2026-09-24,10.7,7.0,0.0,E,25.5,83.7
+Adilabad,False,2026-09-25,5.6,4.6,0.0,E,27.0,87.1
+Adilabad,False,2026-09-26,0.0,3.5,0.0,LD,27.0,84.6
+Adilabad,False,2026-09-27,0.0,2.4,0.0,NR,26.8,84.6
+Adilabad,False,2026-09-28,0.0,3.4,0.0,LD,18.2,84.6
+Adilabad,False,2026-09-29,0.0,1.9,0.0,NR,18.1,82.9
+Adilabad,False,2026-09-30,0.0,3.2,0.0,NR,16.3,82.5
+Adilabad,False,2026-10-01,0.0,3.3,0.0,NR,5.6,82.5
+Adilabad,False,2026-10-02,0.0,3.7,0.0,NR,0.0,82.4
+Adilabad,False,2026-10-03,0.0,6.1,0.0,NR,0.0,77.1
+Adilabad,False,2026-10-04,0.0,3.3,0.0,NR,0.0,76.2
+Adilabad,False,2026-10-05,0.0,1.7,0.0,NR,0.0,76.2
+Adilabad,False,2026-10-06,0.0,5.1,0.0,NR,0.0,76.2
+Adilabad,False,2026-10-07,0.0,4.7,0.0,NR,0.0,76.2
+Adilabad,False,2026-10-08,0.6,2.0,0.0,LD,0.6,76.8
+Adilabad,False,2026-10-09,0.0,4.5,0.0,NR,0.6,76.8
+Adilabad,False,2026-10-10,0.0,2.2,0.0,NR,0.6,76.6
+Adilabad,False,2026-10-11,0.0,1.5,0.0,NR,0.6,76.6
+Adilabad,False,2026-10-12,0.0,2.4,0.0,NR,0.6,67.8
+Adilabad,False,2026-10-13,0.0,1.3,0.0,NR,0.6,41.1
+Adilabad,False,2026-10-14,0.0,1.3,0.0,LD,0.6,39.3
+Adilabad,False,2026-10-15,0.5,1.6,0.0,LD,0.5,38.5
+Adilabad,False,2026-10-16,0.0,2.5,0.0,NR,0.5,32.3
+Adilabad,False,2026-10-17,0.0,2.5,0.0,LD,0.5,32.2
+Adilabad,False,2026-10-18,0.0,3.5,0.0,NR,0.5,28.1
+Adilabad,False,2026-10-19,0.0,4.2,0.0,NR,0.5,28.1
+Adilabad,False,2026-10-20,0.0,8.4,0.0,NR,0.5,27.9
+Adilabad,False,2026-10-21,0.0,3.5,0.0,NR,0.5,19.3
+Adilabad,False,2026-10-22,0.0,3.1,0.0,NR,0.0,19.2
+Adilabad,False,2026-10-23,0.0,4.3,0.0,NR,0.0,17.4
+Adilabad,False,2026-10-24,0.0,2.3,0.0,NR,0.0,6.7
+Adilabad,False,2026-10-25,0.0,1.7,0.0,NR,0.0,1.1
+Adilabad,False,2026-10-26,0.0,1.9,0.0,NR,0.0,1.1
+Adilabad,False,2026-10-27,0.0,1.4,0.0,NR,0.0,1.1
+Adilabad,False,2026-10-28,0.0,1.3,0.0,LD,0.0,1.1
+Adilabad,False,2026-10-29,1.2,3.0,0.0,D,1.2,2.3
+Adilabad,False,2026-10-30,0.7,2.8,0.0,LD,1.9,3.0
+Adilabad,False,2026-11-01,0.0,0.5,0.0,LD,1.9,3.0
+Adilabad,False,2026-11-02,0.0,0.5,0.0,LD,1.9,3.0
+Adilabad,False,2026-11-03,0.0,1.3,0.0,LD,1.9,3.0
+Adilabad,False,2026-11-04,1.5,0.6,0.0,LE,3.4,4.5
+Adilabad,False,2026-11-05,0.0,0.1,0.0,NR,3.4,4.5
+Adilabad,False,2026-11-06,0.0,0.0,0.0,NR,2.2,4.5
+Adilabad,False,2026-11-07,0.0,0.0,0.0,NR,1.5,4.5
+Adilabad,False,2026-11-08,0.0,0.2,0.0,NR,1.5,3.9
+Adilabad,False,2026-11-09,0.0,0.5,0.0,NR,1.5,3.9
+Adilabad,False,2026-11-10,0.0,0.4,0.0,NR,1.5,3.9
+Adilabad,False,2026-11-11,0.0,0.1,0.0,NR,0.0,3.9
+Adilabad,False,2026-11-12,0.0,1.2,0.0,LD,0.0,3.9
+Adilabad,False,2026-11-13,0.0,0.3,0.0,NR,0.0,3.9
+Adilabad,False,2026-11-14,0.0,0.5,0.0,NR,0.0,3.9
+Adilabad,False,2026-11-15,0.0,0.2,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-16,0.0,0.0,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-17,0.0,0.3,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-18,0.0,1.9,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-19,0.0,0.5,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-20,0.0,0.2,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-21,0.0,0.8,0.0,LD,0.0,3.4
+Adilabad,False,2026-11-22,0.0,0.1,0.0,D,0.0,3.4
+Adilabad,False,2026-11-23,0.0,0.1,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-24,0.0,0.1,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-25,0.0,0.3,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-26,0.0,0.2,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-27,0.0,0.1,0.0,NR,0.0,3.4
+Adilabad,False,2026-11-28,0.0,0.1,0.0,NR,0.0,3.4
+Bhadradri Kothagudem,False,2026-08-19,10.9,9.2,0.0,N,10.9,10.9
+Bhadradri Kothagudem,False,2026-08-20,4.7,12.3,0.0,LD,15.6,15.6
+Bhadradri Kothagudem,False,2026-08-21,0.5,9.0,0.0,LD,16.1,16.1
+Bhadradri Kothagudem,False,2026-08-22,0.2,8.8,0.0,LD,16.3,16.3
+Bhadradri Kothagudem,False,2026-08-23,3.5,6.8,0.0,D,19.8,19.8
+Bhadradri Kothagudem,False,2026-08-24,3.7,10.0,0.0,LD,23.5,23.5
+Bhadradri Kothagudem,False,2026-08-25,3.4,8.0,0.0,D,26.9,26.9
+Bhadradri Kothagudem,False,2026-08-26,0.7,6.6,0.0,LD,16.7,27.6
+Bhadradri Kothagudem,False,2026-08-27,1.0,7.8,0.0,LD,13.0,28.6
+Bhadradri Kothagudem,False,2026-08-28,2.3,6.4,0.0,LD,14.8,30.9
+Bhadradri Kothagudem,False,2026-08-29,0.4,8.2,0.0,LD,15.0,31.3
+Bhadradri Kothagudem,False,2026-08-30,2.7,9.8,0.0,LD,14.2,34.0
+Bhadradri Kothagudem,False,2026-08-31,1.4,7.5,0.0,LD,11.9,35.4
+Bhadradri Kothagudem,False,2026-09-01,0.3,6.4,0.0,LD,8.8,35.7
+Bhadradri Kothagudem,False,2026-09-02,0.8,6.0,0.0,LD,8.9,36.5
+Bhadradri Kothagudem,False,2026-09-03,0.4,6.0,0.0,LD,8.3,36.9
+Bhadradri Kothagudem,False,2026-09-04,0.4,8.2,0.0,LD,6.4,37.3
+Bhadradri Kothagudem,False,2026-09-05,1.5,7.8,0.0,LD,7.5,38.8
+Bhadradri Kothagudem,False,2026-09-06,0.4,6.6,0.0,LD,5.2,39.2
+Bhadradri Kothagudem,False,2026-09-07,9.9,5.3,0.0,LE,13.7,49.1
+Bhadradri Kothagudem,False,2026-09-08,3.5,5.5,0.0,D,16.9,52.6
+Bhadradri Kothagudem,False,2026-09-09,1.1,3.8,0.0,LD,17.2,53.7
+Bhadradri Kothagudem,False,2026-09-10,1.3,7.2,0.0,LD,18.1,55.0
+Bhadradri Kothagudem,False,2026-09-11,2.4,8.7,0.0,LD,20.1,57.4
+Bhadradri Kothagudem,False,2026-09-12,9.5,7.1,0.0,E,28.1,66.9
+Bhadradri Kothagudem,False,2026-09-13,45.9,6.6,0.0,LE,73.6,112.8
+Bhadradri Kothagudem,False,2026-09-14,0.7,5.0,0.0,LD,64.4,113.5
+Bhadradri Kothagudem,False,2026-09-15,7.0,4.8,0.0,E,67.9,120.5
+Bhadradri Kothagudem,False,2026-09-16,0.2,3.6,0.0,LD,67.0,120.7
+Bhadradri Kothagudem,False,2026-09-17,1.3,4.7,0.0,LD,67.0,122.0
+Bhadradri Kothagudem,False,2026-09-18,1.9,5.9,0.0,LD,66.5,113.0
+Bhadradri Kothagudem,False,2026-09-19,0.0,7.6,0.0,NR,57.0,108.3
+Bhadradri Kothagudem,False,2026-09-20,15.5,11.6,0.0,E,26.6,123.3
+Bhadradri Kothagudem,False,2026-09-21,2.3,9.9,0.0,LD,28.2,125.4
+Bhadradri Kothagudem,False,2026-09-22,0.5,5.2,0.0,LD,21.7,122.4
+Bhadradri Kothagudem,False,2026-09-23,17.4,4.8,0.0,LE,38.9,136.1
+Bhadradri Kothagudem,False,2026-09-24,36.0,6.0,0.0,LE,73.6,168.7
+Bhadradri Kothagudem,False,2026-09-25,26.2,4.0,0.0,LE,97.9,194.2
+Bhadradri Kothagudem,False,2026-09-26,1.6,5.0,0.0,LD,99.5,194.8
+Bhadradri Kothagudem,False,2026-09-27,0.0,3.7,0.0,NR,84.0,192.5
+Bhadradri Kothagudem,False,2026-09-28,0.0,3.0,0.0,NR,81.7,192.1
+Bhadradri Kothagudem,False,2026-09-29,0.0,3.1,0.0,NR,81.2,189.4
+Bhadradri Kothagudem,False,2026-09-30,0.0,5.9,0.0,NR,63.8,188.0
+Bhadradri Kothagudem,False,2026-10-01,0.0,5.3,0.0,NR,27.8,187.7
+Bhadradri Kothagudem,False,2026-10-02,0.0,6.9,0.0,NR,1.6,186.9
+Bhadradri Kothagudem,False,2026-10-03,0.0,5.0,0.0,LD,0.0,186.5
+Bhadradri Kothagudem,False,2026-10-04,0.8,4.0,0.0,LD,0.8,186.9
+Bhadradri Kothagudem,False,2026-10-05,0.0,5.8,0.0,LD,0.8,185.4
+Bhadradri Kothagudem,False,2026-10-06,0.1,4.4,0.0,LD,0.9,185.1
+Bhadradri Kothagudem,False,2026-10-07,0.9,5.1,0.0,LD,1.8,176.1
+Bhadradri Kothagudem,False,2026-10-08,0.0,2.8,0.0,NR,1.8,172.6
+Bhadradri Kothagudem,False,2026-10-09,0.0,5.3,0.0,NR,1.8,171.5
+Bhadradri Kothagudem,False,2026-10-10,0.0,2.6,0.0,NR,1.8,170.2
+Bhadradri Kothagudem,False,2026-10-11,0.0,4.3,0.0,NR,1.0,167.8
+Bhadradri Kothagudem,False,2026-10-12,0.0,2.3,0.0,NR,1.0,158.3
+Bhadradri Kothagudem,False,2026-10-13,0.0,3.2,0.0,NR,0.9,112.4
+Bhadradri Kothagudem,False,2026-10-14,0.0,3.2,0.0,NR,0.0,111.7
+Bhadradri Kothagudem,False,2026-10-15,0.0,2.2,0.0,NR,0.0,104.7
+Bhadradri Kothagudem,False,2026-10-16,0.1,1.7,0.0,LD,0.1,104.6
+Bhadradri Kothagudem,False,2026-10-17,0.4,3.4,0.0,LD,0.5,103.7
+Bhadradri Kothagudem,False,2026-10-18,2.7,2.7,0.0,N,3.2,104.5
+Bhadradri Kothagudem,False,2026-10-19,0.0,2.1,0.0,NR,3.2,104.5
+Bhadradri Kothagudem,False,2026-10-20,0.1,2.3,0.0,LD,3.3,89.1
+Bhadradri Kothagudem,False,2026-10-21,0.4,1.8,0.0,LD,3.7,87.2
+Bhadradri Kothagudem,False,2026-10-22,0.2,3.5,0.0,LD,3.9,86.9
+Bhadradri Kothagudem,False,2026-10-23,0.0,1.8,0.0,NR,3.8,69.5
+Bhadradri Kothagudem,False,2026-10-24,0.0,3.1,0.0,NR,3.4,33.5
+Bhadradri Kothagudem,False,2026-10-25,0.2,1.6,0.0,LD,0.9,7.5
+Bhadradri Kothagudem,False,2026-10-26,0.0,1.8,0.0,NR,0.9,5.9
+Bhadradri Kothagudem,False,2026-10-27,0.0,1.6,0.0,NR,0.8,5.9
+Bhadradri Kothagudem,False,2026-10-28,5.7,1.3,0.0,LE,6.1,11.6
+Bhadradri Kothagudem,False,2026-10-29,16.8,3.0,0.0,LE,22.7,28.4
+Bhadradri Kothagudem,False,2026-10-30,0.0,1.0,0.0,LD,22.7,28.4
+Bhadradri Kothagudem,False,2026-11-01,2.5,2.5,0.0,N,25.2,30.9
+Bhadradri Kothagudem,False,2026-11-02,0.4,3.0,0.0,LD,25.4,31.3
+Bhadradri Kothagudem,False,2026-11-03,2.4,6.9,0.0,LD,27.8,33.7
+Bhadradri Kothagudem,False,2026-11-04,100.7,1.7,0.0,LE,128.5,133.6
+Bhadradri Kothagudem,False,2026-11-05,41.7,2.1,0.0,LE,164.5,175.3
+Bhadradri Kothagudem,False,2026-11-06,0.2,0.4,0.0,D,147.9,175.4
+Bhadradri Kothagudem,False,2026-11-07,0.2,1.3,0.0,LD,148.1,174.7
+Bhadradri Kothagudem,False,2026-11-08,0.2,0.6,0.0,LD,145.8,174.9
+Bhadradri Kothagudem,False,2026-11-09,0.0,0.5,0.0,NR,145.4,174.9
+Bhadradri Kothagudem,False,2026-11-10,0.0,0.3,0.0,NR,143.0,174.9
+Bhadradri Kothagudem,False,2026-11-11,0.1,0.2,0.0,LD,42.4,175.0
+Bhadradri Kothagudem,False,2026-11-12,0.0,0.1,0.0,NR,0.7,175.0
+Bhadradri Kothagudem,False,2026-11-13,0.0,0.6,0.0,LD,0.5,175.0
+Bhadradri Kothagudem,False,2026-11-14,0.0,0.2,0.0,NR,0.3,175.0
+Bhadradri Kothagudem,False,2026-11-15,0.0,0.6,0.0,NR,0.1,175.0
+Bhadradri Kothagudem,False,2026-11-16,0.0,1.0,0.0,NR,0.1,174.9
+Bhadradri Kothagudem,False,2026-11-17,0.0,1.1,0.0,NR,0.1,174.5
+Bhadradri Kothagudem,False,2026-11-18,0.0,0.9,0.0,NR,0.0,171.8
+Bhadradri Kothagudem,False,2026-11-19,0.0,0.7,0.0,NR,0.0,171.8
+Bhadradri Kothagudem,False,2026-11-20,0.0,2.0,0.0,NR,0.0,171.7
+Bhadradri Kothagudem,False,2026-11-21,0.0,0.4,0.0,NR,0.0,171.3
+Bhadradri Kothagudem,False,2026-11-22,0.0,0.1,0.0,NR,0.0,171.1
+Bhadradri Kothagudem,False,2026-11-23,0.0,0.3,0.0,NR,0.0,171.1
+Bhadradri Kothagudem,False,2026-11-24,0.0,0.6,0.0,NR,0.0,171.1
+Bhadradri Kothagudem,False,2026-11-25,0.5,0.3,0.0,E,0.5,171.4
+Bhadradri Kothagudem,False,2026-11-26,0.4,0.5,0.0,N,0.9,171.8
+Bhadradri Kothagudem,False,2026-11-27,0.1,1.1,0.0,LD,1.0,171.9
+Bhadradri Kothagudem,False,2026-11-28,0.0,0.4,0.0,LD,1.0,166.2
+Hanumakonda,False,2026-08-19,5.8,4.6,0.0,E,5.8,5.8
+Hanumakonda,False,2026-08-20,1.0,10.6,0.0,LD,6.8,6.8
+Hanumakonda,False,2026-08-21,0.4,6.5,0.0,LD,7.2,7.2
+Hanumakonda,False,2026-08-22,0.2,4.2,0.0,LD,7.4,7.4
+Hanumakonda,False,2026-08-23,10.1,6.8,0.0,E,17.5,17.5
+Hanumakonda,False,2026-08-24,12.7,7.9,0.0,LE,30.2,30.2
+Hanumakonda,False,2026-08-25,0.6,5.9,0.0,LD,30.8,30.8
+Hanumakonda,False,2026-08-26,5.2,3.0,0.0,LE,30.2,36.0
+Hanumakonda,False,2026-08-27,4.2,6.9,0.0,D,33.4,40.2
+Hanumakonda,False,2026-08-28,0.3,5.3,0.0,LD,33.3,40.5
+Hanumakonda,False,2026-08-29,0.0,4.9,0.0,NR,33.1,40.5
+Hanumakonda,False,2026-08-30,10.0,6.5,0.0,E,33.0,50.5
+Hanumakonda,False,2026-08-31,1.4,7.2,0.0,LD,21.7,51.9
+Hanumakonda,False,2026-09-01,0.0,8.0,0.0,NR,21.1,51.9
+Hanumakonda,False,2026-09-02,0.8,7.6,0.0,LD,16.7,52.7
+Hanumakonda,False,2026-09-03,2.6,4.2,0.0,D,15.1,55.3
+Hanumakonda,False,2026-09-04,0.9,4.4,0.0,LD,15.7,56.2
+Hanumakonda,False,2026-09-05,0.1,7.2,0.0,LD,15.8,56.3
+Hanumakonda,False,2026-09-06,2.9,5.5,0.0,D,8.7,59.2
+Hanumakonda,False,2026-09-07,2.0,3.3,0.0,D,9.3,61.2
+Hanumakonda,False,2026-09-08,0.0,3.7,0.0,NR,9.3,61.2
+Hanumakonda,False,2026-09-09,0.0,2.5,0.0,NR,8.5,61.2
+Hanumakonda,False,2026-09-10,0.0,3.7,0.0,NR,5.9,61.2
+Hanumakonda,False,2026-09-11,0.4,4.8,0.0,LD,5.4,61.6
+Hanumakonda,False,2026-09-12,3.0,5.2,0.0,D,8.3,64.6
+Hanumakonda,False,2026-09-13,18.1,2.9,0.0,LE,23.5,82.7
+Hanumakonda,False,2026-09-14,4.5,6.6,0.0,D,26.0,87.2
+Hanumakonda,False,2026-09-15,30.2,7.0,0.0,LE,56.2,117.4
+Hanumakonda,False,2026-09-16,0.9,3.0,0.0,LD,57.1,118.3
+Hanumakonda,False,2026-09-17,0.0,7.9,0.0,NR,57.1,118.3
+Hanumakonda,False,2026-09-18,2.1,5.1,0.0,D,58.8,114.6
+Hanumakonda,False,2026-09-19,0.1,7.6,0.0,LD,55.9,113.7
+Hanumakonda,False,2026-09-20,0.9,6.0,0.0,LD,38.7,114.2
+Hanumakonda,False,2026-09-21,0.6,10.0,0.0,LD,34.8,114.6
+Hanumakonda,False,2026-09-22,0.0,5.5,0.0,NR,4.6,104.5
+Hanumakonda,False,2026-09-23,0.0,7.4,0.0,NR,3.7,91.8
+Hanumakonda,False,2026-09-24,62.1,3.7,0.0,LE,65.8,153.3
+Hanumakonda,False,2026-09-25,11.9,2.6,0.0,LE,75.6,160.0
+Hanumakonda,False,2026-09-26,4.6,4.1,0.0,N,80.1,160.4
+Hanumakonda,False,2026-09-27,0.0,1.1,0.0,NR,79.2,160.1
+Hanumakonda,False,2026-09-28,0.0,4.5,0.0,NR,78.6,160.1
+Hanumakonda,False,2026-09-29,0.0,1.3,0.0,NR,78.6,150.1
+Hanumakonda,False,2026-09-30,0.0,6.4,0.0,NR,78.6,148.7
+Hanumakonda,False,2026-10-01,0.0,3.6,0.0,NR,16.5,148.7
+Hanumakonda,False,2026-10-02,0.0,5.1,0.0,LD,4.6,147.9
+Hanumakonda,False,2026-10-03,0.0,6.1,0.0,NR,0.0,145.3
+Hanumakonda,False,2026-10-04,0.0,1.6,0.0,NR,0.0,144.4
+Hanumakonda,False,2026-10-05,0.0,1.2,0.0,NR,0.0,144.3
+Hanumakonda,False,2026-10-06,0.0,2.8,0.0,NR,0.0,141.4
+Hanumakonda,False,2026-10-07,0.0,4.2,0.0,NR,0.0,139.4
+Hanumakonda,False,2026-10-08,0.0,3.2,0.0,NR,0.0,139.4
+Hanumakonda,False,2026-10-09,0.0,3.1,0.0,NR,0.0,139.4
+Hanumakonda,False,2026-10-10,0.0,2.4,0.0,NR,0.0,139.4
+Hanumakonda,False,2026-10-11,0.0,2.8,0.0,NR,0.0,139.0
+Hanumakonda,False,2026-10-12,0.0,1.7,0.0,NR,0.0,136.0
+Hanumakonda,False,2026-10-13,0.0,2.6,0.0,NR,0.0,117.9
+Hanumakonda,False,2026-10-14,0.0,4.7,0.0,NR,0.0,113.4
+Hanumakonda,False,2026-10-15,0.0,1.1,0.0,NR,0.0,83.2
+Hanumakonda,False,2026-10-16,0.0,1.8,0.0,NR,0.0,82.3
+Hanumakonda,False,2026-10-17,0.0,4.5,0.0,NR,0.0,82.3
+Hanumakonda,False,2026-10-18,0.0,6.3,0.0,NR,0.0,80.2
+Hanumakonda,False,2026-10-19,0.0,4.1,0.0,NR,0.0,80.1
+Hanumakonda,False,2026-10-20,0.0,1.5,0.0,NR,0.0,79.2
+Hanumakonda,False,2026-10-21,0.0,3.1,0.0,NR,0.0,78.6
+Hanumakonda,False,2026-10-22,0.0,2.9,0.0,NR,0.0,78.6
+Hanumakonda,False,2026-10-23,0.0,3.1,0.0,NR,0.0,78.6
+Hanumakonda,False,2026-10-24,0.3,2.1,0.0,LD,0.3,16.8
+Hanumakonda,False,2026-10-25,0.0,3.6,0.0,NR,0.3,4.9
+Hanumakonda,False,2026-10-26,0.1,1.0,0.0,LD,0.4,0.4
+Hanumakonda,False,2026-10-27,0.0,0.9,0.0,NR,0.4,0.4
+Hanumakonda,False,2026-10-28,0.0,1.3,0.0,NR,0.4,0.4
+Hanumakonda,False,2026-10-29,1.3,3.8,0.0,LD,1.7,1.7
+Hanumakonda,False,2026-10-30,0.0,1.1,0.0,LD,1.7,1.7
+Hanumakonda,False,2026-11-01,2.7,4.1,0.0,D,4.1,4.4
+Hanumakonda,False,2026-11-02,3.9,3.5,0.0,N,8.0,8.3
+Hanumakonda,False,2026-11-03,0.0,4.5,0.0,NR,7.9,8.3
+Hanumakonda,False,2026-11-04,0.0,2.0,0.0,NR,7.9,8.3
+Hanumakonda,False,2026-11-05,0.0,0.8,0.0,NR,7.9,8.3
+Hanumakonda,False,2026-11-06,0.0,0.0,0.0,NR,6.6,8.3
+Hanumakonda,False,2026-11-07,0.2,0.1,0.0,LE,6.8,8.5
+Hanumakonda,False,2026-11-08,0.0,0.3,0.0,NR,4.1,8.5
+Hanumakonda,False,2026-11-09,0.0,0.1,0.0,NR,0.2,8.5
+Hanumakonda,False,2026-11-10,0.0,0.3,0.0,NR,0.2,8.5
+Hanumakonda,False,2026-11-11,0.0,0.0,0.0,NR,0.2,8.5
+Hanumakonda,False,2026-11-12,0.0,0.4,0.0,NR,0.2,8.5
+Hanumakonda,False,2026-11-13,0.0,0.4,0.0,NR,0.2,8.5
+Hanumakonda,False,2026-11-14,0.0,0.4,0.0,NR,0.0,8.5
+Hanumakonda,False,2026-11-15,0.0,0.4,0.0,LD,0.0,8.5
+Hanumakonda,False,2026-11-16,0.0,0.7,0.0,NR,0.0,8.5
+Hanumakonda,False,2026-11-17,0.0,0.6,0.0,NR,0.0,8.5
+Hanumakonda,False,2026-11-18,0.0,2.2,0.0,LD,0.0,8.5
+Hanumakonda,False,2026-11-19,0.0,1.1,0.0,NR,0.0,8.5
+Hanumakonda,False,2026-11-20,0.0,0.6,0.0,NR,0.0,8.5
+Hanumakonda,False,2026-11-21,0.0,1.7,0.0,NR,0.0,8.5
+Hanumakonda,False,2026-11-22,0.0,0.1,0.0,NR,0.0,8.5
+Hanumakonda,False,2026-11-23,0.0,0.0,0.0,NR,0.0,8.5
+Hanumakonda,False,2026-11-24,0.0,0.1,0.0,NR,0.0,8.2
+Hanumakonda,False,2026-11-25,0.1,0.0,0.0,LE,0.1,8.3
+Hanumakonda,False,2026-11-26,0.0,0.0,0.0,NR,0.1,8.2
+Hanumakonda,False,2026-11-27,0.0,0.2,0.0,NR,0.1,8.2
+Hanumakonda,False,2026-11-28,0.0,0.2,0.0,NR,0.1,8.2
+Hyderabad,True,2026-08-19,5.7,4.5,0.0,E,5.7,5.7
+Hyderabad,True,2026-08-20,2.4,7.3,0.0,LD,8.1,8.1
+Hyderabad,True,2026-08-21,0.0,4.1,0.0,LD,8.1,8.1
+Hyderabad,True,2026-08-22,0.2,6.3,0.0,LD,8.3,8.3
+Hyderabad,True,2026-08-23,19.1,2.7,0.0,LE,27.4,27.4
+Hyderabad,True,2026-08-24,4.5,4.8,0.0,N,31.9,31.9
+Hyderabad,True,2026-08-25,3.0,6.7,0.0,D,34.9,34.9
+Hyderabad,True,2026-08-26,4.9,8.8,0.0,D,34.1,39.8
+Hyderabad,True,2026-08-27,0.5,4.4,0.0,LD,32.2,40.3
+Hyderabad,True,2026-08-28,0.6,8.1,0.0,LD,32.8,40.9
+Hyderabad,True,2026-08-29,0.1,5.5,0.0,LD,32.7,41.0
+Hyderabad,True,2026-08-30,3.1,5.3,0.0,D,16.7,44.1
+Hyderabad,True,2026-08-31,2.8,7.0,0.0,LD,15.0,46.9
+Hyderabad,True,2026-09-01,0.0,4.8,0.0,LD,12.0,46.9
+Hyderabad,True,2026-09-02,7.7,3.0,0.0,LE,14.8,54.6
+Hyderabad,True,2026-09-03,2.5,4.0,0.0,D,16.8,57.1
+Hyderabad,True,2026-09-04,0.0,3.4,0.0,LD,16.2,57.1
+Hyderabad,True,2026-09-05,0.0,5.7,0.0,LD,16.1,57.1
+Hyderabad,True,2026-09-06,0.1,3.5,0.0,LD,13.1,57.2
+Hyderabad,True,2026-09-07,5.3,7.5,0.0,D,15.6,62.5
+Hyderabad,True,2026-09-08,0.0,2.3,0.0,LD,15.6,62.5
+Hyderabad,True,2026-09-09,0.0,6.6,0.0,LD,7.9,62.5
+Hyderabad,True,2026-09-10,0.0,5.6,0.0,LD,5.4,62.5
+Hyderabad,True,2026-09-11,0.0,6.5,0.0,LD,5.4,62.5
+Hyderabad,True,2026-09-12,1.0,7.5,0.0,LD,6.4,63.5
+Hyderabad,True,2026-09-13,14.1,5.2,0.0,LE,20.4,77.6
+Hyderabad,True,2026-09-14,33.3,5.4,0.0,LE,48.4,110.9
+Hyderabad,True,2026-09-15,0.1,3.6,0.0,LD,48.5,111.0
+Hyderabad,True,2026-09-16,0.0,6.2,0.0,NR,48.5,111.0
+Hyderabad,True,2026-09-17,0.0,7.4,0.0,NR,48.5,111.0
+Hyderabad,True,2026-09-18,0.3,3.2,0.0,LD,48.8,105.6
+Hyderabad,True,2026-09-19,0.1,5.7,0.0,LD,47.9,103.3
+Hyderabad,True,2026-09-20,4.3,3.2,0.0,E,38.1,107.6
+Hyderabad,True,2026-09-21,1.9,8.2,0.0,LD,6.7,109.3
+Hyderabad,True,2026-09-22,0.1,8.4,0.0,LD,6.7,90.3
+Hyderabad,True,2026-09-23,14.2,5.5,0.0,LE,20.9,100.0
+Hyderabad,True,2026-09-24,4.8,4.0,0.0,E,25.7,101.8
+Hyderabad,True,2026-09-25,0.0,5.9,0.0,NR,25.4,96.9
+Hyderabad,True,2026-09-26,0.0,6.2,0.0,LD,25.3,96.4
+Hyderabad,True,2026-09-27,0.2,4.8,0.0,LD,21.2,96.0
+Hyderabad,True,2026-09-28,0.0,3.8,0.0,LD,19.3,95.9
+Hyderabad,True,2026-09-29,0.0,3.4,0.0,NR,19.2,92.8
+Hyderabad,True,2026-09-30,0.0,5.0,0.0,NR,5.0,90.0
+Hyderabad,True,2026-10-01,0.0,4.5,0.0,LD,0.2,90.0
+Hyderabad,True,2026-10-02,0.0,4.1,0.0,NR,0.2,82.3
+Hyderabad,True,2026-10-03,0.0,8.3,0.0,LD,0.2,79.8
+Hyderabad,True,2026-10-04,0.0,5.4,0.0,LD,0.0,79.8
+Hyderabad,True,2026-10-05,0.0,1.9,0.0,NR,0.0,79.8
+Hyderabad,True,2026-10-06,0.0,5.6,0.0,NR,0.0,79.7
+Hyderabad,True,2026-10-07,0.0,4.2,0.0,NR,0.0,74.4
+Hyderabad,True,2026-10-08,0.0,6.7,0.0,NR,0.0,74.4
+Hyderabad,True,2026-10-09,0.1,4.3,0.0,LD,0.1,74.5
+Hyderabad,True,2026-10-10,0.0,7.4,0.0,LD,0.1,74.5
+Hyderabad,True,2026-10-11,0.0,3.0,0.0,LD,0.1,74.5
+Hyderabad,True,2026-10-12,0.0,1.7,0.0,NR,0.1,73.5
+Hyderabad,True,2026-10-13,0.0,2.6,0.0,LD,0.1,59.4
+Hyderabad,True,2026-10-14,0.1,7.2,0.0,LD,0.2,26.2
+Hyderabad,True,2026-10-15,0.0,4.4,0.0,NR,0.2,26.1
+Hyderabad,True,2026-10-16,0.4,2.0,0.0,LD,0.5,26.5
+Hyderabad,True,2026-10-17,0.3,3.2,0.0,LD,0.8,26.8
+Hyderabad,True,2026-10-18,0.0,5.8,0.0,LD,0.8,26.5
+Hyderabad,True,2026-10-19,0.1,2.1,0.0,LD,0.9,26.5
+Hyderabad,True,2026-10-20,0.0,1.3,0.0,NR,0.9,22.2
+Hyderabad,True,2026-10-21,0.1,2.8,0.0,LD,0.9,20.4
+Hyderabad,True,2026-10-22,0.1,1.4,0.0,LD,1.0,20.4
+Hyderabad,True,2026-10-23,0.1,2.2,0.0,LD,0.7,6.3
+Hyderabad,True,2026-10-24,0.0,2.3,0.0,LD,0.4,1.5
+Hyderabad,True,2026-10-25,0.0,3.7,0.0,LD,0.4,1.5
+Hyderabad,True,2026-10-26,0.0,3.0,0.0,LD,0.3,1.5
+Hyderabad,True,2026-10-27,0.1,1.0,0.0,LD,0.4,1.4
+Hyderabad,True,2026-10-28,0.1,0.4,0.0,LD,0.4,1.5
+Hyderabad,True,2026-10-29,0.0,5.6,0.0,LD,0.3,1.5
+Hyderabad,True,2026-10-30,0.1,1.1,0.0,LD,0.3,1.6
+Hyderabad,True,2026-11-01,0.0,1.3,0.0,LD,0.3,1.6
+Hyderabad,True,2026-11-02,0.0,1.5,0.0,NR,0.3,1.6
+Hyderabad,True,2026-11-03,0.2,1.2,0.0,LD,0.5,1.8
+Hyderabad,True,2026-11-04,0.3,1.6,0.0,LD,0.7,2.1
+Hyderabad,True,2026-11-05,0.0,1.3,0.0,LD,0.6,2.1
+Hyderabad,True,2026-11-06,0.0,0.3,0.0,NR,0.6,2.1
+Hyderabad,True,2026-11-07,0.2,0.5,0.0,LD,0.7,2.3
+Hyderabad,True,2026-11-08,0.0,1.5,0.0,LD,0.7,2.3
+Hyderabad,True,2026-11-09,0.0,0.5,0.0,LD,0.7,2.2
+Hyderabad,True,2026-11-10,0.1,0.2,0.0,LD,0.6,2.3
+Hyderabad,True,2026-11-11,0.0,0.1,0.0,LD,0.3,2.3
+Hyderabad,True,2026-11-12,0.0,0.2,0.0,LD,0.3,2.3
+Hyderabad,True,2026-11-13,0.0,1.1,0.0,NR,0.3,2.3
+Hyderabad,True,2026-11-14,0.1,0.6,0.0,LD,0.2,2.3
+Hyderabad,True,2026-11-15,0.0,1.8,0.0,LD,0.2,2.3
+Hyderabad,True,2026-11-16,0.0,0.1,0.0,NR,0.2,1.9
+Hyderabad,True,2026-11-17,0.0,1.7,0.0,LD,0.1,1.6
+Hyderabad,True,2026-11-18,0.0,2.7,0.0,LD,0.1,1.6
+Hyderabad,True,2026-11-19,0.0,1.5,0.0,NR,0.1,1.5
+Hyderabad,True,2026-11-20,0.1,0.2,0.0,D,0.2,1.6
+Hyderabad,True,2026-11-21,0.1,0.0,0.0,LE,0.2,1.6
+Hyderabad,True,2026-11-22,0.0,0.1,0.0,LD,0.2,1.5
+Hyderabad,True,2026-11-23,0.3,0.2,0.0,LE,0.5,1.7
+Hyderabad,True,2026-11-24,0.0,1.4,0.0,LD,0.5,1.7
+Hyderabad,True,2026-11-25,0.1,0.3,0.0,LD,0.6,1.8
+Hyderabad,True,2026-11-26,0.1,0.2,0.0,LD,0.7,1.9
+Hyderabad,True,2026-11-27,10.3,0.1,10225.0,LE,10.9,12.1
+Hyderabad,True,2026-11-28,0.5,0.2,0.0,LE,11.3,12.5
+Jagitial,False,2026-08-19,16.0,4.8,0.0,LE,16.0,16.0
+Jagitial,False,2026-08-20,1.4,10.6,0.0,LD,17.4,17.4
+Jagitial,False,2026-08-21,0.3,8.2,0.0,LD,17.7,17.7
+Jagitial,False,2026-08-22,1.4,9.7,0.0,LD,19.1,19.1
+Jagitial,False,2026-08-23,5.7,9.4,0.0,D,24.8,24.8
+Jagitial,False,2026-08-24,14.1,7.6,0.0,LE,38.9,38.9
+Jagitial,False,2026-08-25,3.7,6.2,0.0,D,42.6,42.6
+Jagitial,False,2026-08-26,0.3,6.0,0.0,LD,26.9,42.9
+Jagitial,False,2026-08-27,6.0,6.5,0.0,N,31.5,48.9
+Jagitial,False,2026-08-28,0.0,6.5,0.0,NR,31.2,48.9
+Jagitial,False,2026-08-29,0.1,5.6,0.0,LD,29.9,49.0
+Jagitial,False,2026-08-30,7.3,9.5,0.0,D,31.5,56.3
+Jagitial,False,2026-08-31,2.5,10.4,0.0,LD,19.9,58.8
+Jagitial,False,2026-09-01,0.0,5.4,0.0,NR,16.2,58.8
+Jagitial,False,2026-09-02,0.2,7.0,0.0,LD,16.1,59.0
+Jagitial,False,2026-09-03,1.1,5.8,0.0,LD,11.2,60.1
+Jagitial,False,2026-09-04,0.9,5.8,0.0,LD,12.1,61.0
+Jagitial,False,2026-09-05,0.9,4.3,0.0,LD,12.9,61.9
+Jagitial,False,2026-09-06,0.0,5.9,0.0,LD,5.6,61.9
+Jagitial,False,2026-09-07,0.0,7.6,0.0,LD,3.1,61.9
+Jagitial,False,2026-09-08,0.0,8.9,0.0,NR,3.1,61.9
+Jagitial,False,2026-09-09,0.1,2.2,0.0,LD,3.0,62.0
+Jagitial,False,2026-09-10,0.5,6.5,0.0,LD,2.4,62.5
+Jagitial,False,2026-09-11,1.0,5.2,0.0,LD,2.5,63.5
+Jagitial,False,2026-09-12,10.5,4.9,0.0,LE,12.1,74.0
+Jagitial,False,2026-09-13,10.8,4.0,0.0,LE,22.9,84.8
+Jagitial,False,2026-09-14,6.7,1.8,0.0,LE,29.6,91.5
+Jagitial,False,2026-09-15,4.9,9.2,0.0,D,34.5,96.4
+Jagitial,False,2026-09-16,0.1,5.3,0.0,LD,34.5,96.5
+Jagitial,False,2026-09-17,2.3,9.0,0.0,LD,36.3,98.8
+Jagitial,False,2026-09-18,5.0,6.7,0.0,D,40.3,87.8
+Jagitial,False,2026-09-19,0.0,8.7,0.0,NR,29.8,86.4
+Jagitial,False,2026-09-20,13.1,5.5,0.0,LE,32.1,99.2
+Jagitial,False,2026-09-21,12.6,8.4,0.0,E,38.0,110.4
+Jagitial,False,2026-09-22,4.3,4.7,0.0,N,37.4,109.0
+Jagitial,False,2026-09-23,5.2,6.7,0.0,D,42.5,100.1
+Jagitial,False,2026-09-24,45.2,2.1,0.0,LE,85.4,141.6
+Jagitial,False,2026-09-25,7.1,5.3,0.0,E,87.5,148.4
+Jagitial,False,2026-09-26,0.7,3.3,0.0,LD,88.2,143.1
+Jagitial,False,2026-09-27,0.0,4.7,0.0,LD,75.1,143.1
+Jagitial,False,2026-09-28,0.0,2.4,0.0,NR,62.5,143.0
+Jagitial,False,2026-09-29,0.0,2.3,0.0,LD,58.2,135.7
+Jagitial,False,2026-09-30,0.0,6.6,0.0,NR,53.0,133.2
+Jagitial,False,2026-10-01,0.0,4.3,0.0,NR,7.8,133.2
+Jagitial,False,2026-10-02,0.0,5.1,0.0,NR,0.7,133.0
+Jagitial,False,2026-10-03,0.0,4.0,0.0,NR,0.0,131.9
+Jagitial,False,2026-10-04,0.0,1.9,0.0,NR,0.0,131.0
+Jagitial,False,2026-10-05,0.0,2.4,0.0,NR,0.0,130.1
+Jagitial,False,2026-10-06,0.0,4.3,0.0,NR,0.0,130.1
+Jagitial,False,2026-10-07,0.0,6.7,0.0,NR,0.0,130.1
+Jagitial,False,2026-10-08,0.0,3.3,0.0,LD,0.0,130.1
+Jagitial,False,2026-10-09,0.0,3.2,0.0,LD,0.0,130.0
+Jagitial,False,2026-10-10,0.0,3.5,0.0,NR,0.0,129.5
+Jagitial,False,2026-10-11,0.0,1.8,0.0,NR,0.0,128.5
+Jagitial,False,2026-10-12,0.0,2.3,0.0,NR,0.0,118.0
+Jagitial,False,2026-10-13,0.0,2.2,0.0,NR,0.0,107.2
+Jagitial,False,2026-10-14,0.0,2.4,0.0,NR,0.0,100.5
+Jagitial,False,2026-10-15,0.0,0.9,0.0,NR,0.0,95.6
+Jagitial,False,2026-10-16,0.0,2.4,0.0,NR,0.0,95.5
+Jagitial,False,2026-10-17,0.0,6.2,0.0,NR,0.0,93.2
+Jagitial,False,2026-10-18,0.0,4.5,0.0,NR,0.0,88.2
+Jagitial,False,2026-10-19,0.0,2.9,0.0,NR,0.0,88.2
+Jagitial,False,2026-10-20,0.0,1.6,0.0,NR,0.0,75.1
+Jagitial,False,2026-10-21,0.0,3.5,0.0,NR,0.0,62.5
+Jagitial,False,2026-10-22,0.0,2.4,0.0,NR,0.0,58.2
+Jagitial,False,2026-10-23,0.0,5.1,0.0,NR,0.0,53.0
+Jagitial,False,2026-10-24,0.0,1.0,0.0,NR,0.0,7.8
+Jagitial,False,2026-10-25,0.0,1.7,0.0,NR,0.0,0.7
+Jagitial,False,2026-10-26,0.0,1.1,0.0,NR,0.0,0.0
+Jagitial,False,2026-10-27,0.0,1.3,0.0,NR,0.0,0.0
+Jagitial,False,2026-10-28,0.0,1.4,0.0,NR,0.0,0.0
+Jagitial,False,2026-10-29,0.3,1.4,0.0,LD,0.3,0.3
+Jagitial,False,2026-10-30,0.1,1.1,0.0,LD,0.4,0.4
+Jagitial,False,2026-11-01,0.0,3.8,0.0,NR,0.4,0.4
+Jagitial,False,2026-11-02,0.0,0.8,0.0,NR,0.4,0.4
+Jagitial,False,2026-11-03,0.3,2.4,0.0,LD,0.7,0.7
+Jagitial,False,2026-11-04,3.0,0.7,0.0,LE,3.7,3.7
+Jagitial,False,2026-11-05,0.0,0.1,0.0,NR,3.7,3.7
+Jagitial,False,2026-11-06,0.3,0.1,0.0,LE,3.7,4.0
+Jagitial,False,2026-11-07,0.0,0.0,0.0,NR,3.6,4.0
+Jagitial,False,2026-11-08,0.0,0.3,0.0,LD,3.6,4.0
+Jagitial,False,2026-11-09,0.0,0.5,0.0,NR,3.6,4.0
+Jagitial,False,2026-11-10,0.0,1.1,0.0,NR,3.3,4.0
+Jagitial,False,2026-11-11,0.0,0.0,0.0,NR,0.3,4.0
+Jagitial,False,2026-11-12,0.0,1.5,0.0,NR,0.3,4.0
+Jagitial,False,2026-11-13,0.0,0.4,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-14,0.0,0.5,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-15,0.0,0.2,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-16,0.0,0.6,0.0,LD,0.0,4.0
+Jagitial,False,2026-11-17,0.0,0.6,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-18,0.0,2.2,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-19,0.0,0.3,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-20,0.0,0.4,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-21,0.0,0.3,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-22,0.0,0.3,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-23,0.0,0.8,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-24,0.0,0.2,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-25,0.0,0.1,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-26,0.0,0.1,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-27,0.0,0.1,0.0,NR,0.0,4.0
+Jagitial,False,2026-11-28,0.0,0.1,0.0,NR,0.0,4.0
+Jangaon,False,2026-08-19,2.1,4.9,0.0,D,2.1,2.1
+Jangaon,False,2026-08-20,1.8,7.3,0.0,LD,3.9,3.9
+Jangaon,False,2026-08-21,0.5,4.7,0.0,LD,4.4,4.4
+Jangaon,False,2026-08-22,2.0,6.0,0.0,LD,6.4,6.4
+Jangaon,False,2026-08-23,3.6,7.3,0.0,D,10.0,10.0
+Jangaon,False,2026-08-24,12.4,7.2,0.0,LE,22.4,22.4
+Jangaon,False,2026-08-25,13.2,4.4,0.0,LE,35.6,35.6
+Jangaon,False,2026-08-26,1.5,4.7,0.0,LD,35.0,37.1
+Jangaon,False,2026-08-27,1.8,6.7,0.0,LD,35.0,38.9
+Jangaon,False,2026-08-28,0.1,4.3,0.0,LD,34.6,39.0
+Jangaon,False,2026-08-29,0.0,6.5,0.0,NR,32.6,39.0
+Jangaon,False,2026-08-30,0.1,4.8,0.0,LD,29.1,39.1
+Jangaon,False,2026-08-31,0.5,7.5,0.0,LD,17.2,39.6
+Jangaon,False,2026-09-01,0.0,5.3,0.0,NR,4.0,39.6
+Jangaon,False,2026-09-02,0.2,5.2,0.0,LD,2.7,39.8
+Jangaon,False,2026-09-03,0.7,5.6,0.0,LD,1.6,40.5
+Jangaon,False,2026-09-04,0.0,5.8,0.0,LD,1.5,40.5
+Jangaon,False,2026-09-05,0.0,4.0,0.0,NR,1.5,40.5
+Jangaon,False,2026-09-06,4.5,4.2,0.0,N,5.9,45.0
+Jangaon,False,2026-09-07,7.5,5.0,0.0,E,12.9,52.5
+Jangaon,False,2026-09-08,1.7,3.4,0.0,D,14.6,54.2
+Jangaon,False,2026-09-09,0.1,3.0,0.0,LD,14.5,54.3
+Jangaon,False,2026-09-10,0.2,4.1,0.0,LD,14.0,54.5
+Jangaon,False,2026-09-11,2.2,5.4,0.0,LD,16.2,56.7
+Jangaon,False,2026-09-12,5.1,4.9,0.0,N,21.3,61.8
+Jangaon,False,2026-09-13,39.0,3.2,0.0,LE,55.8,100.8
+Jangaon,False,2026-09-14,15.1,4.0,0.0,LE,63.4,115.9
+Jangaon,False,2026-09-15,23.6,5.5,0.0,LE,85.3,139.5
+Jangaon,False,2026-09-16,0.0,4.4,0.0,NR,85.2,139.5
+Jangaon,False,2026-09-17,0.0,7.4,0.0,NR,85.0,139.5
+Jangaon,False,2026-09-18,9.4,6.6,0.0,E,92.2,146.8
+Jangaon,False,2026-09-19,1.0,5.5,0.0,LD,88.1,146.0
+Jangaon,False,2026-09-20,3.8,7.7,0.0,D,52.9,149.3
+Jangaon,False,2026-09-21,1.9,13.0,0.0,LD,39.7,149.2
+Jangaon,False,2026-09-22,0.1,4.6,0.0,LD,16.2,145.7
+Jangaon,False,2026-09-23,5.5,6.6,0.0,N,21.7,138.8
+Jangaon,False,2026-09-24,68.4,3.6,0.0,LE,90.1,194.0
+Jangaon,False,2026-09-25,8.7,4.9,0.0,LE,89.4,201.2
+Jangaon,False,2026-09-26,0.0,5.1,0.0,LD,88.4,199.4
+Jangaon,False,2026-09-27,0.0,2.5,0.0,NR,84.6,199.3
+Jangaon,False,2026-09-28,0.0,5.6,0.0,LD,82.7,199.3
+Jangaon,False,2026-09-29,0.0,2.0,0.0,LD,82.6,199.2
+Jangaon,False,2026-09-30,0.0,6.4,0.0,LD,77.1,198.7
+Jangaon,False,2026-10-01,0.0,6.0,0.0,LD,8.7,198.7
+Jangaon,False,2026-10-02,0.0,7.8,0.0,NR,0.0,198.5
+Jangaon,False,2026-10-03,0.0,6.7,0.0,LD,0.0,197.8
+Jangaon,False,2026-10-04,0.0,2.5,0.0,LD,0.0,197.8
+Jangaon,False,2026-10-05,0.0,2.0,0.0,LD,0.0,197.8
+Jangaon,False,2026-10-06,0.0,4.5,0.0,NR,0.0,193.3
+Jangaon,False,2026-10-07,0.0,2.3,0.0,NR,0.0,185.8
+Jangaon,False,2026-10-08,0.0,3.9,0.0,NR,0.0,184.1
+Jangaon,False,2026-10-09,0.0,2.3,0.0,NR,0.0,184.0
+Jangaon,False,2026-10-10,0.1,2.4,0.0,LD,0.1,183.9
+Jangaon,False,2026-10-11,0.1,2.9,0.0,LD,0.2,181.8
+Jangaon,False,2026-10-12,0.0,3.9,0.0,NR,0.2,176.7
+Jangaon,False,2026-10-13,0.0,2.8,0.0,LD,0.2,137.7
+Jangaon,False,2026-10-14,0.0,5.7,0.0,NR,0.2,122.6
+Jangaon,False,2026-10-15,0.0,1.6,0.0,NR,0.2,99.0
+Jangaon,False,2026-10-16,0.0,1.9,0.0,NR,0.2,99.0
+Jangaon,False,2026-10-17,0.0,2.9,0.0,LD,0.1,99.0
+Jangaon,False,2026-10-18,0.7,4.6,0.0,LD,0.7,90.3
+Jangaon,False,2026-10-19,0.0,4.0,0.0,NR,0.7,89.3
+Jangaon,False,2026-10-20,0.0,2.0,0.0,NR,0.7,85.5
+Jangaon,False,2026-10-21,0.0,1.9,0.0,NR,0.7,83.6
+Jangaon,False,2026-10-22,0.0,1.4,0.0,NR,0.7,83.5
+Jangaon,False,2026-10-23,0.0,2.0,0.0,NR,0.7,78.0
+Jangaon,False,2026-10-24,0.0,3.4,0.0,NR,0.7,9.6
+Jangaon,False,2026-10-25,0.0,1.5,0.0,LD,0.0,0.9
+Jangaon,False,2026-10-26,0.0,1.5,0.0,NR,0.0,0.9
+Jangaon,False,2026-10-27,0.0,2.3,0.0,NR,0.0,0.9
+Jangaon,False,2026-10-28,0.0,2.2,0.0,LD,0.0,0.9
+Jangaon,False,2026-10-29,0.1,3.3,0.0,LD,0.1,1.0
+Jangaon,False,2026-10-30,0.0,0.9,0.0,NR,0.1,1.0
+Jangaon,False,2026-11-01,5.2,1.3,0.0,LE,5.3,6.2
+Jangaon,False,2026-11-02,0.9,2.8,0.0,LD,6.2,7.1
+Jangaon,False,2026-11-03,0.1,2.5,0.0,LD,6.3,7.2
+Jangaon,False,2026-11-04,0.0,2.0,0.0,LD,6.3,7.2
+Jangaon,False,2026-11-05,0.1,1.2,0.0,LD,6.4,7.3
+Jangaon,False,2026-11-06,0.0,0.3,0.0,NR,6.3,7.3
+Jangaon,False,2026-11-07,0.6,0.6,0.0,N,6.9,7.9
+Jangaon,False,2026-11-08,0.0,1.7,0.0,NR,1.7,7.9
+Jangaon,False,2026-11-09,0.0,1.1,0.0,LD,0.8,7.9
+Jangaon,False,2026-11-10,0.0,0.3,0.0,NR,0.7,7.8
+Jangaon,False,2026-11-11,0.0,0.0,0.0,LE,0.7,7.7
+Jangaon,False,2026-11-12,0.1,0.0,0.0,LE,0.7,7.8
+Jangaon,False,2026-11-13,0.0,0.4,0.0,LD,0.7,7.8
+Jangaon,False,2026-11-14,0.0,0.1,0.0,LD,0.1,7.8
+Jangaon,False,2026-11-15,0.0,0.2,0.0,NR,0.1,7.8
+Jangaon,False,2026-11-16,0.0,0.3,0.0,NR,0.1,7.8
+Jangaon,False,2026-11-17,0.0,0.6,0.0,LD,0.1,7.8
+Jangaon,False,2026-11-18,0.0,2.0,0.0,NR,0.1,7.1
+Jangaon,False,2026-11-19,0.0,0.4,0.0,NR,0.0,7.1
+Jangaon,False,2026-11-20,0.0,0.8,0.0,NR,0.0,7.1
+Jangaon,False,2026-11-21,0.0,0.0,0.0,NR,0.0,7.1
+Jangaon,False,2026-11-22,0.0,0.1,0.0,NR,0.0,7.1
+Jangaon,False,2026-11-23,0.0,0.2,0.0,LD,0.0,7.1
+Jangaon,False,2026-11-24,0.1,0.8,0.0,LD,0.1,7.2
+Jangaon,False,2026-11-25,1.2,0.0,11860.0,LE,1.3,8.4
+Jangaon,False,2026-11-26,0.1,0.1,0.0,E,1.4,8.5
+Jangaon,False,2026-11-27,2.9,0.2,0.0,LE,4.3,11.4
+Jangaon,False,2026-11-28,0.3,0.3,0.0,N,4.6,11.7
+Jayashankar Bhupalapally,False,2026-08-19,7.9,11.9,0.0,D,7.9,7.9
+Jayashankar Bhupalapally,False,2026-08-20,0.4,15.2,0.0,LD,8.3,8.3
+Jayashankar Bhupalapally,False,2026-08-21,0.0,11.7,0.0,LD,8.3,8.3
+Jayashankar Bhupalapally,False,2026-08-22,0.4,11.0,0.0,LD,8.7,8.7
+Jayashankar Bhupalapally,False,2026-08-23,6.0,9.8,0.0,D,14.7,14.7
+Jayashankar Bhupalapally,False,2026-08-24,16.0,11.1,0.0,E,30.7,30.7
+Jayashankar Bhupalapally,False,2026-08-25,9.2,8.1,0.0,N,39.9,39.9
+Jayashankar Bhupalapally,False,2026-08-26,0.7,6.1,0.0,LD,32.7,40.6
+Jayashankar Bhupalapally,False,2026-08-27,2.1,13.9,0.0,LD,34.4,42.7
+Jayashankar Bhupalapally,False,2026-08-28,2.2,10.8,0.0,LD,36.6,44.9
+Jayashankar Bhupalapally,False,2026-08-29,1.7,12.6,0.0,LD,37.9,46.6
+Jayashankar Bhupalapally,False,2026-08-30,8.6,7.8,0.0,N,40.5,55.2
+Jayashankar Bhupalapally,False,2026-08-31,1.9,9.8,0.0,LD,26.4,57.1
+Jayashankar Bhupalapally,False,2026-09-01,0.2,9.2,0.0,LD,17.4,57.3
+Jayashankar Bhupalapally,False,2026-09-02,0.1,7.2,0.0,LD,16.8,57.4
+Jayashankar Bhupalapally,False,2026-09-03,1.4,4.8,0.0,LD,16.1,58.8
+Jayashankar Bhupalapally,False,2026-09-04,9.6,6.5,0.0,E,23.5,68.4
+Jayashankar Bhupalapally,False,2026-09-05,0.2,7.0,0.0,LD,22.0,68.6
+Jayashankar Bhupalapally,False,2026-09-06,1.7,10.4,0.0,LD,15.1,70.3
+Jayashankar Bhupalapally,False,2026-09-07,7.0,9.1,0.0,D,20.2,77.3
+Jayashankar Bhupalapally,False,2026-09-08,0.7,7.0,0.0,LD,20.7,78.0
+Jayashankar Bhupalapally,False,2026-09-09,0.7,2.3,0.0,LD,21.3,78.7
+Jayashankar Bhupalapally,False,2026-09-10,1.4,7.8,0.0,LD,21.3,80.1
+Jayashankar Bhupalapally,False,2026-09-11,0.4,3.6,0.0,LD,12.1,80.5
+Jayashankar Bhupalapally,False,2026-09-12,18.5,6.1,0.0,LE,30.4,99.0
+Jayashankar Bhupalapally,False,2026-09-13,22.0,4.7,0.0,LE,50.7,121.0
+Jayashankar Bhupalapally,False,2026-09-14,3.6,6.8,0.0,D,47.3,124.6
+Jayashankar Bhupalapally,False,2026-09-15,7.5,4.7,0.0,LE,54.1,132.1
+Jayashankar Bhupalapally,False,2026-09-16,0.0,4.9,0.0,NR,53.4,132.1
+Jayashankar Bhupalapally,False,2026-09-17,0.0,3.9,0.0,LD,52.0,132.1
+Jayashankar Bhupalapally,False,2026-09-18,1.3,5.5,0.0,LD,52.9,125.5
+Jayashankar Bhupalapally,False,2026-09-19,0.3,10.5,0.0,LD,34.7,125.4
+Jayashankar Bhupalapally,False,2026-09-20,4.4,6.5,0.0,D,17.1,129.8
+Jayashankar Bhupalapally,False,2026-09-21,0.0,9.1,0.0,NR,13.5,129.4
+Jayashankar Bhupalapally,False,2026-09-22,0.0,6.9,0.0,NR,6.0,123.4
+Jayashankar Bhupalapally,False,2026-09-23,0.3,5.3,0.0,LD,6.3,107.7
+Jayashankar Bhupalapally,False,2026-09-24,36.9,2.3,0.0,LE,43.2,135.4
+Jayashankar Bhupalapally,False,2026-09-25,8.0,5.2,0.0,E,49.9,142.7
+Jayashankar Bhupalapally,False,2026-09-26,18.8,2.6,0.0,LE,68.4,159.4
+Jayashankar Bhupalapally,False,2026-09-27,0.4,1.7,0.0,LD,64.4,157.6
+Jayashankar Bhupalapally,False,2026-09-28,0.0,2.6,0.0,NR,64.4,155.9
+Jayashankar Bhupalapally,False,2026-09-29,0.0,2.0,0.0,NR,64.4,147.3
+Jayashankar Bhupalapally,False,2026-09-30,0.0,6.4,0.0,NR,64.1,145.4
+Jayashankar Bhupalapally,False,2026-10-01,0.0,2.5,0.0,NR,27.2,145.2
+Jayashankar Bhupalapally,False,2026-10-02,0.0,5.5,0.0,NR,19.2,145.1
+Jayashankar Bhupalapally,False,2026-10-03,0.1,3.9,0.0,LD,0.5,143.8
+Jayashankar Bhupalapally,False,2026-10-04,0.0,3.0,0.0,NR,0.1,134.2
+Jayashankar Bhupalapally,False,2026-10-05,0.0,1.4,0.0,NR,0.1,134.0
+Jayashankar Bhupalapally,False,2026-10-06,0.0,3.6,0.0,NR,0.1,132.3
+Jayashankar Bhupalapally,False,2026-10-07,0.0,5.4,0.0,NR,0.1,125.3
+Jayashankar Bhupalapally,False,2026-10-08,0.0,5.2,0.0,NR,0.1,124.6
+Jayashankar Bhupalapally,False,2026-10-09,0.0,2.3,0.0,NR,0.1,123.9
+Jayashankar Bhupalapally,False,2026-10-10,0.0,2.4,0.0,NR,0.0,122.5
+Jayashankar Bhupalapally,False,2026-10-11,0.0,5.6,0.0,NR,0.0,122.1
+Jayashankar Bhupalapally,False,2026-10-12,0.0,2.1,0.0,NR,0.0,103.6
+Jayashankar Bhupalapally,False,2026-10-13,0.0,1.1,0.0,NR,0.0,81.6
+Jayashankar Bhupalapally,False,2026-10-14,0.0,2.6,0.0,NR,0.0,78.0
+Jayashankar Bhupalapally,False,2026-10-15,0.0,1.3,0.0,NR,0.0,70.5
+Jayashankar Bhupalapally,False,2026-10-16,0.0,2.8,0.0,LD,0.0,70.5
+Jayashankar Bhupalapally,False,2026-10-17,0.0,7.4,0.0,NR,0.0,70.5
+Jayashankar Bhupalapally,False,2026-10-18,0.0,2.7,0.0,NR,0.0,69.2
+Jayashankar Bhupalapally,False,2026-10-19,0.1,3.0,0.0,LD,0.1,69.0
+Jayashankar Bhupalapally,False,2026-10-20,0.0,3.9,0.0,NR,0.1,64.6
+Jayashankar Bhupalapally,False,2026-10-21,0.0,0.9,0.0,NR,0.1,64.6
+Jayashankar Bhupalapally,False,2026-10-22,0.0,2.9,0.0,NR,0.1,64.6
+Jayashankar Bhupalapally,False,2026-10-23,0.0,2.9,0.0,NR,0.1,64.3
+Jayashankar Bhupalapally,False,2026-10-24,0.0,2.0,0.0,NR,0.1,27.4
+Jayashankar Bhupalapally,False,2026-10-25,0.0,0.5,0.0,NR,0.1,19.4
+Jayashankar Bhupalapally,False,2026-10-26,0.0,0.3,0.0,NR,0.0,0.6
+Jayashankar Bhupalapally,False,2026-10-27,0.0,0.2,0.0,NR,0.0,0.2
+Jayashankar Bhupalapally,False,2026-10-28,0.0,0.1,0.0,NR,0.0,0.2
+Jayashankar Bhupalapally,False,2026-10-29,3.2,1.7,0.0,LE,3.2,3.4
+Jayashankar Bhupalapally,False,2026-10-30,0.9,0.5,0.0,LE,4.1,4.3
+Jayashankar Bhupalapally,False,2026-11-01,0.0,1.9,0.0,LD,4.1,4.3
+Jayashankar Bhupalapally,False,2026-11-02,0.0,2.0,0.0,NR,4.1,4.3
+Jayashankar Bhupalapally,False,2026-11-03,0.1,5.3,0.0,LD,4.2,4.3
+Jayashankar Bhupalapally,False,2026-11-04,0.0,1.1,0.0,NR,4.2,4.3
+Jayashankar Bhupalapally,False,2026-11-05,0.0,0.5,0.0,NR,4.2,4.3
+Jayashankar Bhupalapally,False,2026-11-06,0.0,0.3,0.0,NR,1.0,4.3
+Jayashankar Bhupalapally,False,2026-11-07,0.0,0.0,0.0,NR,0.1,4.3
+Jayashankar Bhupalapally,False,2026-11-08,0.0,0.1,0.0,NR,0.1,4.3
+Jayashankar Bhupalapally,False,2026-11-09,0.0,0.4,0.0,NR,0.1,4.3
+Jayashankar Bhupalapally,False,2026-11-10,0.0,0.1,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-11,0.0,0.0,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-12,0.0,0.7,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-13,0.0,0.1,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-14,0.0,0.0,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-15,0.0,0.4,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-16,0.0,0.2,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-17,0.0,0.6,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-18,0.0,3.2,0.0,NR,0.0,4.3
+Jayashankar Bhupalapally,False,2026-11-19,0.0,1.2,0.0,LD,0.0,4.2
+Jayashankar Bhupalapally,False,2026-11-20,0.0,0.7,0.0,NR,0.0,4.2
+Jayashankar Bhupalapally,False,2026-11-21,0.0,0.2,0.0,NR,0.0,4.2
+Jayashankar Bhupalapally,False,2026-11-22,0.0,0.0,0.0,NR,0.0,4.2
+Jayashankar Bhupalapally,False,2026-11-23,0.0,0.1,0.0,NR,0.0,4.2
+Jayashankar Bhupalapally,False,2026-11-24,0.1,0.0,0.0,LE,0.1,4.3
+Jayashankar Bhupalapally,False,2026-11-25,0.0,0.0,0.0,NR,0.1,4.3
+Jayashankar Bhupalapally,False,2026-11-26,0.0,0.0,0.0,NR,0.1,4.3
+Jayashankar Bhupalapally,False,2026-11-27,0.0,0.0,0.0,NR,0.1,4.3
+Jayashankar Bhupalapally,False,2026-11-28,0.0,0.1,0.0,NR,0.1,4.3
+Jogulamba Gadwal,False,2026-08-19,6.9,2.8,0.0,LE,6.9,6.9
+Jogulamba Gadwal,False,2026-08-20,1.9,5.3,0.0,LD,8.8,8.8
+Jogulamba Gadwal,False,2026-08-21,0.0,3.5,0.0,NR,8.8,8.8
+Jogulamba Gadwal,False,2026-08-22,0.1,5.2,0.0,LD,8.9,8.9
+Jogulamba Gadwal,False,2026-08-23,2.3,2.3,0.0,N,11.2,11.2
+Jogulamba Gadwal,False,2026-08-24,1.0,2.7,0.0,LD,12.2,12.2
+Jogulamba Gadwal,False,2026-08-25,0.0,5.8,0.0,NR,12.2,12.2
+Jogulamba Gadwal,False,2026-08-26,0.5,6.0,0.0,LD,5.8,12.7
+Jogulamba Gadwal,False,2026-08-27,0.6,5.9,0.0,LD,4.5,13.3
+Jogulamba Gadwal,False,2026-08-28,0.0,3.6,0.0,NR,4.5,13.3
+Jogulamba Gadwal,False,2026-08-29,0.0,4.1,0.0,LD,4.4,13.3
+Jogulamba Gadwal,False,2026-08-30,0.6,4.3,0.0,LD,2.7,13.9
+Jogulamba Gadwal,False,2026-08-31,0.0,3.8,0.0,NR,1.7,13.9
+Jogulamba Gadwal,False,2026-09-01,0.0,3.9,0.0,NR,1.7,13.9
+Jogulamba Gadwal,False,2026-09-02,0.0,3.8,0.0,NR,1.2,13.9
+Jogulamba Gadwal,False,2026-09-03,5.5,6.2,0.0,N,6.1,19.4
+Jogulamba Gadwal,False,2026-09-04,0.5,4.2,0.0,LD,6.6,19.9
+Jogulamba Gadwal,False,2026-09-05,0.0,2.8,0.0,NR,6.6,19.9
+Jogulamba Gadwal,False,2026-09-06,0.0,2.0,0.0,NR,6.0,19.9
+Jogulamba Gadwal,False,2026-09-07,0.0,3.4,0.0,NR,6.0,19.9
+Jogulamba Gadwal,False,2026-09-08,1.3,3.6,0.0,LD,7.3,21.2
+Jogulamba Gadwal,False,2026-09-09,2.8,2.2,0.0,E,10.1,24.0
+Jogulamba Gadwal,False,2026-09-10,0.2,3.4,0.0,LD,4.8,24.2
+Jogulamba Gadwal,False,2026-09-11,0.0,2.7,0.0,NR,4.3,24.2
+Jogulamba Gadwal,False,2026-09-12,0.0,3.7,0.0,NR,4.3,24.2
+Jogulamba Gadwal,False,2026-09-13,0.0,3.3,0.0,NR,4.3,24.2
+Jogulamba Gadwal,False,2026-09-14,0.0,2.8,0.0,NR,4.3,24.2
+Jogulamba Gadwal,False,2026-09-15,0.0,6.7,0.0,NR,3.0,24.2
+Jogulamba Gadwal,False,2026-09-16,0.0,5.8,0.0,NR,0.2,24.2
+Jogulamba Gadwal,False,2026-09-17,0.0,6.4,0.0,NR,0.0,24.2
+Jogulamba Gadwal,False,2026-09-18,1.0,3.7,0.0,LD,1.0,18.3
+Jogulamba Gadwal,False,2026-09-19,0.2,4.7,0.0,LD,1.2,16.6
+Jogulamba Gadwal,False,2026-09-20,7.4,4.0,0.0,LE,8.6,24.0
+Jogulamba Gadwal,False,2026-09-21,2.4,5.1,0.0,D,11.0,26.3
+Jogulamba Gadwal,False,2026-09-22,9.9,4.9,0.0,LE,20.9,33.9
+Jogulamba Gadwal,False,2026-09-23,2.9,2.6,0.0,N,23.8,35.8
+Jogulamba Gadwal,False,2026-09-24,15.1,3.2,0.0,LE,38.9,50.9
+Jogulamba Gadwal,False,2026-09-25,0.0,3.1,0.0,NR,37.9,50.4
+Jogulamba Gadwal,False,2026-09-26,0.2,5.2,0.0,LD,37.9,50.0
+Jogulamba Gadwal,False,2026-09-27,0.0,4.6,0.0,NR,30.5,50.0
+Jogulamba Gadwal,False,2026-09-28,0.0,3.9,0.0,NR,28.1,50.0
+Jogulamba Gadwal,False,2026-09-29,0.0,3.7,0.0,NR,18.2,49.4
+Jogulamba Gadwal,False,2026-09-30,0.0,6.3,0.0,NR,15.3,49.4
+Jogulamba Gadwal,False,2026-10-01,0.0,8.5,0.0,NR,0.2,49.4
+Jogulamba Gadwal,False,2026-10-02,0.0,6.7,0.0,NR,0.2,49.4
+Jogulamba Gadwal,False,2026-10-03,0.0,6.5,0.0,NR,0.0,43.9
+Jogulamba Gadwal,False,2026-10-04,0.0,1.6,0.0,NR,0.0,43.4
+Jogulamba Gadwal,False,2026-10-05,0.0,2.1,0.0,NR,0.0,43.4
+Jogulamba Gadwal,False,2026-10-06,0.0,5.3,0.0,NR,0.0,43.4
+Jogulamba Gadwal,False,2026-10-07,0.0,4.1,0.0,NR,0.0,43.4
+Jogulamba Gadwal,False,2026-10-08,0.0,2.4,0.0,NR,0.0,42.1
+Jogulamba Gadwal,False,2026-10-09,0.0,1.6,0.0,NR,0.0,39.3
+Jogulamba Gadwal,False,2026-10-10,0.0,7.9,0.0,NR,0.0,39.1
+Jogulamba Gadwal,False,2026-10-11,0.0,3.9,0.0,NR,0.0,39.1
+Jogulamba Gadwal,False,2026-10-12,0.0,3.3,0.0,NR,0.0,39.1
+Jogulamba Gadwal,False,2026-10-13,0.0,2.3,0.0,NR,0.0,39.1
+Jogulamba Gadwal,False,2026-10-14,0.0,5.0,0.0,NR,0.0,39.1
+Jogulamba Gadwal,False,2026-10-15,0.0,2.3,0.0,NR,0.0,39.1
+Jogulamba Gadwal,False,2026-10-16,0.0,4.1,0.0,NR,0.0,39.1
+Jogulamba Gadwal,False,2026-10-17,4.4,3.1,0.0,E,4.4,43.5
+Jogulamba Gadwal,False,2026-10-18,0.4,1.6,0.0,LD,4.8,42.9
+Jogulamba Gadwal,False,2026-10-19,2.4,1.3,0.0,LE,7.2,45.1
+Jogulamba Gadwal,False,2026-10-20,0.0,3.0,0.0,NR,7.2,37.7
+Jogulamba Gadwal,False,2026-10-21,0.0,1.7,0.0,LD,7.2,35.3
+Jogulamba Gadwal,False,2026-10-22,0.0,3.1,0.0,LD,7.2,25.4
+Jogulamba Gadwal,False,2026-10-23,0.0,1.4,0.0,NR,7.2,22.5
+Jogulamba Gadwal,False,2026-10-24,0.9,0.6,0.0,E,3.7,8.3
+Jogulamba Gadwal,False,2026-10-25,0.2,0.9,0.0,LD,3.5,8.5
+Jogulamba Gadwal,False,2026-10-26,0.0,1.8,0.0,NR,1.1,8.3
+Jogulamba Gadwal,False,2026-10-27,0.0,1.1,0.0,NR,1.1,8.3
+Jogulamba Gadwal,False,2026-10-28,0.0,0.6,0.0,NR,1.1,8.3
+Jogulamba Gadwal,False,2026-10-29,0.0,1.3,0.0,LD,1.1,8.3
+Jogulamba Gadwal,False,2026-10-30,0.0,0.8,0.0,NR,1.1,8.3
+Jogulamba Gadwal,False,2026-11-01,0.0,0.9,0.0,NR,0.2,8.3
+Jogulamba Gadwal,False,2026-11-02,0.2,1.4,0.0,LD,0.2,8.5
+Jogulamba Gadwal,False,2026-11-03,0.0,1.0,0.0,NR,0.2,8.5
+Jogulamba Gadwal,False,2026-11-04,0.0,1.0,0.0,LD,0.2,8.5
+Jogulamba Gadwal,False,2026-11-05,0.0,0.4,0.0,NR,0.2,8.5
+Jogulamba Gadwal,False,2026-11-06,0.0,0.5,0.0,NR,0.2,8.5
+Jogulamba Gadwal,False,2026-11-07,0.0,0.0,0.0,NR,0.2,8.5
+Jogulamba Gadwal,False,2026-11-08,1.2,0.5,0.0,LE,1.4,9.7
+Jogulamba Gadwal,False,2026-11-09,0.0,0.5,0.0,LD,1.2,9.7
+Jogulamba Gadwal,False,2026-11-10,0.0,1.1,0.0,NR,1.2,9.7
+Jogulamba Gadwal,False,2026-11-11,0.0,0.1,0.0,NR,1.2,9.7
+Jogulamba Gadwal,False,2026-11-12,0.0,0.5,0.0,NR,1.2,9.7
+Jogulamba Gadwal,False,2026-11-13,0.0,0.5,0.0,NR,1.2,9.7
+Jogulamba Gadwal,False,2026-11-14,0.0,0.2,0.0,NR,1.2,9.7
+Jogulamba Gadwal,False,2026-11-15,0.0,0.2,0.0,NR,0.0,9.7
+Jogulamba Gadwal,False,2026-11-16,0.0,0.2,0.0,NR,0.0,9.7
+Jogulamba Gadwal,False,2026-11-17,0.0,1.7,0.0,NR,0.0,5.3
+Jogulamba Gadwal,False,2026-11-18,0.0,0.6,0.0,NR,0.0,4.9
+Jogulamba Gadwal,False,2026-11-19,0.0,0.2,0.0,NR,0.0,2.5
+Jogulamba Gadwal,False,2026-11-20,0.0,0.2,0.0,NR,0.0,2.5
+Jogulamba Gadwal,False,2026-11-21,0.0,0.2,0.0,NR,0.0,2.5
+Jogulamba Gadwal,False,2026-11-22,0.0,0.0,0.0,NR,0.0,2.5
+Jogulamba Gadwal,False,2026-11-23,0.0,0.3,0.0,NR,0.0,2.5
+Jogulamba Gadwal,False,2026-11-24,0.0,0.1,0.0,NR,0.0,1.6
+Jogulamba Gadwal,False,2026-11-25,0.2,0.2,0.0,E,0.2,1.6
+Jogulamba Gadwal,False,2026-11-26,0.0,0.7,0.0,NR,0.2,1.6
+Jogulamba Gadwal,False,2026-11-27,0.0,0.2,0.0,NR,0.2,1.6
+Jogulamba Gadwal,False,2026-11-28,0.0,0.4,0.0,NR,0.2,1.6
+Kamareddy,False,2026-08-19,0.5,6.5,0.0,LD,0.5,0.5
+Kamareddy,False,2026-08-20,0.5,12.5,0.0,LD,1.0,1.0
+Kamareddy,False,2026-08-21,0.1,6.6,0.0,LD,1.1,1.1
+Kamareddy,False,2026-08-22,0.5,7.2,0.0,LD,1.6,1.6
+Kamareddy,False,2026-08-23,13.8,5.9,0.0,LE,15.4,15.4
+Kamareddy,False,2026-08-24,38.2,8.8,0.0,LE,53.6,53.6
+Kamareddy,False,2026-08-25,1.8,6.7,0.0,LD,55.4,55.4
+Kamareddy,False,2026-08-26,4.9,9.4,0.0,D,59.8,60.3
+Kamareddy,False,2026-08-27,4.2,8.4,0.0,D,63.5,64.5
+Kamareddy,False,2026-08-28,0.0,6.0,0.0,LD,63.4,64.5
+Kamareddy,False,2026-08-29,0.0,4.3,0.0,NR,62.9,64.5
+Kamareddy,False,2026-08-30,3.1,7.3,0.0,D,52.2,67.6
+Kamareddy,False,2026-08-31,0.0,10.0,0.0,LD,14.0,67.6
+Kamareddy,False,2026-09-01,0.1,5.4,0.0,LD,12.3,67.7
+Kamareddy,False,2026-09-02,0.7,9.5,0.0,LD,8.1,68.4
+Kamareddy,False,2026-09-03,2.7,6.4,0.0,D,6.6,71.1
+Kamareddy,False,2026-09-04,0.0,4.8,0.0,LD,6.6,71.1
+Kamareddy,False,2026-09-05,0.3,3.6,0.0,LD,6.9,71.4
+Kamareddy,False,2026-09-06,1.0,4.5,0.0,LD,4.8,72.4
+Kamareddy,False,2026-09-07,0.0,7.1,0.0,LD,4.8,72.4
+Kamareddy,False,2026-09-08,4.4,5.1,0.0,N,9.1,76.8
+Kamareddy,False,2026-09-09,0.0,4.6,0.0,LD,8.4,76.8
+Kamareddy,False,2026-09-10,0.1,5.6,0.0,LD,5.8,76.9
+Kamareddy,False,2026-09-11,0.1,5.3,0.0,LD,5.9,77.0
+Kamareddy,False,2026-09-12,0.5,5.3,0.0,LD,6.1,77.5
+Kamareddy,False,2026-09-13,6.1,5.4,0.0,N,11.2,83.6
+Kamareddy,False,2026-09-14,17.7,3.7,0.0,LE,28.9,101.3
+Kamareddy,False,2026-09-15,4.9,6.8,0.0,D,29.4,106.2
+Kamareddy,False,2026-09-16,0.0,5.7,0.0,LD,29.4,106.2
+Kamareddy,False,2026-09-17,0.0,5.4,0.0,LD,29.3,106.2
+Kamareddy,False,2026-09-18,15.3,4.6,0.0,LE,44.5,121.0
+Kamareddy,False,2026-09-19,0.7,4.4,0.0,LD,44.7,121.2
+Kamareddy,False,2026-09-20,0.9,5.5,0.0,LD,39.5,122.0
+Kamareddy,False,2026-09-21,10.9,8.1,0.0,E,32.7,132.4
+Kamareddy,False,2026-09-22,1.1,4.2,0.0,LD,28.9,119.7
+Kamareddy,False,2026-09-23,11.7,7.0,0.0,LE,40.6,93.2
+Kamareddy,False,2026-09-24,7.3,7.3,0.0,N,47.9,98.7
+Kamareddy,False,2026-09-25,2.6,5.2,0.0,D,35.2,96.4
+Kamareddy,False,2026-09-26,0.1,5.5,0.0,LD,34.6,92.3
+Kamareddy,False,2026-09-27,0.0,4.4,0.0,LD,33.7,92.3
+Kamareddy,False,2026-09-28,0.0,2.3,0.0,LD,22.8,92.3
+Kamareddy,False,2026-09-29,1.3,1.8,0.0,D,23.0,90.5
+Kamareddy,False,2026-09-30,0.0,4.3,0.0,LD,11.3,90.5
+Kamareddy,False,2026-10-01,0.0,6.0,0.0,NR,4.0,90.4
+Kamareddy,False,2026-10-02,0.0,5.7,0.0,NR,1.4,89.7
+Kamareddy,False,2026-10-03,0.0,5.0,0.0,NR,1.3,87.0
+Kamareddy,False,2026-10-04,0.0,2.7,0.0,LD,1.3,87.0
+Kamareddy,False,2026-10-05,0.0,1.5,0.0,NR,1.3,86.7
+Kamareddy,False,2026-10-06,0.0,6.6,0.0,LD,0.0,85.7
+Kamareddy,False,2026-10-07,0.0,3.4,0.0,NR,0.0,85.7
+Kamareddy,False,2026-10-08,0.0,2.4,0.0,NR,0.0,81.3
+Kamareddy,False,2026-10-09,0.1,2.9,0.0,LD,0.1,81.4
+Kamareddy,False,2026-10-10,0.0,4.6,0.0,NR,0.1,81.3
+Kamareddy,False,2026-10-11,0.0,2.8,0.0,NR,0.1,81.2
+Kamareddy,False,2026-10-12,0.0,2.4,0.0,NR,0.1,80.7
+Kamareddy,False,2026-10-13,0.0,1.2,0.0,LD,0.1,74.6
+Kamareddy,False,2026-10-14,0.0,4.0,0.0,NR,0.1,56.9
+Kamareddy,False,2026-10-15,0.0,1.9,0.0,NR,0.1,52.0
+Kamareddy,False,2026-10-16,0.0,2.2,0.0,NR,0.0,52.0
+Kamareddy,False,2026-10-17,0.0,4.8,0.0,NR,0.0,52.0
+Kamareddy,False,2026-10-18,0.0,4.6,0.0,NR,0.0,36.7
+Kamareddy,False,2026-10-19,0.1,7.1,0.0,LD,0.1,36.1
+Kamareddy,False,2026-10-20,0.0,1.7,0.0,NR,0.1,35.2
+Kamareddy,False,2026-10-21,0.0,2.0,0.0,NR,0.1,24.3
+Kamareddy,False,2026-10-22,0.0,1.7,0.0,NR,0.1,23.2
+Kamareddy,False,2026-10-23,0.0,3.3,0.0,NR,0.1,11.5
+Kamareddy,False,2026-10-24,0.0,1.5,0.0,NR,0.1,4.2
+Kamareddy,False,2026-10-25,0.0,2.0,0.0,NR,0.1,1.6
+Kamareddy,False,2026-10-26,0.0,1.6,0.0,NR,0.0,1.5
+Kamareddy,False,2026-10-27,0.0,1.4,0.0,NR,0.0,1.5
+Kamareddy,False,2026-10-28,0.0,0.5,0.0,NR,0.0,1.5
+Kamareddy,False,2026-10-29,0.0,2.8,0.0,LD,0.0,0.2
+Kamareddy,False,2026-10-30,0.0,1.8,0.0,NR,0.0,0.2
+Kamareddy,False,2026-11-01,1.7,1.9,0.0,N,1.7,1.9
+Kamareddy,False,2026-11-02,0.0,1.4,0.0,LD,1.7,1.9
+Kamareddy,False,2026-11-03,1.3,2.1,0.0,D,3.0,3.2
+Kamareddy,False,2026-11-04,0.0,1.4,0.0,NR,3.0,3.2
+Kamareddy,False,2026-11-05,0.0,0.5,0.0,NR,3.0,3.2
+Kamareddy,False,2026-11-06,0.0,0.3,0.0,NR,3.0,3.2
+Kamareddy,False,2026-11-07,0.0,0.3,0.0,LD,3.0,3.2
+Kamareddy,False,2026-11-08,0.1,0.5,0.0,LD,1.4,3.3
+Kamareddy,False,2026-11-09,0.0,0.2,0.0,NR,1.4,3.2
+Kamareddy,False,2026-11-10,0.0,0.2,0.0,NR,0.1,3.2
+Kamareddy,False,2026-11-11,0.0,0.6,0.0,NR,0.1,3.2
+Kamareddy,False,2026-11-12,0.0,0.2,0.0,NR,0.1,3.2
+Kamareddy,False,2026-11-13,0.0,0.8,0.0,NR,0.1,3.2
+Kamareddy,False,2026-11-14,0.0,1.0,0.0,NR,0.1,3.2
+Kamareddy,False,2026-11-15,0.0,0.3,0.0,NR,0.0,3.2
+Kamareddy,False,2026-11-16,0.0,0.4,0.0,NR,0.0,3.2
+Kamareddy,False,2026-11-17,3.1,0.7,0.0,LE,3.1,6.3
+Kamareddy,False,2026-11-18,0.0,2.2,0.0,NR,3.1,6.3
+Kamareddy,False,2026-11-19,0.0,1.8,0.0,NR,3.1,6.2
+Kamareddy,False,2026-11-20,0.0,0.2,0.0,NR,3.1,6.2
+Kamareddy,False,2026-11-21,0.0,0.3,0.0,NR,3.1,6.2
+Kamareddy,False,2026-11-22,0.0,0.2,0.0,NR,3.1,6.2
+Kamareddy,False,2026-11-23,0.0,0.3,0.0,NR,3.1,6.2
+Kamareddy,False,2026-11-24,0.0,0.3,0.0,NR,0.0,6.2
+Kamareddy,False,2026-11-25,0.0,0.1,0.0,NR,0.0,6.2
+Kamareddy,False,2026-11-26,2.6,0.2,0.0,LE,2.6,8.8
+Kamareddy,False,2026-11-27,0.6,0.2,0.0,LE,3.2,9.4
+Kamareddy,False,2026-11-28,0.0,0.0,0.0,NR,3.2,9.4
+Karimnagar,False,2026-08-19,7.4,5.8,0.0,E,7.4,7.4
+Karimnagar,False,2026-08-20,0.5,7.5,0.0,LD,7.9,7.9
+Karimnagar,False,2026-08-21,0.8,7.4,0.0,LD,8.7,8.7
+Karimnagar,False,2026-08-22,0.2,5.1,0.0,LD,8.9,8.9
+Karimnagar,False,2026-08-23,5.3,8.6,0.0,D,14.2,14.2
+Karimnagar,False,2026-08-24,7.6,5.9,0.0,E,21.8,21.8
+Karimnagar,False,2026-08-25,1.9,6.4,0.0,LD,23.7,23.7
+Karimnagar,False,2026-08-26,0.3,3.4,0.0,LD,16.6,24.0
+Karimnagar,False,2026-08-27,2.5,4.9,0.0,D,18.6,26.5
+Karimnagar,False,2026-08-28,0.5,5.5,0.0,LD,18.3,27.0
+Karimnagar,False,2026-08-29,0.1,4.7,0.0,LD,18.2,27.1
+Karimnagar,False,2026-08-30,11.1,6.0,0.0,LE,24.0,38.2
+Karimnagar,False,2026-08-31,2.4,5.6,0.0,D,18.8,40.6
+Karimnagar,False,2026-09-01,0.0,4.9,0.0,LD,16.9,40.6
+Karimnagar,False,2026-09-02,0.1,8.3,0.0,LD,16.7,40.7
+Karimnagar,False,2026-09-03,1.0,4.1,0.0,LD,15.2,41.7
+Karimnagar,False,2026-09-04,1.4,4.0,0.0,LD,16.1,43.1
+Karimnagar,False,2026-09-05,0.2,4.6,0.0,LD,16.2,43.3
+Karimnagar,False,2026-09-06,3.9,4.8,0.0,N,9.0,47.2
+Karimnagar,False,2026-09-07,0.0,6.0,0.0,LD,6.6,47.2
+Karimnagar,False,2026-09-08,0.0,4.8,0.0,NR,6.6,47.2
+Karimnagar,False,2026-09-09,0.0,3.4,0.0,NR,6.5,47.2
+Karimnagar,False,2026-09-10,0.1,5.8,0.0,LD,5.6,47.3
+Karimnagar,False,2026-09-11,0.3,5.2,0.0,LD,4.5,47.6
+Karimnagar,False,2026-09-12,3.9,5.6,0.0,D,8.2,51.5
+Karimnagar,False,2026-09-13,24.9,2.2,0.0,LE,29.2,76.4
+Karimnagar,False,2026-09-14,32.5,2.9,0.0,LE,61.7,108.9
+Karimnagar,False,2026-09-15,14.7,7.0,0.0,LE,76.4,123.6
+Karimnagar,False,2026-09-16,0.4,4.4,0.0,LD,76.8,124.0
+Karimnagar,False,2026-09-17,0.1,6.2,0.0,LD,76.8,124.1
+Karimnagar,False,2026-09-18,4.2,5.4,0.0,D,80.7,120.9
+Karimnagar,False,2026-09-19,0.2,6.2,0.0,LD,77.0,120.6
+Karimnagar,False,2026-09-20,0.7,6.1,0.0,LD,52.8,120.5
+Karimnagar,False,2026-09-21,9.1,7.7,0.0,N,29.4,129.4
+Karimnagar,False,2026-09-22,0.0,4.7,0.0,LD,14.7,124.1
+Karimnagar,False,2026-09-23,5.2,5.7,0.0,N,19.5,121.7
+Karimnagar,False,2026-09-24,58.9,3.7,0.0,LE,78.3,178.7
+Karimnagar,False,2026-09-25,10.2,6.3,0.0,LE,84.3,188.6
+Karimnagar,False,2026-09-26,4.2,4.8,0.0,N,88.3,190.3
+Karimnagar,False,2026-09-27,0.0,5.2,0.0,NR,87.6,189.8
+Karimnagar,False,2026-09-28,0.0,4.2,0.0,NR,78.5,189.7
+Karimnagar,False,2026-09-29,0.0,3.6,0.0,LD,78.5,178.6
+Karimnagar,False,2026-09-30,0.0,7.3,0.0,NR,73.3,176.2
+Karimnagar,False,2026-10-01,0.0,3.7,0.0,NR,14.4,176.2
+Karimnagar,False,2026-10-02,0.0,6.0,0.0,NR,4.2,176.1
+Karimnagar,False,2026-10-03,0.0,4.0,0.0,NR,0.0,175.1
+Karimnagar,False,2026-10-04,0.0,3.2,0.0,NR,0.0,173.7
+Karimnagar,False,2026-10-05,0.0,2.6,0.0,NR,0.0,173.5
+Karimnagar,False,2026-10-06,0.0,6.6,0.0,NR,0.0,169.6
+Karimnagar,False,2026-10-07,0.0,4.9,0.0,NR,0.0,169.6
+Karimnagar,False,2026-10-08,0.0,2.4,0.0,NR,0.0,169.6
+Karimnagar,False,2026-10-09,0.0,3.3,0.0,NR,0.0,169.6
+Karimnagar,False,2026-10-10,0.0,3.8,0.0,NR,0.0,169.5
+Karimnagar,False,2026-10-11,0.0,2.9,0.0,LD,0.0,169.2
+Karimnagar,False,2026-10-12,0.0,1.9,0.0,LD,0.0,165.3
+Karimnagar,False,2026-10-13,0.0,0.7,0.0,NR,0.0,140.4
+Karimnagar,False,2026-10-14,0.0,2.4,0.0,NR,0.0,107.9
+Karimnagar,False,2026-10-15,0.0,1.0,0.0,LD,0.0,93.2
+Karimnagar,False,2026-10-16,0.0,1.8,0.0,NR,0.0,92.8
+Karimnagar,False,2026-10-17,0.0,3.4,0.0,NR,0.0,92.7
+Karimnagar,False,2026-10-18,0.0,3.1,0.0,LD,0.0,88.5
+Karimnagar,False,2026-10-19,0.0,2.6,0.0,NR,0.0,88.3
+Karimnagar,False,2026-10-20,0.7,2.1,0.0,LD,0.7,88.3
+Karimnagar,False,2026-10-21,0.0,1.7,0.0,NR,0.7,79.2
+Karimnagar,False,2026-10-22,0.0,1.9,0.0,NR,0.7,79.2
+Karimnagar,False,2026-10-23,0.0,3.4,0.0,LD,0.7,74.0
+Karimnagar,False,2026-10-24,0.0,2.2,0.0,LD,0.7,15.1
+Karimnagar,False,2026-10-25,0.0,3.5,0.0,NR,0.7,4.9
+Karimnagar,False,2026-10-26,0.0,1.2,0.0,NR,0.7,0.7
+Karimnagar,False,2026-10-27,0.0,2.1,0.0,NR,0.0,0.7
+Karimnagar,False,2026-10-28,0.0,2.1,0.0,NR,0.0,0.7
+Karimnagar,False,2026-10-29,0.5,2.4,0.0,LD,0.5,1.2
+Karimnagar,False,2026-10-30,0.1,0.7,0.0,LD,0.6,1.3
+Karimnagar,False,2026-11-01,4.1,3.0,0.0,E,4.7,5.4
+Karimnagar,False,2026-11-02,0.0,1.8,0.0,NR,4.7,5.4
+Karimnagar,False,2026-11-03,0.2,3.8,0.0,LD,4.9,5.6
+Karimnagar,False,2026-11-04,0.2,1.7,0.0,LD,5.1,5.8
+Karimnagar,False,2026-11-05,0.7,1.5,0.0,D,5.8,6.5
+Karimnagar,False,2026-11-06,0.1,0.1,0.0,N,5.4,6.6
+Karimnagar,False,2026-11-07,0.0,0.3,0.0,NR,5.3,6.6
+Karimnagar,False,2026-11-08,0.0,0.6,0.0,NR,1.2,6.6
+Karimnagar,False,2026-11-09,0.0,0.2,0.0,NR,1.2,6.6
+Karimnagar,False,2026-11-10,0.0,1.2,0.0,NR,1.0,6.6
+Karimnagar,False,2026-11-11,0.0,0.2,0.0,NR,0.8,6.6
+Karimnagar,False,2026-11-12,0.0,1.0,0.0,NR,0.1,6.6
+Karimnagar,False,2026-11-13,0.1,1.3,0.0,LD,0.1,6.7
+Karimnagar,False,2026-11-14,0.0,0.8,0.0,LD,0.1,6.7
+Karimnagar,False,2026-11-15,0.1,0.5,0.0,LD,0.2,6.8
+Karimnagar,False,2026-11-16,0.0,0.7,0.0,LD,0.2,6.8
+Karimnagar,False,2026-11-17,0.0,0.9,0.0,NR,0.2,6.8
+Karimnagar,False,2026-11-18,0.0,1.5,0.0,NR,0.2,6.8
+Karimnagar,False,2026-11-19,0.0,0.6,0.0,NR,0.2,6.8
+Karimnagar,False,2026-11-20,0.0,0.2,0.0,NR,0.1,6.1
+Karimnagar,False,2026-11-21,0.0,1.0,0.0,LD,0.1,6.1
+Karimnagar,False,2026-11-22,0.0,0.3,0.0,NR,0.0,6.1
+Karimnagar,False,2026-11-23,0.0,0.3,0.0,NR,0.0,6.1
+Karimnagar,False,2026-11-24,0.0,0.1,0.0,NR,0.0,6.1
+Karimnagar,False,2026-11-25,0.0,0.5,0.0,NR,0.0,6.1
+Karimnagar,False,2026-11-26,0.0,0.2,0.0,LD,0.0,6.1
+Karimnagar,False,2026-11-27,0.0,0.5,0.0,LD,0.0,6.1
+Karimnagar,False,2026-11-28,0.0,0.9,0.0,LD,0.0,6.1
+Khammam,False,2026-08-19,7.3,7.0,0.0,N,7.3,7.3
+Khammam,False,2026-08-20,7.4,7.8,0.0,N,14.7,14.7
+Khammam,False,2026-08-21,1.9,4.8,0.0,LD,16.6,16.6
+Khammam,False,2026-08-22,0.0,7.2,0.0,LD,16.6,16.6
+Khammam,False,2026-08-23,0.6,7.3,0.0,LD,17.2,17.2
+Khammam,False,2026-08-24,2.6,7.4,0.0,LD,19.8,19.8
+Khammam,False,2026-08-25,9.0,7.6,0.0,E,28.8,28.8
+Khammam,False,2026-08-26,0.6,8.9,0.0,LD,22.1,29.4
+Khammam,False,2026-08-27,12.3,7.5,0.0,LE,27.0,41.7
+Khammam,False,2026-08-28,4.3,6.8,0.0,D,29.4,46.0
+Khammam,False,2026-08-29,1.4,7.6,0.0,LD,30.8,47.4
+Khammam,False,2026-08-30,0.3,9.4,0.0,LD,30.5,47.7
+Khammam,False,2026-08-31,1.3,8.8,0.0,LD,29.2,49.0
+Khammam,False,2026-09-01,0.1,4.2,0.0,LD,20.3,49.1
+Khammam,False,2026-09-02,2.0,4.1,0.0,D,21.7,51.1
+Khammam,False,2026-09-03,1.4,5.7,0.0,LD,10.8,52.5
+Khammam,False,2026-09-04,0.8,5.6,0.0,LD,7.3,53.3
+Khammam,False,2026-09-05,0.0,6.4,0.0,LD,5.9,53.3
+Khammam,False,2026-09-06,0.0,5.2,0.0,NR,5.6,53.3
+Khammam,False,2026-09-07,2.3,4.7,0.0,D,6.6,55.6
+Khammam,False,2026-09-08,0.6,5.5,0.0,LD,7.1,56.2
+Khammam,False,2026-09-09,0.4,2.8,0.0,LD,5.5,56.6
+Khammam,False,2026-09-10,0.4,5.5,0.0,LD,4.5,57.0
+Khammam,False,2026-09-11,1.1,8.3,0.0,LD,4.8,58.1
+Khammam,False,2026-09-12,0.3,6.6,0.0,LD,5.1,58.4
+Khammam,False,2026-09-13,10.7,5.6,0.0,LE,15.8,69.1
+Khammam,False,2026-09-14,1.3,5.5,0.0,LD,14.8,70.4
+Khammam,False,2026-09-15,5.2,5.3,0.0,N,19.4,75.6
+Khammam,False,2026-09-16,0.0,3.0,0.0,LD,19.0,75.6
+Khammam,False,2026-09-17,0.1,6.0,0.0,LD,18.7,75.7
+Khammam,False,2026-09-18,0.6,4.7,0.0,LD,18.2,69.0
+Khammam,False,2026-09-19,0.0,6.9,0.0,LD,17.9,61.6
+Khammam,False,2026-09-20,4.6,12.5,0.0,LD,11.8,64.3
+Khammam,False,2026-09-21,1.9,8.7,0.0,LD,12.4,66.2
+Khammam,False,2026-09-22,1.9,6.6,0.0,LD,9.1,67.5
+Khammam,False,2026-09-23,2.8,4.3,0.0,D,11.9,67.7
+Khammam,False,2026-09-24,54.1,5.6,0.0,LE,65.9,112.8
+Khammam,False,2026-09-25,24.7,3.8,0.0,LE,90.0,136.9
+Khammam,False,2026-09-26,0.0,4.4,0.0,NR,90.0,124.6
+Khammam,False,2026-09-27,0.0,5.6,0.0,LD,85.4,120.3
+Khammam,False,2026-09-28,0.0,4.1,0.0,NR,83.5,118.9
+Khammam,False,2026-09-29,0.0,4.1,0.0,LD,81.6,118.6
+Khammam,False,2026-09-30,0.0,6.2,0.0,NR,78.8,117.3
+Khammam,False,2026-10-01,0.2,5.7,0.0,LD,24.9,117.4
+Khammam,False,2026-10-02,0.0,9.1,0.0,LD,0.2,115.4
+Khammam,False,2026-10-03,0.7,5.9,0.0,LD,0.9,114.7
+Khammam,False,2026-10-04,0.6,3.0,0.0,LD,1.5,114.5
+Khammam,False,2026-10-05,0.1,5.4,0.0,LD,1.6,114.6
+Khammam,False,2026-10-06,0.1,6.2,0.0,LD,1.7,114.7
+Khammam,False,2026-10-07,0.0,5.7,0.0,LD,1.7,112.4
+Khammam,False,2026-10-08,0.2,3.4,0.0,LD,1.7,112.0
+Khammam,False,2026-10-09,0.1,6.5,0.0,LD,1.8,111.7
+Khammam,False,2026-10-10,0.1,5.6,0.0,LD,1.2,111.4
+Khammam,False,2026-10-11,0.0,3.4,0.0,LD,0.6,110.3
+Khammam,False,2026-10-12,0.1,4.0,0.0,LD,0.6,110.1
+Khammam,False,2026-10-13,0.0,5.0,0.0,NR,0.5,99.4
+Khammam,False,2026-10-14,0.0,4.4,0.0,LD,0.5,98.1
+Khammam,False,2026-10-15,0.0,2.1,0.0,NR,0.3,92.9
+Khammam,False,2026-10-16,1.0,3.3,0.0,LD,1.2,93.9
+Khammam,False,2026-10-17,0.3,3.0,0.0,LD,1.4,94.1
+Khammam,False,2026-10-18,6.8,5.0,0.0,E,8.2,100.3
+Khammam,False,2026-10-19,0.0,2.9,0.0,NR,8.1,100.3
+Khammam,False,2026-10-20,0.2,3.5,0.0,LD,8.3,95.9
+Khammam,False,2026-10-21,0.3,1.5,0.0,LD,8.6,94.3
+Khammam,False,2026-10-22,0.0,2.2,0.0,NR,8.6,92.4
+Khammam,False,2026-10-23,0.0,2.6,0.0,LD,7.6,89.6
+Khammam,False,2026-10-24,0.1,2.7,0.0,LD,7.4,35.6
+Khammam,False,2026-10-25,0.2,2.2,0.0,LD,0.8,11.1
+Khammam,False,2026-10-26,0.0,1.7,0.0,NR,0.8,11.1
+Khammam,False,2026-10-27,0.0,1.8,0.0,LD,0.6,11.1
+Khammam,False,2026-10-28,2.7,2.1,0.0,E,3.0,13.8
+Khammam,False,2026-10-29,12.5,3.3,0.0,LE,15.5,26.3
+Khammam,False,2026-10-30,0.1,1.4,0.0,LD,15.6,26.4
+Khammam,False,2026-11-01,0.3,2.5,0.0,LD,15.8,26.5
+Khammam,False,2026-11-02,0.3,5.4,0.0,LD,15.9,26.8
+Khammam,False,2026-11-03,2.1,5.3,0.0,LD,18.0,28.2
+Khammam,False,2026-11-04,75.1,2.0,0.0,LE,93.1,102.7
+Khammam,False,2026-11-05,3.4,1.9,0.0,LE,93.8,106.0
+Khammam,False,2026-11-06,0.0,0.7,0.0,NR,81.3,105.9
+Khammam,False,2026-11-07,0.7,2.3,0.0,LD,81.9,106.6
+Khammam,False,2026-11-08,0.1,1.4,0.0,LD,81.7,106.5
+Khammam,False,2026-11-09,0.0,0.3,0.0,LD,81.4,106.4
+Khammam,False,2026-11-10,0.0,0.0,0.0,NR,79.3,106.3
+Khammam,False,2026-11-11,0.0,0.2,0.0,NR,4.2,106.3
+Khammam,False,2026-11-12,0.0,0.1,0.0,LD,0.8,106.2
+Khammam,False,2026-11-13,0.0,1.0,0.0,NR,0.8,106.2
+Khammam,False,2026-11-14,0.0,0.1,0.0,NR,0.1,106.2
+Khammam,False,2026-11-15,0.0,0.2,0.0,LD,0.0,106.2
+Khammam,False,2026-11-16,0.0,1.0,0.0,LD,0.0,105.2
+Khammam,False,2026-11-17,0.0,1.3,0.0,NR,0.0,104.9
+Khammam,False,2026-11-18,0.0,1.0,0.0,NR,0.0,98.1
+Khammam,False,2026-11-19,0.0,1.0,0.0,NR,0.0,98.1
+Khammam,False,2026-11-20,0.0,1.9,0.0,NR,0.0,97.9
+Khammam,False,2026-11-21,0.0,0.2,0.0,LD,0.0,97.6
+Khammam,False,2026-11-22,0.0,0.6,0.0,NR,0.0,97.6
+Khammam,False,2026-11-23,0.0,0.6,0.0,NR,0.0,97.6
+Khammam,False,2026-11-24,0.0,0.9,0.0,NR,0.0,97.5
+Khammam,False,2026-11-25,3.0,0.5,0.0,LE,3.0,100.3
+Khammam,False,2026-11-26,0.3,0.3,0.0,N,3.3,100.6
+Khammam,False,2026-11-27,0.0,1.0,0.0,NR,3.3,100.6
+Khammam,False,2026-11-28,0.0,0.3,0.0,NR,3.3,97.9
+Kumuram Bheem Asifabad,False,2026-08-19,4.9,12.2,0.0,LD,4.9,4.9
+Kumuram Bheem Asifabad,False,2026-08-20,2.0,13.5,0.0,LD,6.9,6.9
+Kumuram Bheem Asifabad,False,2026-08-21,0.0,9.7,0.0,LD,6.9,6.9
+Kumuram Bheem Asifabad,False,2026-08-22,0.0,15.5,0.0,NR,6.9,6.9
+Kumuram Bheem Asifabad,False,2026-08-23,28.3,10.5,0.0,LE,35.2,35.2
+Kumuram Bheem Asifabad,False,2026-08-24,16.6,6.2,0.0,LE,51.8,51.8
+Kumuram Bheem Asifabad,False,2026-08-25,5.2,8.6,0.0,D,57.0,57.0
+Kumuram Bheem Asifabad,False,2026-08-26,1.6,6.2,0.0,LD,53.7,58.6
+Kumuram Bheem Asifabad,False,2026-08-27,15.5,6.8,0.0,LE,67.2,74.1
+Kumuram Bheem Asifabad,False,2026-08-28,0.1,6.6,0.0,LD,67.3,74.2
+Kumuram Bheem Asifabad,False,2026-08-29,0.1,7.1,0.0,LD,67.4,74.3
+Kumuram Bheem Asifabad,False,2026-08-30,2.9,6.1,0.0,D,42.0,77.2
+Kumuram Bheem Asifabad,False,2026-08-31,2.3,11.1,0.0,LD,27.7,79.5
+Kumuram Bheem Asifabad,False,2026-09-01,0.0,8.3,0.0,NR,22.5,79.5
+Kumuram Bheem Asifabad,False,2026-09-02,0.0,8.2,0.0,LD,20.9,79.5
+Kumuram Bheem Asifabad,False,2026-09-03,3.7,6.8,0.0,D,9.1,83.2
+Kumuram Bheem Asifabad,False,2026-09-04,3.4,7.3,0.0,D,12.4,86.6
+Kumuram Bheem Asifabad,False,2026-09-05,0.8,5.9,0.0,LD,13.1,87.4
+Kumuram Bheem Asifabad,False,2026-09-06,2.0,3.4,0.0,D,12.2,89.4
+Kumuram Bheem Asifabad,False,2026-09-07,1.3,10.8,0.0,LD,11.2,90.7
+Kumuram Bheem Asifabad,False,2026-09-08,0.6,5.9,0.0,LD,11.8,91.3
+Kumuram Bheem Asifabad,False,2026-09-09,0.0,2.0,0.0,NR,11.8,91.3
+Kumuram Bheem Asifabad,False,2026-09-10,2.1,3.2,0.0,D,10.2,93.4
+Kumuram Bheem Asifabad,False,2026-09-11,0.0,6.1,0.0,NR,6.8,93.4
+Kumuram Bheem Asifabad,False,2026-09-12,26.2,6.8,0.0,LE,32.2,119.6
+Kumuram Bheem Asifabad,False,2026-09-13,42.6,5.1,0.0,LE,72.8,162.2
+Kumuram Bheem Asifabad,False,2026-09-14,7.8,6.8,0.0,N,79.3,170.0
+Kumuram Bheem Asifabad,False,2026-09-15,5.0,2.5,0.0,LE,83.7,175.0
+Kumuram Bheem Asifabad,False,2026-09-16,3.4,5.1,0.0,D,87.1,178.4
+Kumuram Bheem Asifabad,False,2026-09-17,0.6,6.1,0.0,LD,85.6,179.0
+Kumuram Bheem Asifabad,False,2026-09-18,4.6,11.2,0.0,LD,90.2,178.7
+Kumuram Bheem Asifabad,False,2026-09-19,2.9,8.3,0.0,LD,66.9,179.6
+Kumuram Bheem Asifabad,False,2026-09-20,2.1,3.6,0.0,D,26.4,181.7
+Kumuram Bheem Asifabad,False,2026-09-21,11.8,8.1,0.0,E,30.4,193.5
+Kumuram Bheem Asifabad,False,2026-09-22,0.3,5.9,0.0,LD,25.7,165.5
+Kumuram Bheem Asifabad,False,2026-09-23,1.5,2.9,0.0,D,23.8,150.4
+Kumuram Bheem Asifabad,False,2026-09-24,34.6,4.3,0.0,LE,57.8,179.8
+Kumuram Bheem Asifabad,False,2026-09-25,7.5,5.3,0.0,E,60.7,185.7
+Kumuram Bheem Asifabad,False,2026-09-26,5.4,2.9,0.0,LE,63.2,175.6
+Kumuram Bheem Asifabad,False,2026-09-27,0.0,4.3,0.0,NR,61.1,175.5
+Kumuram Bheem Asifabad,False,2026-09-28,0.0,3.1,0.0,NR,49.3,175.4
+Kumuram Bheem Asifabad,False,2026-09-29,0.0,1.6,0.0,LD,49.0,172.5
+Kumuram Bheem Asifabad,False,2026-09-30,0.0,5.1,0.0,NR,47.5,170.2
+Kumuram Bheem Asifabad,False,2026-10-01,0.0,2.7,0.0,NR,12.9,170.2
+Kumuram Bheem Asifabad,False,2026-10-02,0.1,7.4,0.0,LD,5.5,170.3
+Kumuram Bheem Asifabad,False,2026-10-03,0.0,5.9,0.0,NR,0.1,166.6
+Kumuram Bheem Asifabad,False,2026-10-04,0.0,4.4,0.0,NR,0.1,163.2
+Kumuram Bheem Asifabad,False,2026-10-05,0.0,1.6,0.0,NR,0.1,162.4
+Kumuram Bheem Asifabad,False,2026-10-06,0.0,3.8,0.0,NR,0.1,160.4
+Kumuram Bheem Asifabad,False,2026-10-07,0.0,3.2,0.0,NR,0.1,159.1
+Kumuram Bheem Asifabad,False,2026-10-08,0.0,2.9,0.0,NR,0.1,158.5
+Kumuram Bheem Asifabad,False,2026-10-09,0.0,4.4,0.0,NR,0.0,158.5
+Kumuram Bheem Asifabad,False,2026-10-10,0.0,3.6,0.0,NR,0.0,156.4
+Kumuram Bheem Asifabad,False,2026-10-11,0.0,2.7,0.0,LD,0.0,156.4
+Kumuram Bheem Asifabad,False,2026-10-12,0.0,2.8,0.0,LD,0.0,130.2
+Kumuram Bheem Asifabad,False,2026-10-13,0.0,1.3,0.0,NR,0.0,87.6
+Kumuram Bheem Asifabad,False,2026-10-14,0.0,0.6,0.0,NR,0.0,79.8
+Kumuram Bheem Asifabad,False,2026-10-15,0.0,1.3,0.0,NR,0.0,74.8
+Kumuram Bheem Asifabad,False,2026-10-16,0.0,1.2,0.0,NR,0.0,71.4
+Kumuram Bheem Asifabad,False,2026-10-17,0.0,1.6,0.0,NR,0.0,70.8
+Kumuram Bheem Asifabad,False,2026-10-18,0.0,1.9,0.0,LD,0.0,66.2
+Kumuram Bheem Asifabad,False,2026-10-19,0.0,1.8,0.0,NR,0.0,63.3
+Kumuram Bheem Asifabad,False,2026-10-20,0.0,2.4,0.0,NR,0.0,61.2
+Kumuram Bheem Asifabad,False,2026-10-21,0.0,3.9,0.0,NR,0.0,49.4
+Kumuram Bheem Asifabad,False,2026-10-22,0.0,1.5,0.0,NR,0.0,49.1
+Kumuram Bheem Asifabad,False,2026-10-23,0.0,2.7,0.0,NR,0.0,47.6
+Kumuram Bheem Asifabad,False,2026-10-24,0.0,2.5,0.0,NR,0.0,13.0
+Kumuram Bheem Asifabad,False,2026-10-25,0.0,2.9,0.0,NR,0.0,5.5
+Kumuram Bheem Asifabad,False,2026-10-26,0.0,1.9,0.0,NR,0.0,0.1
+Kumuram Bheem Asifabad,False,2026-10-27,0.0,1.2,0.0,NR,0.0,0.1
+Kumuram Bheem Asifabad,False,2026-10-28,0.0,1.8,0.0,NR,0.0,0.1
+Kumuram Bheem Asifabad,False,2026-10-29,2.6,1.2,0.0,LE,2.6,2.7
+Kumuram Bheem Asifabad,False,2026-10-30,2.0,1.2,0.0,LE,4.6,4.7
+Kumuram Bheem Asifabad,False,2026-11-01,0.1,0.8,0.0,LD,4.7,4.8
+Kumuram Bheem Asifabad,False,2026-11-02,0.1,1.2,0.0,LD,4.8,4.8
+Kumuram Bheem Asifabad,False,2026-11-03,0.3,0.6,0.0,D,5.1,5.1
+Kumuram Bheem Asifabad,False,2026-11-04,2.5,0.3,0.0,LE,7.6,7.6
+Kumuram Bheem Asifabad,False,2026-11-05,0.1,0.0,0.0,LE,7.7,7.7
+Kumuram Bheem Asifabad,False,2026-11-06,0.0,0.0,0.0,NR,5.1,7.7
+Kumuram Bheem Asifabad,False,2026-11-07,0.0,0.0,0.0,NR,3.1,7.7
+Kumuram Bheem Asifabad,False,2026-11-08,0.0,0.5,0.0,NR,3.0,7.7
+Kumuram Bheem Asifabad,False,2026-11-09,0.0,0.6,0.0,LD,2.9,7.7
+Kumuram Bheem Asifabad,False,2026-11-10,0.1,0.0,0.0,LE,2.7,7.8
+Kumuram Bheem Asifabad,False,2026-11-11,0.0,0.4,0.0,NR,0.2,7.8
+Kumuram Bheem Asifabad,False,2026-11-12,0.0,0.2,0.0,LD,0.1,7.8
+Kumuram Bheem Asifabad,False,2026-11-13,0.0,0.3,0.0,LD,0.1,7.8
+Kumuram Bheem Asifabad,False,2026-11-14,0.0,0.6,0.0,LD,0.1,7.8
+Kumuram Bheem Asifabad,False,2026-11-15,0.0,0.4,0.0,NR,0.1,7.8
+Kumuram Bheem Asifabad,False,2026-11-16,0.0,0.2,0.0,NR,0.1,7.8
+Kumuram Bheem Asifabad,False,2026-11-17,0.0,0.6,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-18,0.0,0.4,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-19,0.0,0.4,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-20,0.0,0.2,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-21,0.0,1.3,0.0,LD,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-22,0.0,0.0,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-23,0.0,0.5,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-24,0.0,0.0,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-25,0.0,0.8,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-26,0.0,0.8,0.0,NR,0.0,7.8
+Kumuram Bheem Asifabad,False,2026-11-27,0.1,0.1,0.0,D,0.1,7.9
+Kumuram Bheem Asifabad,False,2026-11-28,0.1,0.0,0.0,LE,0.2,8.0
+Mahabubabad,False,2026-08-19,9.2,11.0,0.0,N,9.2,9.2
+Mahabubabad,False,2026-08-20,2.2,7.2,0.0,LD,11.4,11.4
+Mahabubabad,False,2026-08-21,0.4,7.4,0.0,LD,11.8,11.8
+Mahabubabad,False,2026-08-22,0.0,5.5,0.0,LD,11.8,11.8
+Mahabubabad,False,2026-08-23,5.8,7.0,0.0,N,17.6,17.6
+Mahabubabad,False,2026-08-24,6.6,9.9,0.0,D,24.2,24.2
+Mahabubabad,False,2026-08-25,14.3,6.6,0.0,LE,38.5,38.5
+Mahabubabad,False,2026-08-26,0.7,6.8,0.0,LD,30.0,39.2
+Mahabubabad,False,2026-08-27,12.6,9.7,0.0,E,40.4,51.8
+Mahabubabad,False,2026-08-28,0.3,6.3,0.0,LD,40.3,52.1
+Mahabubabad,False,2026-08-29,0.3,8.9,0.0,LD,40.6,52.4
+Mahabubabad,False,2026-08-30,2.4,9.1,0.0,LD,37.2,54.8
+Mahabubabad,False,2026-08-31,1.3,7.8,0.0,LD,31.9,56.1
+Mahabubabad,False,2026-09-01,0.0,6.2,0.0,LD,17.6,56.1
+Mahabubabad,False,2026-09-02,1.8,7.7,0.0,LD,18.7,57.9
+Mahabubabad,False,2026-09-03,0.2,4.1,0.0,LD,6.3,58.1
+Mahabubabad,False,2026-09-04,4.0,10.4,0.0,LD,10.0,62.1
+Mahabubabad,False,2026-09-05,0.0,5.4,0.0,NR,9.7,62.1
+Mahabubabad,False,2026-09-06,0.8,6.7,0.0,LD,8.1,62.9
+Mahabubabad,False,2026-09-07,3.4,4.2,0.0,D,10.2,66.3
+Mahabubabad,False,2026-09-08,1.4,5.6,0.0,LD,11.6,67.7
+Mahabubabad,False,2026-09-09,0.0,2.8,0.0,NR,9.8,67.7
+Mahabubabad,False,2026-09-10,0.0,4.9,0.0,NR,9.6,67.7
+Mahabubabad,False,2026-09-11,0.0,7.0,0.0,NR,5.6,67.7
+Mahabubabad,False,2026-09-12,0.6,7.9,0.0,LD,6.2,68.3
+Mahabubabad,False,2026-09-13,69.9,5.5,0.0,LE,75.3,138.2
+Mahabubabad,False,2026-09-14,0.3,5.7,0.0,LD,72.2,138.5
+Mahabubabad,False,2026-09-15,10.2,6.2,0.0,LE,81.0,148.7
+Mahabubabad,False,2026-09-16,0.1,4.5,0.0,LD,81.1,148.8
+Mahabubabad,False,2026-09-17,0.0,5.7,0.0,NR,81.1,148.8
+Mahabubabad,False,2026-09-18,0.1,4.6,0.0,LD,81.2,139.7
+Mahabubabad,False,2026-09-19,0.0,7.3,0.0,NR,80.6,137.5
+Mahabubabad,False,2026-09-20,0.6,11.4,0.0,LD,11.3,137.7
+Mahabubabad,False,2026-09-21,0.0,12.5,0.0,NR,11.0,137.7
+Mahabubabad,False,2026-09-22,0.0,3.7,0.0,NR,0.8,131.9
+Mahabubabad,False,2026-09-23,1.1,6.0,0.0,LD,1.8,126.4
+Mahabubabad,False,2026-09-24,52.5,6.9,0.0,LE,54.3,164.6
+Mahabubabad,False,2026-09-25,10.7,2.4,0.0,LE,64.9,174.6
+Mahabubabad,False,2026-09-26,0.4,5.4,0.0,LD,65.3,162.4
+Mahabubabad,False,2026-09-27,0.0,4.3,0.0,LD,64.7,162.1
+Mahabubabad,False,2026-09-28,0.0,4.6,0.0,NR,64.7,161.8
+Mahabubabad,False,2026-09-29,0.0,2.4,0.0,NR,64.7,159.4
+Mahabubabad,False,2026-09-30,0.0,6.0,0.0,NR,63.6,158.1
+Mahabubabad,False,2026-10-01,0.0,6.1,0.0,LD,11.1,158.1
+Mahabubabad,False,2026-10-02,0.0,6.3,0.0,LD,0.4,156.3
+Mahabubabad,False,2026-10-03,0.0,4.8,0.0,NR,0.0,156.1
+Mahabubabad,False,2026-10-04,0.4,3.3,0.0,LD,0.4,152.5
+Mahabubabad,False,2026-10-05,0.1,3.0,0.0,LD,0.5,152.6
+Mahabubabad,False,2026-10-06,0.0,4.5,0.0,NR,0.5,151.8
+Mahabubabad,False,2026-10-07,0.0,5.1,0.0,NR,0.5,148.4
+Mahabubabad,False,2026-10-08,0.0,3.8,0.0,NR,0.5,147.0
+Mahabubabad,False,2026-10-09,0.0,5.2,0.0,NR,0.5,147.0
+Mahabubabad,False,2026-10-10,0.0,3.8,0.0,NR,0.5,147.0
+Mahabubabad,False,2026-10-11,0.0,2.1,0.0,NR,0.1,147.0
+Mahabubabad,False,2026-10-12,0.0,3.1,0.0,NR,0.0,146.4
+Mahabubabad,False,2026-10-13,0.0,5.0,0.0,NR,0.0,76.5
+Mahabubabad,False,2026-10-14,0.0,4.8,0.0,NR,0.0,76.2
+Mahabubabad,False,2026-10-15,0.0,4.3,0.0,NR,0.0,66.0
+Mahabubabad,False,2026-10-16,0.3,2.9,0.0,LD,0.3,66.2
+Mahabubabad,False,2026-10-17,2.2,4.6,0.0,D,2.5,68.4
+Mahabubabad,False,2026-10-18,3.7,3.5,0.0,N,6.2,72.0
+Mahabubabad,False,2026-10-19,0.0,4.6,0.0,NR,6.2,72.0
+Mahabubabad,False,2026-10-20,0.0,4.1,0.0,NR,6.2,71.4
+Mahabubabad,False,2026-10-21,0.0,1.6,0.0,NR,6.2,71.4
+Mahabubabad,False,2026-10-22,0.0,1.9,0.0,NR,6.2,71.4
+Mahabubabad,False,2026-10-23,0.1,2.2,0.0,LD,6.0,70.4
+Mahabubabad,False,2026-10-24,0.0,4.3,0.0,NR,3.8,17.9
+Mahabubabad,False,2026-10-25,0.0,2.2,0.0,LD,0.1,7.2
+Mahabubabad,False,2026-10-26,0.0,1.0,0.0,NR,0.1,6.8
+Mahabubabad,False,2026-10-27,0.0,0.7,0.0,NR,0.1,6.8
+Mahabubabad,False,2026-10-28,0.9,3.0,0.0,LD,1.0,7.7
+Mahabubabad,False,2026-10-29,5.0,2.8,0.0,LE,6.0,12.7
+Mahabubabad,False,2026-10-30,0.0,1.2,0.0,NR,5.9,12.7
+Mahabubabad,False,2026-11-01,5.9,2.5,0.0,LE,11.8,18.6
+Mahabubabad,False,2026-11-02,2.5,3.1,0.0,D,14.3,21.1
+Mahabubabad,False,2026-11-03,0.7,4.4,0.0,LD,15.0,21.8
+Mahabubabad,False,2026-11-04,6.8,1.1,0.0,LE,21.8,28.2
+Mahabubabad,False,2026-11-05,1.3,2.0,0.0,D,22.2,29.4
+Mahabubabad,False,2026-11-06,0.0,0.3,0.0,NR,17.2,29.4
+Mahabubabad,False,2026-11-07,10.8,1.1,0.0,LE,28.0,40.2
+Mahabubabad,False,2026-11-08,0.5,0.4,0.0,E,22.6,40.7
+Mahabubabad,False,2026-11-09,0.0,0.5,0.0,LD,20.1,40.7
+Mahabubabad,False,2026-11-10,0.0,0.3,0.0,LD,19.4,40.7
+Mahabubabad,False,2026-11-11,0.0,0.1,0.0,NR,12.6,40.7
+Mahabubabad,False,2026-11-12,1.0,0.0,0.0,LE,12.3,41.7
+Mahabubabad,False,2026-11-13,0.1,0.3,0.0,LD,12.4,41.8
+Mahabubabad,False,2026-11-14,0.0,0.4,0.0,NR,1.6,41.8
+Mahabubabad,False,2026-11-15,0.0,0.1,0.0,D,1.1,41.8
+Mahabubabad,False,2026-11-16,0.0,0.8,0.0,NR,1.1,41.5
+Mahabubabad,False,2026-11-17,0.0,0.8,0.0,LD,1.1,39.3
+Mahabubabad,False,2026-11-18,0.0,0.5,0.0,NR,1.1,35.6
+Mahabubabad,False,2026-11-19,0.0,0.7,0.0,NR,0.1,35.6
+Mahabubabad,False,2026-11-20,0.0,0.7,0.0,NR,0.0,35.6
+Mahabubabad,False,2026-11-21,0.0,0.4,0.0,NR,0.0,35.6
+Mahabubabad,False,2026-11-22,0.0,0.2,0.0,NR,0.0,35.6
+Mahabubabad,False,2026-11-23,0.0,0.0,0.0,NR,0.0,35.5
+Mahabubabad,False,2026-11-24,0.0,0.8,0.0,NR,0.0,35.5
+Mahabubabad,False,2026-11-25,2.0,0.0,19465.0,LE,2.0,37.5
+Mahabubabad,False,2026-11-26,0.7,0.1,0.0,LE,2.7,38.2
+Mahabubabad,False,2026-11-27,1.3,1.1,0.0,N,4.0,39.5
+Mahabubabad,False,2026-11-28,0.0,0.3,0.0,NR,4.0,38.6
+Mahabubnagar,False,2026-08-19,0.7,4.0,0.0,LD,0.7,0.7
+Mahabubnagar,False,2026-08-20,0.7,5.7,0.0,LD,1.4,1.4
+Mahabubnagar,False,2026-08-21,0.2,5.8,0.0,LD,1.6,1.6
+Mahabubnagar,False,2026-08-22,0.0,3.8,0.0,NR,1.6,1.6
+Mahabubnagar,False,2026-08-23,1.1,4.3,0.0,LD,2.7,2.7
+Mahabubnagar,False,2026-08-24,28.8,5.1,0.0,LE,31.5,31.5
+Mahabubnagar,False,2026-08-25,1.1,4.6,0.0,LD,32.6,32.6
+Mahabubnagar,False,2026-08-26,1.8,7.7,0.0,LD,33.7,34.4
+Mahabubnagar,False,2026-08-27,0.1,6.1,0.0,LD,33.1,34.5
+Mahabubnagar,False,2026-08-28,0.0,3.9,0.0,NR,32.9,34.5
+Mahabubnagar,False,2026-08-29,0.1,4.2,0.0,LD,33.0,34.6
+Mahabubnagar,False,2026-08-30,0.7,3.0,0.0,LD,32.6,35.3
+Mahabubnagar,False,2026-08-31,0.0,4.1,0.0,LD,3.8,35.3
+Mahabubnagar,False,2026-09-01,0.0,4.4,0.0,NR,2.7,35.3
+Mahabubnagar,False,2026-09-02,0.1,4.4,0.0,LD,1.0,35.4
+Mahabubnagar,False,2026-09-03,1.2,5.1,0.0,LD,2.1,36.6
+Mahabubnagar,False,2026-09-04,0.7,2.0,0.0,LD,2.8,37.3
+Mahabubnagar,False,2026-09-05,0.0,4.9,0.0,LD,2.7,37.3
+Mahabubnagar,False,2026-09-06,0.0,4.1,0.0,NR,2.0,37.3
+Mahabubnagar,False,2026-09-07,0.0,3.3,0.0,LD,2.0,37.3
+Mahabubnagar,False,2026-09-08,0.5,4.2,0.0,LD,2.5,37.8
+Mahabubnagar,False,2026-09-09,0.3,3.9,0.0,LD,2.7,38.1
+Mahabubnagar,False,2026-09-10,0.2,3.1,0.0,LD,1.7,38.3
+Mahabubnagar,False,2026-09-11,0.0,4.9,0.0,NR,1.0,38.3
+Mahabubnagar,False,2026-09-12,1.4,5.3,0.0,LD,2.4,39.7
+Mahabubnagar,False,2026-09-13,3.0,2.5,0.0,E,5.4,42.7
+Mahabubnagar,False,2026-09-14,0.0,3.9,0.0,LD,5.4,42.7
+Mahabubnagar,False,2026-09-15,0.0,5.5,0.0,NR,4.9,42.7
+Mahabubnagar,False,2026-09-16,0.3,4.6,0.0,LD,4.9,43.0
+Mahabubnagar,False,2026-09-17,0.0,4.4,0.0,NR,4.7,43.0
+Mahabubnagar,False,2026-09-18,0.0,5.2,0.0,NR,4.7,42.3
+Mahabubnagar,False,2026-09-19,18.7,5.1,0.0,LE,22.0,60.3
+Mahabubnagar,False,2026-09-20,6.9,7.2,0.0,N,25.9,67.0
+Mahabubnagar,False,2026-09-21,1.3,6.5,0.0,LD,27.2,68.3
+Mahabubnagar,False,2026-09-22,1.6,4.7,0.0,LD,28.8,68.8
+Mahabubnagar,False,2026-09-23,3.5,4.2,0.0,N,32.0,43.5
+Mahabubnagar,False,2026-09-24,16.8,3.5,0.0,LE,48.8,59.2
+Mahabubnagar,False,2026-09-25,1.3,4.2,0.0,LD,50.1,58.7
+Mahabubnagar,False,2026-09-26,0.0,5.7,0.0,LD,31.4,58.6
+Mahabubnagar,False,2026-09-27,0.0,5.1,0.0,NR,24.5,58.6
+Mahabubnagar,False,2026-09-28,0.0,4.8,0.0,NR,23.2,58.5
+Mahabubnagar,False,2026-09-29,0.6,4.6,0.0,LD,22.2,58.4
+Mahabubnagar,False,2026-09-30,0.0,8.6,0.0,NR,18.7,58.4
+Mahabubnagar,False,2026-10-01,0.0,8.0,0.0,NR,1.9,58.4
+Mahabubnagar,False,2026-10-02,0.0,6.7,0.0,NR,0.6,58.3
+Mahabubnagar,False,2026-10-03,0.0,5.4,0.0,LD,0.6,57.1
+Mahabubnagar,False,2026-10-04,0.0,3.3,0.0,NR,0.6,56.4
+Mahabubnagar,False,2026-10-05,0.0,3.5,0.0,NR,0.6,56.4
+Mahabubnagar,False,2026-10-06,0.0,5.4,0.0,LD,0.0,56.4
+Mahabubnagar,False,2026-10-07,0.0,4.7,0.0,NR,0.0,56.4
+Mahabubnagar,False,2026-10-08,0.0,2.8,0.0,NR,0.0,55.9
+Mahabubnagar,False,2026-10-09,0.0,3.5,0.0,NR,0.0,55.6
+Mahabubnagar,False,2026-10-10,0.0,7.2,0.0,NR,0.0,55.4
+Mahabubnagar,False,2026-10-11,0.0,2.2,0.0,NR,0.0,55.4
+Mahabubnagar,False,2026-10-12,0.0,2.8,0.0,NR,0.0,54.0
+Mahabubnagar,False,2026-10-13,0.0,2.6,0.0,NR,0.0,51.0
+Mahabubnagar,False,2026-10-14,0.0,2.9,0.0,NR,0.0,51.0
+Mahabubnagar,False,2026-10-15,0.0,3.0,0.0,NR,0.0,51.0
+Mahabubnagar,False,2026-10-16,0.4,3.8,0.0,LD,0.4,51.1
+Mahabubnagar,False,2026-10-17,0.8,2.5,0.0,LD,1.2,51.9
+Mahabubnagar,False,2026-10-18,0.5,3.5,0.0,LD,1.7,52.4
+Mahabubnagar,False,2026-10-19,3.4,2.1,0.0,LE,5.1,37.1
+Mahabubnagar,False,2026-10-20,0.0,2.1,0.0,LD,5.1,30.2
+Mahabubnagar,False,2026-10-21,0.0,1.4,0.0,NR,5.1,28.9
+Mahabubnagar,False,2026-10-22,0.0,1.2,0.0,NR,5.1,27.3
+Mahabubnagar,False,2026-10-23,0.1,2.1,0.0,LD,4.8,23.9
+Mahabubnagar,False,2026-10-24,0.0,2.2,0.0,NR,4.0,7.1
+Mahabubnagar,False,2026-10-25,0.0,1.1,0.0,NR,3.5,5.8
+Mahabubnagar,False,2026-10-26,0.0,1.8,0.0,LD,0.1,5.8
+Mahabubnagar,False,2026-10-27,0.0,0.5,0.0,LD,0.1,5.8
+Mahabubnagar,False,2026-10-28,0.1,0.8,0.0,LD,0.2,5.9
+Mahabubnagar,False,2026-10-29,0.0,3.1,0.0,LD,0.2,5.3
+Mahabubnagar,False,2026-10-30,0.0,0.6,0.0,NR,0.1,5.3
+Mahabubnagar,False,2026-11-01,0.2,1.7,0.0,LD,0.3,5.5
+Mahabubnagar,False,2026-11-02,0.1,1.5,0.0,LD,0.4,5.6
+Mahabubnagar,False,2026-11-03,0.3,1.1,0.0,LD,0.7,5.9
+Mahabubnagar,False,2026-11-04,0.0,1.0,0.0,NR,0.7,5.9
+Mahabubnagar,False,2026-11-05,0.0,1.0,0.0,NR,0.6,5.9
+Mahabubnagar,False,2026-11-06,0.0,0.6,0.0,NR,0.6,5.9
+Mahabubnagar,False,2026-11-07,0.0,0.3,0.0,NR,0.6,5.9
+Mahabubnagar,False,2026-11-08,0.0,1.1,0.0,NR,0.4,5.9
+Mahabubnagar,False,2026-11-09,0.0,0.4,0.0,NR,0.3,5.9
+Mahabubnagar,False,2026-11-10,0.0,0.1,0.0,NR,0.0,5.9
+Mahabubnagar,False,2026-11-11,0.0,0.0,0.0,NR,0.0,5.9
+Mahabubnagar,False,2026-11-12,0.0,0.5,0.0,NR,0.0,5.9
+Mahabubnagar,False,2026-11-13,0.1,0.9,0.0,LD,0.1,6.0
+Mahabubnagar,False,2026-11-14,0.0,0.2,0.0,NR,0.1,6.0
+Mahabubnagar,False,2026-11-15,0.0,0.2,0.0,NR,0.1,6.0
+Mahabubnagar,False,2026-11-16,0.0,0.5,0.0,NR,0.1,5.6
+Mahabubnagar,False,2026-11-17,0.0,2.4,0.0,LD,0.1,4.8
+Mahabubnagar,False,2026-11-18,0.1,1.1,0.0,LD,0.2,4.4
+Mahabubnagar,False,2026-11-19,0.0,0.5,0.0,LD,0.2,1.0
+Mahabubnagar,False,2026-11-20,0.0,0.0,0.0,NR,0.1,1.0
+Mahabubnagar,False,2026-11-21,0.0,0.1,0.0,NR,0.1,1.0
+Mahabubnagar,False,2026-11-22,0.0,0.2,0.0,NR,0.1,1.0
+Mahabubnagar,False,2026-11-23,0.0,0.2,0.0,LD,0.1,0.9
+Mahabubnagar,False,2026-11-24,0.0,0.2,0.0,NR,0.1,0.9
+Mahabubnagar,False,2026-11-25,0.0,0.3,0.0,LD,0.0,0.9
+Mahabubnagar,False,2026-11-26,0.0,0.4,0.0,LD,0.0,0.9
+Mahabubnagar,False,2026-11-27,0.5,0.2,0.0,LE,0.5,1.4
+Mahabubnagar,False,2026-11-28,0.0,0.4,0.0,NR,0.5,1.3
+Mancherial,False,2026-08-19,8.2,7.5,0.0,N,8.2,8.2
+Mancherial,False,2026-08-20,1.3,12.8,0.0,LD,9.5,9.5
+Mancherial,False,2026-08-21,0.4,9.6,0.0,LD,9.9,9.9
+Mancherial,False,2026-08-22,0.2,11.1,0.0,LD,10.1,10.1
+Mancherial,False,2026-08-23,8.5,12.7,0.0,D,18.6,18.6
+Mancherial,False,2026-08-24,14.1,6.7,0.0,LE,32.7,32.7
+Mancherial,False,2026-08-25,6.0,7.5,0.0,D,38.7,38.7
+Mancherial,False,2026-08-26,2.5,5.3,0.0,D,33.0,41.2
+Mancherial,False,2026-08-27,13.9,5.7,0.0,LE,45.6,55.1
+Mancherial,False,2026-08-28,1.1,7.5,0.0,LD,46.3,56.2
+Mancherial,False,2026-08-29,0.8,8.7,0.0,LD,46.9,57.0
+Mancherial,False,2026-08-30,1.5,9.7,0.0,LD,39.9,58.5
+Mancherial,False,2026-08-31,2.1,11.8,0.0,LD,27.9,60.6
+Mancherial,False,2026-09-01,0.1,8.8,0.0,LD,22.0,60.7
+Mancherial,False,2026-09-02,0.6,6.4,0.0,LD,20.1,61.3
+Mancherial,False,2026-09-03,2.8,7.1,0.0,LD,9.0,64.1
+Mancherial,False,2026-09-04,6.2,6.0,0.0,N,14.1,70.3
+Mancherial,False,2026-09-05,0.3,4.7,0.0,LD,13.6,70.6
+Mancherial,False,2026-09-06,0.5,6.5,0.0,LD,12.6,71.1
+Mancherial,False,2026-09-07,2.5,7.3,0.0,LD,13.0,73.6
+Mancherial,False,2026-09-08,1.9,7.1,0.0,LD,14.8,75.5
+Mancherial,False,2026-09-09,3.7,3.0,0.0,E,17.9,79.2
+Mancherial,False,2026-09-10,7.1,5.1,0.0,E,22.2,86.3
+Mancherial,False,2026-09-11,0.2,6.0,0.0,LD,16.2,86.5
+Mancherial,False,2026-09-12,22.2,6.8,0.0,LE,38.1,108.7
+Mancherial,False,2026-09-13,36.3,3.0,0.0,LE,73.9,145.0
+Mancherial,False,2026-09-14,18.2,4.6,0.0,LE,89.6,163.2
+Mancherial,False,2026-09-15,7.7,4.3,0.0,LE,95.4,170.9
+Mancherial,False,2026-09-16,0.4,3.5,0.0,LD,92.1,171.3
+Mancherial,False,2026-09-17,0.2,6.0,0.0,LD,85.2,171.5
+Mancherial,False,2026-09-18,5.6,7.2,0.0,D,90.6,168.9
+Mancherial,False,2026-09-19,11.4,8.3,0.0,E,79.8,179.0
+Mancherial,False,2026-09-20,0.3,5.9,0.0,LD,43.8,178.9
+Mancherial,False,2026-09-21,4.6,6.5,0.0,D,30.2,183.3
+Mancherial,False,2026-09-22,2.2,4.8,0.0,D,24.7,177.0
+Mancherial,False,2026-09-23,5.1,6.6,0.0,D,29.4,168.0
+Mancherial,False,2026-09-24,33.2,3.7,0.0,LE,62.4,195.2
+Mancherial,False,2026-09-25,9.4,4.9,0.0,LE,66.2,202.1
+Mancherial,False,2026-09-26,9.8,3.6,0.0,LE,64.6,198.0
+Mancherial,False,2026-09-27,0.2,4.7,0.0,LD,64.5,197.1
+Mancherial,False,2026-09-28,0.9,4.1,0.0,LD,60.8,197.2
+Mancherial,False,2026-09-29,0.2,3.5,0.0,LD,58.8,195.9
+Mancherial,False,2026-09-30,0.6,5.1,0.0,LD,54.3,194.4
+Mancherial,False,2026-10-01,0.3,2.7,0.0,LD,21.4,194.6
+Mancherial,False,2026-10-02,0.1,5.6,0.0,LD,12.1,194.1
+Mancherial,False,2026-10-03,0.1,4.7,0.0,LD,2.4,191.4
+Mancherial,False,2026-10-04,0.2,6.0,0.0,LD,2.4,185.4
+Mancherial,False,2026-10-05,0.1,3.4,0.0,LD,1.6,185.2
+Mancherial,False,2026-10-06,0.1,3.4,0.0,LD,1.5,184.8
+Mancherial,False,2026-10-07,0.1,5.0,0.0,LD,1.0,182.4
+Mancherial,False,2026-10-08,0.1,4.7,0.0,LD,0.8,180.6
+Mancherial,False,2026-10-09,0.5,2.4,0.0,LD,1.2,177.4
+Mancherial,False,2026-10-10,0.6,3.2,0.0,LD,1.7,170.9
+Mancherial,False,2026-10-11,0.5,3.0,0.0,LD,2.0,171.2
+Mancherial,False,2026-10-12,0.8,2.7,0.0,LD,2.7,149.8
+Mancherial,False,2026-10-13,0.5,1.2,0.0,LD,3.1,114.0
+Mancherial,False,2026-10-14,0.2,1.0,0.0,LD,3.2,96.0
+Mancherial,False,2026-10-15,0.1,1.0,0.0,LD,3.2,88.4
+Mancherial,False,2026-10-16,0.2,2.8,0.0,LD,2.9,88.2
+Mancherial,False,2026-10-17,0.1,3.2,0.0,LD,2.4,88.1
+Mancherial,False,2026-10-18,0.8,2.9,0.0,LD,2.7,83.3
+Mancherial,False,2026-10-19,1.1,6.3,0.0,LD,3.0,73.0
+Mancherial,False,2026-10-20,0.5,5.1,0.0,LD,3.0,73.2
+Mancherial,False,2026-10-21,0.6,3.0,0.0,LD,3.4,69.2
+Mancherial,False,2026-10-22,0.4,1.8,0.0,LD,3.7,67.4
+Mancherial,False,2026-10-23,0.1,4.3,0.0,LD,3.6,62.4
+Mancherial,False,2026-10-24,0.3,2.8,0.0,LD,3.8,29.5
+Mancherial,False,2026-10-25,0.3,3.6,0.0,LD,3.3,20.4
+Mancherial,False,2026-10-26,0.3,1.1,0.0,LD,2.5,10.9
+Mancherial,False,2026-10-27,0.3,1.1,0.0,LD,2.3,11.0
+Mancherial,False,2026-10-28,0.4,0.4,0.0,N,2.1,10.5
+Mancherial,False,2026-10-29,2.4,1.6,0.0,E,4.1,12.7
+Mancherial,False,2026-10-30,1.2,1.5,0.0,D,5.2,13.3
+Mancherial,False,2026-11-01,0.4,3.3,0.0,LD,5.3,13.4
+Mancherial,False,2026-11-02,0.6,0.6,0.0,N,5.6,13.9
+Mancherial,False,2026-11-03,0.1,1.8,0.0,LD,5.4,13.9
+Mancherial,False,2026-11-04,0.3,0.6,0.0,D,5.4,14.0
+Mancherial,False,2026-11-05,0.4,0.1,0.0,LE,5.4,14.3
+Mancherial,False,2026-11-06,0.1,0.3,0.0,D,3.1,14.3
+Mancherial,False,2026-11-07,0.2,0.2,0.0,N,2.1,14.4
+Mancherial,False,2026-11-08,0.2,0.0,0.0,LE,1.9,14.5
+Mancherial,False,2026-11-09,0.1,0.2,0.0,D,1.4,14.1
+Mancherial,False,2026-11-10,0.1,1.6,0.0,LD,1.4,13.6
+Mancherial,False,2026-11-11,0.1,0.4,0.0,LD,1.2,13.2
+Mancherial,False,2026-11-12,0.0,0.4,0.0,LD,0.8,12.4
+Mancherial,False,2026-11-13,0.0,0.1,0.0,NR,0.7,11.9
+Mancherial,False,2026-11-14,0.1,1.2,0.0,LD,0.6,11.8
+Mancherial,False,2026-11-15,0.1,0.4,0.0,LD,0.5,11.8
+Mancherial,False,2026-11-16,0.0,0.7,0.0,LD,0.4,11.6
+Mancherial,False,2026-11-17,0.0,0.2,0.0,NR,0.3,11.5
+Mancherial,False,2026-11-18,0.0,1.9,0.0,NR,0.2,10.7
+Mancherial,False,2026-11-19,0.0,0.1,0.0,NR,0.2,9.6
+Mancherial,False,2026-11-20,0.0,0.4,0.0,NR,0.2,9.1
+Mancherial,False,2026-11-21,0.0,0.7,0.0,NR,0.1,8.5
+Mancherial,False,2026-11-22,0.0,0.4,0.0,NR,0.0,8.1
+Mancherial,False,2026-11-23,0.1,0.4,0.0,LD,0.1,8.1
+Mancherial,False,2026-11-24,0.0,0.0,0.0,NR,0.1,7.8
+Mancherial,False,2026-11-25,0.0,0.0,0.0,LE,0.1,7.5
+Mancherial,False,2026-11-26,0.0,0.2,0.0,LD,0.1,7.2
+Mancherial,False,2026-11-27,0.1,0.0,0.0,LE,0.2,7.0
+Mancherial,False,2026-11-28,0.0,0.0,0.0,LE,0.2,6.6
+Medak,False,2026-08-19,1.0,5.5,0.0,LD,1.0,1.0
+Medak,False,2026-08-20,1.3,12.7,0.0,LD,2.3,2.3
+Medak,False,2026-08-21,0.2,5.0,0.0,LD,2.5,2.5
+Medak,False,2026-08-22,2.8,6.2,0.0,D,5.3,5.3
+Medak,False,2026-08-23,3.6,5.1,0.0,D,8.9,8.9
+Medak,False,2026-08-24,20.8,7.8,0.0,LE,29.7,29.7
+Medak,False,2026-08-25,8.5,8.4,0.0,N,38.2,38.2
+Medak,False,2026-08-26,5.1,5.6,0.0,N,42.3,43.3
+Medak,False,2026-08-27,0.4,7.4,0.0,LD,41.4,43.7
+Medak,False,2026-08-28,0.1,8.0,0.0,LD,41.3,43.8
+Medak,False,2026-08-29,0.7,6.7,0.0,LD,39.2,44.5
+Medak,False,2026-08-30,1.5,4.1,0.0,LD,37.1,46.0
+Medak,False,2026-08-31,0.7,6.2,0.0,LD,17.0,46.7
+Medak,False,2026-09-01,0.0,4.5,0.0,NR,8.5,46.7
+Medak,False,2026-09-02,0.0,5.6,0.0,NR,3.4,46.7
+Medak,False,2026-09-03,2.9,5.8,0.0,D,5.9,49.6
+Medak,False,2026-09-04,0.1,3.9,0.0,LD,5.9,49.7
+Medak,False,2026-09-05,0.0,3.3,0.0,NR,5.2,49.7
+Medak,False,2026-09-06,0.0,5.4,0.0,LD,3.7,49.7
+Medak,False,2026-09-07,0.0,5.6,0.0,NR,3.0,49.7
+Medak,False,2026-09-08,0.2,3.1,0.0,LD,3.2,49.9
+Medak,False,2026-09-09,0.0,4.8,0.0,NR,3.2,49.9
+Medak,False,2026-09-10,0.3,3.7,0.0,LD,0.6,50.2
+Medak,False,2026-09-11,1.4,8.3,0.0,LD,1.9,51.6
+Medak,False,2026-09-12,0.7,6.5,0.0,LD,2.6,52.3
+Medak,False,2026-09-13,14.5,4.2,0.0,LE,17.1,66.8
+Medak,False,2026-09-14,23.6,3.3,0.0,LE,40.7,90.4
+Medak,False,2026-09-15,5.5,8.2,0.0,D,46.0,95.9
+Medak,False,2026-09-16,0.1,4.1,0.0,LD,46.1,96.0
+Medak,False,2026-09-17,0.2,3.5,0.0,LD,46.0,96.2
+Medak,False,2026-09-18,31.3,4.9,0.0,LE,75.9,126.5
+Medak,False,2026-09-19,0.7,6.7,0.0,LD,75.9,125.9
+Medak,False,2026-09-20,2.2,7.5,0.0,LD,63.6,127.9
+Medak,False,2026-09-21,0.8,5.7,0.0,LD,40.8,125.9
+Medak,False,2026-09-22,0.4,5.4,0.0,LD,35.7,122.7
+Medak,False,2026-09-23,11.7,4.0,0.0,LE,47.3,113.6
+Medak,False,2026-09-24,4.9,5.3,0.0,N,52.0,110.0
+Medak,False,2026-09-25,1.4,4.2,0.0,LD,22.1,106.3
+Medak,False,2026-09-26,0.2,5.2,0.0,LD,21.6,106.1
+Medak,False,2026-09-27,0.1,4.6,0.0,LD,19.5,106.1
+Medak,False,2026-09-28,0.1,3.4,0.0,LD,18.8,105.5
+Medak,False,2026-09-29,0.1,2.1,0.0,LD,18.5,104.1
+Medak,False,2026-09-30,0.1,3.8,0.0,LD,6.9,103.5
+Medak,False,2026-10-01,0.1,6.5,0.0,LD,2.1,103.6
+Medak,False,2026-10-02,0.0,7.1,0.0,LD,0.7,103.6
+Medak,False,2026-10-03,0.0,3.7,0.0,LD,0.5,100.7
+Medak,False,2026-10-04,0.0,2.5,0.0,NR,0.4,100.6
+Medak,False,2026-10-05,0.0,1.7,0.0,NR,0.3,100.6
+Medak,False,2026-10-06,0.0,7.8,0.0,NR,0.2,100.6
+Medak,False,2026-10-07,0.0,4.0,0.0,NR,0.1,100.6
+Medak,False,2026-10-08,0.0,1.9,0.0,NR,0.0,100.4
+Medak,False,2026-10-09,0.0,2.9,0.0,NR,0.0,100.4
+Medak,False,2026-10-10,0.0,3.0,0.0,NR,0.0,100.1
+Medak,False,2026-10-11,0.0,2.4,0.0,LD,0.0,98.7
+Medak,False,2026-10-12,0.0,2.2,0.0,NR,0.0,98.0
+Medak,False,2026-10-13,0.0,1.8,0.0,LD,0.0,83.5
+Medak,False,2026-10-14,0.0,4.9,0.0,NR,0.0,59.9
+Medak,False,2026-10-15,0.0,3.1,0.0,NR,0.0,54.4
+Medak,False,2026-10-16,0.0,3.0,0.0,NR,0.0,54.3
+Medak,False,2026-10-17,0.0,5.2,0.0,LD,0.0,54.1
+Medak,False,2026-10-18,0.0,4.0,0.0,LD,0.0,22.8
+Medak,False,2026-10-19,0.1,3.6,0.0,LD,0.1,22.2
+Medak,False,2026-10-20,0.1,1.1,0.0,LD,0.2,20.1
+Medak,False,2026-10-21,1.4,2.3,0.0,D,1.6,20.7
+Medak,False,2026-10-22,0.3,1.7,0.0,LD,1.9,20.6
+Medak,False,2026-10-23,0.2,2.0,0.0,LD,2.1,9.1
+Medak,False,2026-10-24,0.0,2.0,0.0,NR,2.1,4.2
+Medak,False,2026-10-25,0.0,2.5,0.0,NR,2.1,2.8
+Medak,False,2026-10-26,0.0,1.1,0.0,NR,2.0,2.6
+Medak,False,2026-10-27,0.0,2.4,0.0,NR,1.9,2.5
+Medak,False,2026-10-28,0.0,1.1,0.0,LD,0.5,2.4
+Medak,False,2026-10-29,0.0,3.9,0.0,NR,0.2,2.3
+Medak,False,2026-10-30,0.0,0.9,0.0,LD,0.0,2.2
+Medak,False,2026-11-01,0.9,2.1,0.0,D,0.9,3.0
+Medak,False,2026-11-02,0.0,0.7,0.0,NR,0.9,3.0
+Medak,False,2026-11-03,1.8,3.6,0.0,D,2.7,4.8
+Medak,False,2026-11-04,0.2,3.3,0.0,LD,2.9,5.0
+Medak,False,2026-11-05,0.0,2.4,0.0,LD,2.9,5.0
+Medak,False,2026-11-06,0.0,0.1,0.0,NR,2.9,5.0
+Medak,False,2026-11-07,0.3,0.2,0.0,E,3.2,5.3
+Medak,False,2026-11-08,0.1,0.7,0.0,LD,2.4,5.4
+Medak,False,2026-11-09,0.0,0.2,0.0,LD,2.4,5.4
+Medak,False,2026-11-10,0.0,0.0,0.0,E,0.6,5.4
+Medak,False,2026-11-11,0.1,0.1,0.0,D,0.5,5.5
+Medak,False,2026-11-12,0.0,0.1,0.0,LD,0.5,5.5
+Medak,False,2026-11-13,0.0,0.9,0.0,NR,0.5,5.5
+Medak,False,2026-11-14,0.0,0.9,0.0,NR,0.2,5.5
+Medak,False,2026-11-15,0.0,0.5,0.0,NR,0.1,5.5
+Medak,False,2026-11-16,0.0,0.0,0.0,NR,0.1,5.5
+Medak,False,2026-11-17,0.0,1.6,0.0,NR,0.1,5.5
+Medak,False,2026-11-18,0.0,2.0,0.0,NR,0.0,5.5
+Medak,False,2026-11-19,0.0,1.7,0.0,NR,0.0,5.4
+Medak,False,2026-11-20,0.0,0.6,0.0,NR,0.0,5.3
+Medak,False,2026-11-21,0.0,0.8,0.0,LD,0.0,3.9
+Medak,False,2026-11-22,0.1,0.0,0.0,LE,0.1,3.7
+Medak,False,2026-11-23,0.1,0.1,0.0,N,0.2,3.6
+Medak,False,2026-11-24,0.0,0.6,0.0,NR,0.2,3.6
+Medak,False,2026-11-25,0.0,0.3,0.0,NR,0.2,3.6
+Medak,False,2026-11-26,0.1,0.3,0.0,LD,0.3,3.7
+Medak,False,2026-11-27,0.2,0.3,0.0,D,0.5,3.9
+Medak,False,2026-11-28,0.1,0.3,0.0,LD,0.6,4.0
+Medchal-Malkajgiri,True,2026-08-19,2.7,2.1,0.0,E,2.7,2.7
+Medchal-Malkajgiri,True,2026-08-20,0.5,10.8,0.0,LD,3.2,3.2
+Medchal-Malkajgiri,True,2026-08-21,0.1,4.7,0.0,LD,3.3,3.3
+Medchal-Malkajgiri,True,2026-08-22,0.2,5.2,0.0,LD,3.5,3.5
+Medchal-Malkajgiri,True,2026-08-23,22.8,4.1,0.0,LE,26.3,26.3
+Medchal-Malkajgiri,True,2026-08-24,8.7,7.0,0.0,E,35.0,35.0
+Medchal-Malkajgiri,True,2026-08-25,5.3,5.0,0.0,N,40.3,40.3
+Medchal-Malkajgiri,True,2026-08-26,5.2,11.2,0.0,D,42.8,45.5
+Medchal-Malkajgiri,True,2026-08-27,0.7,4.5,0.0,LD,43.0,46.2
+Medchal-Malkajgiri,True,2026-08-28,0.1,8.4,0.0,LD,43.0,46.3
+Medchal-Malkajgiri,True,2026-08-29,0.4,4.4,0.0,LD,43.2,46.7
+Medchal-Malkajgiri,True,2026-08-30,1.0,5.1,0.0,LD,21.4,47.7
+Medchal-Malkajgiri,True,2026-08-31,5.1,4.9,0.0,N,17.8,52.8
+Medchal-Malkajgiri,True,2026-09-01,0.0,3.9,0.0,LD,12.5,52.8
+Medchal-Malkajgiri,True,2026-09-02,4.5,5.2,0.0,N,11.8,57.3
+Medchal-Malkajgiri,True,2026-09-03,0.5,3.3,0.0,LD,11.6,57.8
+Medchal-Malkajgiri,True,2026-09-04,0.0,3.4,0.0,LD,11.5,57.8
+Medchal-Malkajgiri,True,2026-09-05,0.1,3.9,0.0,LD,11.2,57.9
+Medchal-Malkajgiri,True,2026-09-06,0.0,2.5,0.0,LD,10.2,57.9
+Medchal-Malkajgiri,True,2026-09-07,6.3,5.3,0.0,N,11.4,64.2
+Medchal-Malkajgiri,True,2026-09-08,0.2,2.5,0.0,LD,11.6,64.4
+Medchal-Malkajgiri,True,2026-09-09,0.1,4.7,0.0,LD,7.2,64.5
+Medchal-Malkajgiri,True,2026-09-10,0.1,4.4,0.0,LD,6.8,64.6
+Medchal-Malkajgiri,True,2026-09-11,0.0,4.9,0.0,NR,6.8,64.6
+Medchal-Malkajgiri,True,2026-09-12,2.7,4.7,0.0,D,9.4,67.3
+Medchal-Malkajgiri,True,2026-09-13,16.7,3.5,0.0,LE,26.1,84.0
+Medchal-Malkajgiri,True,2026-09-14,29.6,5.1,0.0,LE,49.4,113.6
+Medchal-Malkajgiri,True,2026-09-15,2.1,4.2,0.0,D,51.3,115.7
+Medchal-Malkajgiri,True,2026-09-16,0.5,5.8,0.0,LD,51.7,116.2
+Medchal-Malkajgiri,True,2026-09-17,0.0,7.4,0.0,LD,51.6,116.2
+Medchal-Malkajgiri,True,2026-09-18,2.5,6.4,0.0,LD,54.1,116.0
+Medchal-Malkajgiri,True,2026-09-19,0.0,5.7,0.0,LD,51.4,115.5
+Medchal-Malkajgiri,True,2026-09-20,1.7,6.0,0.0,LD,36.4,117.1
+Medchal-Malkajgiri,True,2026-09-21,6.2,11.2,0.0,D,13.0,123.1
+Medchal-Malkajgiri,True,2026-09-22,0.3,4.4,0.0,LD,11.2,100.6
+Medchal-Malkajgiri,True,2026-09-23,9.9,8.7,0.0,N,20.6,101.8
+Medchal-Malkajgiri,True,2026-09-24,6.0,3.1,0.0,LE,26.6,102.5
+Medchal-Malkajgiri,True,2026-09-25,0.1,6.9,0.0,LD,24.2,97.4
+Medchal-Malkajgiri,True,2026-09-26,0.0,5.2,0.0,LD,24.2,96.7
+Medchal-Malkajgiri,True,2026-09-27,0.0,4.4,0.0,LD,22.5,96.6
+Medchal-Malkajgiri,True,2026-09-28,0.0,3.4,0.0,LD,16.3,96.2
+Medchal-Malkajgiri,True,2026-09-29,0.0,3.5,0.0,NR,16.0,95.2
+Medchal-Malkajgiri,True,2026-09-30,0.0,7.8,0.0,LD,6.1,90.1
+Medchal-Malkajgiri,True,2026-10-01,0.0,7.2,0.0,NR,0.1,90.1
+Medchal-Malkajgiri,True,2026-10-02,0.0,4.9,0.0,NR,0.0,85.6
+Medchal-Malkajgiri,True,2026-10-03,0.0,6.7,0.0,NR,0.0,85.1
+Medchal-Malkajgiri,True,2026-10-04,0.3,2.3,0.0,LD,0.3,85.4
+Medchal-Malkajgiri,True,2026-10-05,0.0,1.4,0.0,NR,0.3,85.3
+Medchal-Malkajgiri,True,2026-10-06,0.0,3.6,0.0,LD,0.3,85.3
+Medchal-Malkajgiri,True,2026-10-07,0.2,5.0,0.0,LD,0.5,79.2
+Medchal-Malkajgiri,True,2026-10-08,0.0,4.2,0.0,LD,0.5,79.0
+Medchal-Malkajgiri,True,2026-10-09,0.0,1.6,0.0,NR,0.5,78.9
+Medchal-Malkajgiri,True,2026-10-10,0.0,6.6,0.0,LD,0.5,78.8
+Medchal-Malkajgiri,True,2026-10-11,0.1,2.3,0.0,LD,0.3,78.9
+Medchal-Malkajgiri,True,2026-10-12,0.0,2.7,0.0,NR,0.3,76.2
+Medchal-Malkajgiri,True,2026-10-13,0.0,2.1,0.0,NR,0.3,59.5
+Medchal-Malkajgiri,True,2026-10-14,0.0,10.2,0.0,NR,0.1,29.9
+Medchal-Malkajgiri,True,2026-10-15,0.1,2.0,0.0,LD,0.2,27.9
+Medchal-Malkajgiri,True,2026-10-16,3.1,3.5,0.0,N,3.3,30.5
+Medchal-Malkajgiri,True,2026-10-17,0.2,4.2,0.0,LD,3.5,30.7
+Medchal-Malkajgiri,True,2026-10-18,0.2,4.5,0.0,LD,3.6,28.4
+Medchal-Malkajgiri,True,2026-10-19,0.0,1.9,0.0,LD,3.6,28.4
+Medchal-Malkajgiri,True,2026-10-20,0.0,0.7,0.0,NR,3.6,26.7
+Medchal-Malkajgiri,True,2026-10-21,0.2,2.5,0.0,LD,3.8,20.7
+Medchal-Malkajgiri,True,2026-10-22,0.1,2.1,0.0,LD,3.8,20.5
+Medchal-Malkajgiri,True,2026-10-23,0.1,1.2,0.0,LD,0.8,10.7
+Medchal-Malkajgiri,True,2026-10-24,0.1,2.8,0.0,LD,0.7,4.8
+Medchal-Malkajgiri,True,2026-10-25,0.1,3.9,0.0,LD,0.6,4.8
+Medchal-Malkajgiri,True,2026-10-26,0.0,1.9,0.0,NR,0.6,4.8
+Medchal-Malkajgiri,True,2026-10-27,0.0,1.1,0.0,NR,0.6,4.8
+Medchal-Malkajgiri,True,2026-10-28,0.0,0.3,0.0,LD,0.4,4.8
+Medchal-Malkajgiri,True,2026-10-29,0.2,4.0,0.0,LD,0.5,5.0
+Medchal-Malkajgiri,True,2026-10-30,0.0,3.0,0.0,NR,0.4,5.0
+Medchal-Malkajgiri,True,2026-11-01,2.3,1.5,0.0,E,2.6,7.3
+Medchal-Malkajgiri,True,2026-11-02,10.3,2.7,0.0,LE,12.8,17.6
+Medchal-Malkajgiri,True,2026-11-03,0.3,2.0,0.0,LD,13.1,17.9
+Medchal-Malkajgiri,True,2026-11-04,0.0,0.3,0.0,LD,13.1,17.6
+Medchal-Malkajgiri,True,2026-11-05,0.0,0.4,0.0,NR,13.1,17.6
+Medchal-Malkajgiri,True,2026-11-06,0.0,0.0,0.0,NR,12.9,17.6
+Medchal-Malkajgiri,True,2026-11-07,0.1,0.1,0.0,N,13.0,17.5
+Medchal-Malkajgiri,True,2026-11-08,0.0,0.7,0.0,NR,10.7,17.5
+Medchal-Malkajgiri,True,2026-11-09,0.2,0.9,0.0,LD,0.6,17.7
+Medchal-Malkajgiri,True,2026-11-10,0.0,0.3,0.0,NR,0.3,17.7
+Medchal-Malkajgiri,True,2026-11-11,0.0,0.3,0.0,NR,0.3,17.6
+Medchal-Malkajgiri,True,2026-11-12,0.0,0.0,0.0,LE,0.3,17.6
+Medchal-Malkajgiri,True,2026-11-13,0.2,0.0,0.0,LE,0.5,17.8
+Medchal-Malkajgiri,True,2026-11-14,0.0,0.8,0.0,NR,0.4,17.8
+Medchal-Malkajgiri,True,2026-11-15,0.0,2.1,0.0,NR,0.4,17.7
+Medchal-Malkajgiri,True,2026-11-16,0.2,0.1,0.0,E,0.4,14.8
+Medchal-Malkajgiri,True,2026-11-17,0.0,0.9,0.0,LD,0.4,14.6
+Medchal-Malkajgiri,True,2026-11-18,0.0,6.2,0.0,NR,0.4,14.4
+Medchal-Malkajgiri,True,2026-11-19,0.0,1.4,0.0,NR,0.4,14.4
+Medchal-Malkajgiri,True,2026-11-20,0.0,0.2,0.0,NR,0.2,14.4
+Medchal-Malkajgiri,True,2026-11-21,0.0,0.0,0.0,NR,0.2,14.2
+Medchal-Malkajgiri,True,2026-11-22,0.6,0.0,0.0,LE,0.8,14.7
+Medchal-Malkajgiri,True,2026-11-23,0.0,0.0,0.0,LE,0.6,14.6
+Medchal-Malkajgiri,True,2026-11-24,0.0,0.6,0.0,NR,0.6,14.5
+Medchal-Malkajgiri,True,2026-11-25,0.0,0.0,0.0,NR,0.6,14.4
+Medchal-Malkajgiri,True,2026-11-26,0.0,0.0,0.0,NR,0.6,14.4
+Medchal-Malkajgiri,True,2026-11-27,18.1,0.1,17991.0,LE,18.7,32.5
+Medchal-Malkajgiri,True,2026-11-28,0.1,0.2,0.0,LD,18.8,32.6
+Mulugu,False,2026-08-19,8.5,10.2,0.0,N,8.5,8.5
+Mulugu,False,2026-08-20,1.6,13.3,0.0,LD,10.1,10.1
+Mulugu,False,2026-08-21,0.5,10.7,0.0,LD,10.6,10.6
+Mulugu,False,2026-08-22,0.0,8.1,0.0,NR,10.6,10.6
+Mulugu,False,2026-08-23,12.2,8.0,0.0,E,22.8,22.8
+Mulugu,False,2026-08-24,20.4,9.2,0.0,LE,43.2,43.2
+Mulugu,False,2026-08-25,12.4,7.3,0.0,LE,55.6,55.6
+Mulugu,False,2026-08-26,1.4,4.7,0.0,LD,48.5,57.0
+Mulugu,False,2026-08-27,4.7,10.7,0.0,D,51.6,61.7
+Mulugu,False,2026-08-28,1.5,9.0,0.0,LD,52.6,63.2
+Mulugu,False,2026-08-29,0.7,7.8,0.0,LD,53.3,63.9
+Mulugu,False,2026-08-30,2.0,8.5,0.0,LD,43.1,65.9
+Mulugu,False,2026-08-31,1.2,7.3,0.0,LD,23.9,67.1
+Mulugu,False,2026-09-01,0.4,5.5,0.0,LD,11.9,67.5
+Mulugu,False,2026-09-02,0.0,7.5,0.0,LD,10.5,67.5
+Mulugu,False,2026-09-03,0.2,6.1,0.0,LD,6.0,67.7
+Mulugu,False,2026-09-04,3.9,7.1,0.0,D,8.4,71.6
+Mulugu,False,2026-09-05,0.6,7.4,0.0,LD,8.3,72.2
+Mulugu,False,2026-09-06,0.9,8.9,0.0,LD,7.2,73.1
+Mulugu,False,2026-09-07,15.8,8.2,0.0,LE,21.8,88.9
+Mulugu,False,2026-09-08,0.0,5.7,0.0,NR,21.4,88.9
+Mulugu,False,2026-09-09,0.0,3.2,0.0,NR,21.4,88.9
+Mulugu,False,2026-09-10,0.0,5.6,0.0,NR,21.2,88.9
+Mulugu,False,2026-09-11,0.8,4.8,0.0,LD,18.1,89.7
+Mulugu,False,2026-09-12,12.4,9.2,0.0,E,29.9,102.1
+Mulugu,False,2026-09-13,34.8,7.5,0.0,LE,63.8,136.9
+Mulugu,False,2026-09-14,1.0,5.8,0.0,LD,49.0,137.9
+Mulugu,False,2026-09-15,10.0,7.1,0.0,E,59.0,147.9
+Mulugu,False,2026-09-16,0.0,3.6,0.0,NR,59.0,147.9
+Mulugu,False,2026-09-17,0.0,7.2,0.0,LD,59.0,147.9
+Mulugu,False,2026-09-18,3.1,5.7,0.0,D,61.3,142.5
+Mulugu,False,2026-09-19,1.1,7.9,0.0,LD,50.0,142.0
+Mulugu,False,2026-09-20,14.2,5.2,0.0,LE,29.4,155.7
+Mulugu,False,2026-09-21,0.9,9.7,0.0,LD,29.3,156.6
+Mulugu,False,2026-09-22,0.0,4.2,0.0,NR,19.3,144.4
+Mulugu,False,2026-09-23,8.4,5.2,0.0,LE,27.7,132.4
+Mulugu,False,2026-09-24,20.1,4.2,0.0,LE,47.8,140.1
+Mulugu,False,2026-09-25,10.8,4.4,0.0,LE,55.5,149.5
+Mulugu,False,2026-09-26,18.4,4.8,0.0,LE,72.8,163.2
+Mulugu,False,2026-09-27,0.0,1.8,0.0,LD,58.6,161.7
+Mulugu,False,2026-09-28,0.0,2.8,0.0,NR,57.7,161.0
+Mulugu,False,2026-09-29,0.0,2.4,0.0,NR,57.7,159.0
+Mulugu,False,2026-09-30,0.0,6.3,0.0,NR,49.3,157.8
+Mulugu,False,2026-10-01,0.0,5.7,0.0,NR,29.2,157.4
+Mulugu,False,2026-10-02,0.0,5.5,0.0,NR,18.4,157.4
+Mulugu,False,2026-10-03,0.0,5.2,0.0,NR,0.0,157.2
+Mulugu,False,2026-10-04,1.1,3.3,0.0,LD,1.1,154.4
+Mulugu,False,2026-10-05,0.0,2.6,0.0,NR,1.1,153.8
+Mulugu,False,2026-10-06,0.0,5.8,0.0,NR,1.1,152.9
+Mulugu,False,2026-10-07,2.2,4.5,0.0,D,3.3,139.3
+Mulugu,False,2026-10-08,0.0,4.5,0.0,NR,3.3,139.3
+Mulugu,False,2026-10-09,0.2,2.2,0.0,LD,3.5,139.5
+Mulugu,False,2026-10-10,0.0,2.1,0.0,NR,3.5,139.5
+Mulugu,False,2026-10-11,0.2,4.2,0.0,LD,2.6,138.9
+Mulugu,False,2026-10-12,0.0,3.0,0.0,LD,2.6,126.5
+Mulugu,False,2026-10-13,0.1,2.0,0.0,LD,2.7,91.8
+Mulugu,False,2026-10-14,0.0,2.7,0.0,LD,0.5,90.8
+Mulugu,False,2026-10-15,0.1,2.1,0.0,LD,0.6,80.9
+Mulugu,False,2026-10-16,4.1,1.9,0.0,LE,4.5,85.0
+Mulugu,False,2026-10-17,0.0,4.5,0.0,LD,4.5,85.0
+Mulugu,False,2026-10-18,0.2,2.2,0.0,LD,4.5,82.1
+Mulugu,False,2026-10-19,0.0,2.0,0.0,LD,4.5,81.0
+Mulugu,False,2026-10-20,0.0,3.3,0.0,LD,4.4,66.8
+Mulugu,False,2026-10-21,0.0,3.0,0.0,NR,4.4,65.9
+Mulugu,False,2026-10-22,0.1,2.0,0.0,LD,4.4,66.0
+Mulugu,False,2026-10-23,0.1,1.7,0.0,LD,0.4,57.7
+Mulugu,False,2026-10-24,0.0,3.0,0.0,NR,0.4,37.6
+Mulugu,False,2026-10-25,0.0,1.8,0.0,NR,0.2,26.8
+Mulugu,False,2026-10-26,0.0,0.9,0.0,NR,0.2,8.4
+Mulugu,False,2026-10-27,0.0,1.5,0.0,NR,0.2,8.4
+Mulugu,False,2026-10-28,3.2,1.2,0.0,LE,3.4,11.6
+Mulugu,False,2026-10-29,8.1,3.2,0.0,LE,11.4,19.7
+Mulugu,False,2026-10-30,0.8,1.2,0.0,D,12.1,20.5
+Mulugu,False,2026-11-01,1.0,1.8,0.0,D,13.1,21.5
+Mulugu,False,2026-11-02,8.6,3.1,0.0,LE,21.7,30.1
+Mulugu,False,2026-11-03,1.6,4.6,0.0,LD,23.3,31.7
+Mulugu,False,2026-11-04,4.0,1.7,0.0,LE,27.3,34.6
+Mulugu,False,2026-11-05,0.4,0.8,0.0,D,24.5,35.0
+Mulugu,False,2026-11-06,0.1,0.0,0.0,LE,16.5,35.1
+Mulugu,False,2026-11-07,0.0,0.1,0.0,LD,15.7,32.9
+Mulugu,False,2026-11-08,0.0,0.5,0.0,NR,14.7,32.9
+Mulugu,False,2026-11-09,0.0,0.2,0.0,LD,6.1,32.7
+Mulugu,False,2026-11-10,0.1,0.3,0.0,LD,4.6,32.8
+Mulugu,False,2026-11-11,0.0,0.1,0.0,NR,0.6,32.6
+Mulugu,False,2026-11-12,0.0,0.0,0.0,LE,0.2,32.6
+Mulugu,False,2026-11-13,0.0,0.7,0.0,LD,0.1,32.5
+Mulugu,False,2026-11-14,0.0,0.6,0.0,LD,0.1,32.5
+Mulugu,False,2026-11-15,0.1,1.3,0.0,LD,0.2,32.5
+Mulugu,False,2026-11-16,0.0,0.3,0.0,NR,0.2,28.4
+Mulugu,False,2026-11-17,0.5,0.9,0.0,D,0.6,28.9
+Mulugu,False,2026-11-18,0.0,1.8,0.0,NR,0.6,28.7
+Mulugu,False,2026-11-19,0.1,0.6,0.0,LD,0.7,28.8
+Mulugu,False,2026-11-20,0.2,0.9,0.0,LD,0.9,29.0
+Mulugu,False,2026-11-21,0.0,0.1,0.0,NR,0.9,29.0
+Mulugu,False,2026-11-22,0.0,0.3,0.0,LD,0.8,28.9
+Mulugu,False,2026-11-23,0.0,0.3,0.0,NR,0.8,28.8
+Mulugu,False,2026-11-24,0.0,0.1,0.0,NR,0.3,28.8
+Mulugu,False,2026-11-25,0.0,0.0,0.0,LE,0.3,28.8
+Mulugu,False,2026-11-26,3.2,0.0,32000.0,LE,3.4,32.0
+Mulugu,False,2026-11-27,0.1,0.3,0.0,LD,3.3,32.1
+Mulugu,False,2026-11-28,0.0,0.3,0.0,NR,3.3,28.9
+Nagarkurnool,False,2026-08-19,1.7,3.8,0.0,D,1.7,1.7
+Nagarkurnool,False,2026-08-20,0.1,5.7,0.0,LD,1.8,1.8
+Nagarkurnool,False,2026-08-21,0.0,5.1,0.0,NR,1.8,1.8
+Nagarkurnool,False,2026-08-22,0.0,3.8,0.0,NR,1.8,1.8
+Nagarkurnool,False,2026-08-23,0.3,4.0,0.0,LD,2.1,2.1
+Nagarkurnool,False,2026-08-24,16.8,4.6,0.0,LE,18.9,18.9
+Nagarkurnool,False,2026-08-25,1.2,4.7,0.0,LD,20.1,20.1
+Nagarkurnool,False,2026-08-26,0.9,5.1,0.0,LD,19.3,21.0
+Nagarkurnool,False,2026-08-27,1.8,5.1,0.0,LD,21.0,22.8
+Nagarkurnool,False,2026-08-28,0.0,5.2,0.0,LD,21.0,22.8
+Nagarkurnool,False,2026-08-29,0.1,3.7,0.0,LD,21.1,22.9
+Nagarkurnool,False,2026-08-30,1.6,5.9,0.0,LD,22.4,24.5
+Nagarkurnool,False,2026-08-31,0.1,3.8,0.0,LD,5.7,24.6
+Nagarkurnool,False,2026-09-01,0.0,4.1,0.0,NR,4.5,24.6
+Nagarkurnool,False,2026-09-02,0.0,5.2,0.0,NR,3.6,24.6
+Nagarkurnool,False,2026-09-03,0.2,5.4,0.0,LD,2.0,24.8
+Nagarkurnool,False,2026-09-04,0.7,2.6,0.0,LD,2.7,25.5
+Nagarkurnool,False,2026-09-05,0.0,3.6,0.0,LD,2.6,25.5
+Nagarkurnool,False,2026-09-06,0.0,3.7,0.0,LD,1.0,25.5
+Nagarkurnool,False,2026-09-07,0.1,4.2,0.0,LD,1.0,25.6
+Nagarkurnool,False,2026-09-08,0.9,3.8,0.0,LD,1.9,26.5
+Nagarkurnool,False,2026-09-09,0.2,3.7,0.0,LD,2.1,26.7
+Nagarkurnool,False,2026-09-10,0.0,2.9,0.0,NR,1.9,26.7
+Nagarkurnool,False,2026-09-11,0.0,5.2,0.0,NR,1.2,26.7
+Nagarkurnool,False,2026-09-12,0.0,5.2,0.0,NR,1.2,26.7
+Nagarkurnool,False,2026-09-13,2.6,3.9,0.0,D,3.8,29.3
+Nagarkurnool,False,2026-09-14,0.0,3.8,0.0,LD,3.7,29.3
+Nagarkurnool,False,2026-09-15,0.0,4.5,0.0,NR,2.8,29.3
+Nagarkurnool,False,2026-09-16,0.1,6.8,0.0,LD,2.7,29.4
+Nagarkurnool,False,2026-09-17,0.0,5.9,0.0,NR,2.7,29.4
+Nagarkurnool,False,2026-09-18,3.7,5.2,0.0,D,6.4,31.4
+Nagarkurnool,False,2026-09-19,5.4,4.6,0.0,N,11.8,36.7
+Nagarkurnool,False,2026-09-20,20.5,6.3,0.0,LE,29.7,57.2
+Nagarkurnool,False,2026-09-21,0.8,7.6,0.0,LD,30.5,58.0
+Nagarkurnool,False,2026-09-22,7.3,7.4,0.0,N,37.8,65.0
+Nagarkurnool,False,2026-09-23,10.4,4.9,0.0,LE,48.1,58.6
+Nagarkurnool,False,2026-09-24,17.8,3.9,0.0,LE,65.9,75.2
+Nagarkurnool,False,2026-09-25,1.2,4.6,0.0,LD,63.4,75.5
+Nagarkurnool,False,2026-09-26,0.0,4.9,0.0,LD,58.0,73.7
+Nagarkurnool,False,2026-09-27,0.0,5.0,0.0,NR,37.5,73.7
+Nagarkurnool,False,2026-09-28,0.0,4.2,0.0,LD,36.7,73.6
+Nagarkurnool,False,2026-09-29,0.1,4.9,0.0,LD,29.5,72.1
+Nagarkurnool,False,2026-09-30,0.0,10.2,0.0,LD,19.1,72.0
+Nagarkurnool,False,2026-10-01,0.1,10.6,0.0,LD,1.4,72.1
+Nagarkurnool,False,2026-10-02,0.0,5.5,0.0,NR,0.2,72.1
+Nagarkurnool,False,2026-10-03,0.0,5.0,0.0,NR,0.2,71.9
+Nagarkurnool,False,2026-10-04,0.1,4.6,0.0,LD,0.3,71.3
+Nagarkurnool,False,2026-10-05,0.0,3.1,0.0,NR,0.3,71.3
+Nagarkurnool,False,2026-10-06,0.0,4.1,0.0,NR,0.2,71.3
+Nagarkurnool,False,2026-10-07,0.0,3.3,0.0,NR,0.2,71.2
+Nagarkurnool,False,2026-10-08,0.1,3.7,0.0,LD,0.2,70.4
+Nagarkurnool,False,2026-10-09,0.0,3.7,0.0,NR,0.2,70.2
+Nagarkurnool,False,2026-10-10,0.0,6.6,0.0,NR,0.2,70.2
+Nagarkurnool,False,2026-10-11,0.0,2.6,0.0,NR,0.1,70.2
+Nagarkurnool,False,2026-10-12,0.0,2.3,0.0,NR,0.1,70.2
+Nagarkurnool,False,2026-10-13,0.0,2.9,0.0,NR,0.1,67.6
+Nagarkurnool,False,2026-10-14,0.0,3.1,0.0,NR,0.1,67.6
+Nagarkurnool,False,2026-10-15,0.0,2.7,0.0,LD,0.0,67.6
+Nagarkurnool,False,2026-10-16,0.0,3.2,0.0,NR,0.0,67.5
+Nagarkurnool,False,2026-10-17,0.4,2.8,0.0,LD,0.4,67.9
+Nagarkurnool,False,2026-10-18,7.9,2.8,0.0,LE,8.3,72.1
+Nagarkurnool,False,2026-10-19,0.0,3.1,0.0,LD,8.3,66.7
+Nagarkurnool,False,2026-10-20,0.0,2.7,0.0,NR,8.3,46.2
+Nagarkurnool,False,2026-10-21,0.1,1.6,0.0,LD,8.4,45.5
+Nagarkurnool,False,2026-10-22,0.0,1.7,0.0,NR,8.4,38.2
+Nagarkurnool,False,2026-10-23,0.0,2.8,0.0,LD,8.4,27.8
+Nagarkurnool,False,2026-10-24,1.3,2.9,0.0,D,9.3,11.3
+Nagarkurnool,False,2026-10-25,0.0,2.9,0.0,NR,1.4,10.1
+Nagarkurnool,False,2026-10-26,0.1,1.7,0.0,LD,1.5,10.2
+Nagarkurnool,False,2026-10-27,0.0,1.5,0.0,NR,1.5,10.2
+Nagarkurnool,False,2026-10-28,0.0,1.6,0.0,NR,1.4,10.2
+Nagarkurnool,False,2026-10-29,0.0,3.4,0.0,NR,1.4,10.1
+Nagarkurnool,False,2026-10-30,0.0,1.3,0.0,NR,1.4,10.1
+Nagarkurnool,False,2026-11-01,0.8,3.3,0.0,LD,0.9,10.8
+Nagarkurnool,False,2026-11-02,0.4,3.4,0.0,LD,1.3,11.2
+Nagarkurnool,False,2026-11-03,0.2,1.4,0.0,LD,1.4,11.4
+Nagarkurnool,False,2026-11-04,0.1,2.2,0.0,LD,1.5,11.4
+Nagarkurnool,False,2026-11-05,0.2,0.8,0.0,LD,1.7,11.6
+Nagarkurnool,False,2026-11-06,0.0,0.4,0.0,NR,1.7,11.6
+Nagarkurnool,False,2026-11-07,0.0,0.4,0.0,NR,1.7,11.6
+Nagarkurnool,False,2026-11-08,0.0,1.3,0.0,NR,0.9,11.5
+Nagarkurnool,False,2026-11-09,0.0,0.7,0.0,LD,0.5,11.5
+Nagarkurnool,False,2026-11-10,0.0,0.3,0.0,NR,0.3,11.5
+Nagarkurnool,False,2026-11-11,0.0,0.0,0.0,NR,0.2,11.5
+Nagarkurnool,False,2026-11-12,0.2,0.2,0.0,E,0.2,11.7
+Nagarkurnool,False,2026-11-13,0.0,0.7,0.0,NR,0.2,11.7
+Nagarkurnool,False,2026-11-14,0.0,0.3,0.0,NR,0.2,11.7
+Nagarkurnool,False,2026-11-15,0.1,0.1,0.0,D,0.3,11.8
+Nagarkurnool,False,2026-11-16,0.2,0.4,0.0,D,0.5,12.0
+Nagarkurnool,False,2026-11-17,0.1,1.9,0.0,LD,0.6,11.7
+Nagarkurnool,False,2026-11-18,0.0,2.1,0.0,NR,0.6,3.8
+Nagarkurnool,False,2026-11-19,0.0,0.2,0.0,NR,0.4,3.8
+Nagarkurnool,False,2026-11-20,0.0,0.2,0.0,LD,0.4,3.8
+Nagarkurnool,False,2026-11-21,0.0,0.6,0.0,LD,0.4,3.7
+Nagarkurnool,False,2026-11-22,0.0,0.0,0.0,LE,0.3,3.7
+Nagarkurnool,False,2026-11-23,0.0,0.5,0.0,NR,0.1,3.7
+Nagarkurnool,False,2026-11-24,0.0,0.3,0.0,NR,0.0,2.4
+Nagarkurnool,False,2026-11-25,0.3,0.3,0.0,N,0.3,2.7
+Nagarkurnool,False,2026-11-26,0.0,0.7,0.0,NR,0.3,2.6
+Nagarkurnool,False,2026-11-27,3.0,0.3,0.0,LE,3.3,5.6
+Nagarkurnool,False,2026-11-28,0.0,0.4,0.0,LD,3.3,5.6
+Nalgonda,False,2026-08-19,5.0,4.7,0.0,N,5.0,5.0
+Nalgonda,False,2026-08-20,1.5,5.9,0.0,LD,6.5,6.5
+Nalgonda,False,2026-08-21,0.2,4.6,0.0,LD,6.7,6.7
+Nalgonda,False,2026-08-22,1.1,2.2,0.0,D,7.8,7.8
+Nalgonda,False,2026-08-23,5.1,7.4,0.0,D,12.9,12.9
+Nalgonda,False,2026-08-24,5.4,5.8,0.0,N,18.3,18.3
+Nalgonda,False,2026-08-25,1.6,4.4,0.0,LD,19.9,19.9
+Nalgonda,False,2026-08-26,0.3,5.3,0.0,LD,15.2,20.2
+Nalgonda,False,2026-08-27,1.4,4.9,0.0,LD,15.1,21.6
+Nalgonda,False,2026-08-28,0.2,4.3,0.0,LD,15.1,21.8
+Nalgonda,False,2026-08-29,0.7,3.1,0.0,LD,14.7,22.5
+Nalgonda,False,2026-08-30,1.9,4.3,0.0,D,11.5,24.4
+Nalgonda,False,2026-08-31,0.8,7.9,0.0,LD,6.9,25.2
+Nalgonda,False,2026-09-01,0.4,4.0,0.0,LD,5.7,25.6
+Nalgonda,False,2026-09-02,1.0,2.7,0.0,LD,6.4,26.6
+Nalgonda,False,2026-09-03,0.4,3.7,0.0,LD,5.4,27.0
+Nalgonda,False,2026-09-04,1.5,3.2,0.0,D,6.7,28.5
+Nalgonda,False,2026-09-05,0.0,3.4,0.0,LD,6.0,28.5
+Nalgonda,False,2026-09-06,0.2,6.0,0.0,LD,4.3,28.7
+Nalgonda,False,2026-09-07,4.7,3.4,0.0,E,8.2,33.4
+Nalgonda,False,2026-09-08,10.4,5.3,0.0,LE,18.2,43.8
+Nalgonda,False,2026-09-09,0.6,4.8,0.0,LD,17.8,44.4
+Nalgonda,False,2026-09-10,0.8,3.0,0.0,LD,18.2,45.2
+Nalgonda,False,2026-09-11,2.5,4.4,0.0,D,19.2,47.7
+Nalgonda,False,2026-09-12,0.8,6.0,0.0,LD,20.0,48.5
+Nalgonda,False,2026-09-13,12.0,6.3,0.0,LE,31.8,60.5
+Nalgonda,False,2026-09-14,1.2,5.7,0.0,LD,28.3,61.7
+Nalgonda,False,2026-09-15,1.1,3.7,0.0,LD,19.0,62.8
+Nalgonda,False,2026-09-16,2.9,5.3,0.0,D,21.3,65.7
+Nalgonda,False,2026-09-17,1.3,5.7,0.0,LD,21.8,67.0
+Nalgonda,False,2026-09-18,1.8,7.9,0.0,LD,21.1,63.8
+Nalgonda,False,2026-09-19,5.1,5.7,0.0,N,25.4,67.4
+Nalgonda,False,2026-09-20,1.9,8.9,0.0,LD,15.3,69.1
+Nalgonda,False,2026-09-21,0.1,8.1,0.0,LD,14.2,68.1
+Nalgonda,False,2026-09-22,1.0,8.4,0.0,LD,14.1,64.0
+Nalgonda,False,2026-09-23,7.0,8.2,0.0,N,18.2,65.6
+Nalgonda,False,2026-09-24,18.3,5.9,0.0,LE,35.2,82.3
+Nalgonda,False,2026-09-25,5.7,6.9,0.0,N,39.1,87.7
+Nalgonda,False,2026-09-26,0.1,4.3,0.0,LD,34.1,86.4
+Nalgonda,False,2026-09-27,0.1,4.0,0.0,LD,32.3,86.3
+Nalgonda,False,2026-09-28,0.6,3.5,0.0,LD,32.8,86.2
+Nalgonda,False,2026-09-29,2.4,3.2,0.0,D,34.2,86.7
+Nalgonda,False,2026-09-30,0.0,10.9,0.0,LD,27.2,85.9
+Nalgonda,False,2026-10-01,0.1,4.6,0.0,LD,9.0,85.6
+Nalgonda,False,2026-10-02,0.0,3.9,0.0,NR,3.3,84.6
+Nalgonda,False,2026-10-03,0.3,9.1,0.0,LD,3.5,84.5
+Nalgonda,False,2026-10-04,0.0,4.2,0.0,NR,3.4,83.0
+Nalgonda,False,2026-10-05,0.0,6.6,0.0,NR,2.8,83.0
+Nalgonda,False,2026-10-06,0.0,9.2,0.0,LD,0.4,82.8
+Nalgonda,False,2026-10-07,0.7,3.1,0.0,LD,1.1,78.8
+Nalgonda,False,2026-10-08,0.0,2.1,0.0,LD,1.0,68.4
+Nalgonda,False,2026-10-09,0.0,3.3,0.0,NR,1.0,67.8
+Nalgonda,False,2026-10-10,0.0,3.8,0.0,NR,0.7,67.0
+Nalgonda,False,2026-10-11,0.0,2.6,0.0,LD,0.7,64.5
+Nalgonda,False,2026-10-12,0.0,3.2,0.0,NR,0.7,63.7
+Nalgonda,False,2026-10-13,0.0,1.6,0.0,NR,0.7,51.7
+Nalgonda,False,2026-10-14,0.0,4.4,0.0,NR,0.0,50.5
+Nalgonda,False,2026-10-15,0.0,2.1,0.0,NR,0.0,49.4
+Nalgonda,False,2026-10-16,0.1,2.2,0.0,LD,0.1,46.6
+Nalgonda,False,2026-10-17,0.0,1.5,0.0,LD,0.1,45.3
+Nalgonda,False,2026-10-18,1.2,4.9,0.0,LD,1.3,44.7
+Nalgonda,False,2026-10-19,0.0,3.8,0.0,NR,1.3,39.6
+Nalgonda,False,2026-10-20,0.0,3.6,0.0,LD,1.3,37.7
+Nalgonda,False,2026-10-21,0.1,3.1,0.0,LD,1.4,37.7
+Nalgonda,False,2026-10-22,0.4,2.9,0.0,LD,1.8,37.1
+Nalgonda,False,2026-10-23,0.0,3.3,0.0,LD,1.7,30.1
+Nalgonda,False,2026-10-24,0.1,4.6,0.0,LD,1.8,11.9
+Nalgonda,False,2026-10-25,0.0,3.7,0.0,LD,0.6,6.2
+Nalgonda,False,2026-10-26,0.0,3.8,0.0,NR,0.6,6.1
+Nalgonda,False,2026-10-27,0.0,1.6,0.0,LD,0.6,6.0
+Nalgonda,False,2026-10-28,0.1,2.7,0.0,LD,0.6,5.5
+Nalgonda,False,2026-10-29,0.5,4.6,0.0,LD,0.7,3.6
+Nalgonda,False,2026-10-30,0.0,3.2,0.0,LD,0.7,3.6
+Nalgonda,False,2026-11-01,0.2,2.8,0.0,LD,0.8,3.7
+Nalgonda,False,2026-11-02,0.2,3.5,0.0,LD,1.0,3.9
+Nalgonda,False,2026-11-03,1.8,3.1,0.0,D,2.8,5.4
+Nalgonda,False,2026-11-04,1.9,5.1,0.0,LD,4.7,7.3
+Nalgonda,False,2026-11-05,0.5,2.7,0.0,LD,5.1,7.8
+Nalgonda,False,2026-11-06,0.0,2.0,0.0,LD,4.6,7.8
+Nalgonda,False,2026-11-07,0.2,1.7,0.0,LD,4.8,7.3
+Nalgonda,False,2026-11-08,0.1,1.7,0.0,LD,4.7,7.4
+Nalgonda,False,2026-11-09,0.0,1.0,0.0,NR,4.5,7.4
+Nalgonda,False,2026-11-10,0.0,0.9,0.0,LD,2.7,7.4
+Nalgonda,False,2026-11-11,0.0,0.6,0.0,NR,0.8,7.4
+Nalgonda,False,2026-11-12,0.0,0.3,0.0,NR,0.3,7.4
+Nalgonda,False,2026-11-13,0.0,2.4,0.0,NR,0.3,7.4
+Nalgonda,False,2026-11-14,0.0,0.5,0.0,NR,0.1,7.4
+Nalgonda,False,2026-11-15,0.0,0.4,0.0,NR,0.0,7.4
+Nalgonda,False,2026-11-16,0.0,1.3,0.0,NR,0.0,7.3
+Nalgonda,False,2026-11-17,0.0,1.7,0.0,NR,0.0,7.3
+Nalgonda,False,2026-11-18,0.0,2.1,0.0,NR,0.0,6.1
+Nalgonda,False,2026-11-19,0.0,0.7,0.0,NR,0.0,6.1
+Nalgonda,False,2026-11-20,0.0,0.5,0.0,NR,0.0,6.1
+Nalgonda,False,2026-11-21,0.0,0.3,0.0,LD,0.0,6.0
+Nalgonda,False,2026-11-22,0.0,0.2,0.0,NR,0.0,5.6
+Nalgonda,False,2026-11-23,0.0,0.9,0.0,NR,0.0,5.6
+Nalgonda,False,2026-11-24,0.0,0.2,0.0,NR,0.0,5.5
+Nalgonda,False,2026-11-25,1.9,0.1,0.0,LE,1.9,7.4
+Nalgonda,False,2026-11-26,0.3,0.7,0.0,D,2.2,7.7
+Nalgonda,False,2026-11-27,0.0,0.9,0.0,NR,2.2,7.7
+Nalgonda,False,2026-11-28,0.0,0.4,0.0,NR,2.2,7.6
+Narayanpet,False,2026-08-19,4.2,3.3,0.0,E,4.2,4.2
+Narayanpet,False,2026-08-20,0.8,6.3,0.0,LD,5.0,5.0
+Narayanpet,False,2026-08-21,0.0,3.3,0.0,LD,5.0,5.0
+Narayanpet,False,2026-08-22,0.1,4.5,0.0,LD,5.1,5.1
+Narayanpet,False,2026-08-23,1.6,3.7,0.0,D,6.7,6.7
+Narayanpet,False,2026-08-24,27.2,4.4,0.0,LE,33.9,33.9
+Narayanpet,False,2026-08-25,1.8,4.4,0.0,LD,35.7,35.7
+Narayanpet,False,2026-08-26,0.4,6.9,0.0,LD,31.9,36.1
+Narayanpet,False,2026-08-27,0.0,6.2,0.0,NR,31.1,36.1
+Narayanpet,False,2026-08-28,0.0,4.2,0.0,LD,31.1,36.1
+Narayanpet,False,2026-08-29,0.2,5.5,0.0,LD,31.2,36.3
+Narayanpet,False,2026-08-30,0.8,4.4,0.0,LD,30.4,37.1
+Narayanpet,False,2026-08-31,0.0,4.4,0.0,NR,3.2,37.1
+Narayanpet,False,2026-09-01,0.0,3.6,0.0,NR,1.4,37.1
+Narayanpet,False,2026-09-02,0.0,3.6,0.0,LD,1.0,37.1
+Narayanpet,False,2026-09-03,0.2,5.6,0.0,LD,1.2,37.3
+Narayanpet,False,2026-09-04,2.5,3.0,0.0,N,3.7,39.8
+Narayanpet,False,2026-09-05,0.0,3.1,0.0,NR,3.5,39.8
+Narayanpet,False,2026-09-06,0.0,3.3,0.0,NR,2.7,39.8
+Narayanpet,False,2026-09-07,0.0,4.5,0.0,NR,2.7,39.8
+Narayanpet,False,2026-09-08,0.6,3.4,0.0,LD,3.3,40.4
+Narayanpet,False,2026-09-09,0.0,5.4,0.0,LD,3.3,40.4
+Narayanpet,False,2026-09-10,0.0,3.3,0.0,LD,3.1,40.4
+Narayanpet,False,2026-09-11,0.0,3.5,0.0,LD,0.6,40.4
+Narayanpet,False,2026-09-12,2.8,6.2,0.0,D,3.4,43.2
+Narayanpet,False,2026-09-13,0.2,1.0,0.0,LD,3.6,43.4
+Narayanpet,False,2026-09-14,0.0,3.0,0.0,NR,3.6,43.4
+Narayanpet,False,2026-09-15,0.4,6.3,0.0,LD,3.4,43.8
+Narayanpet,False,2026-09-16,0.2,5.7,0.0,LD,3.6,44.0
+Narayanpet,False,2026-09-17,0.0,5.4,0.0,NR,3.6,44.0
+Narayanpet,False,2026-09-18,0.0,4.6,0.0,NR,3.6,39.8
+Narayanpet,False,2026-09-19,5.7,5.0,0.0,N,6.5,44.7
+Narayanpet,False,2026-09-20,13.3,5.0,0.0,LE,19.6,58.0
+Narayanpet,False,2026-09-21,1.8,4.2,0.0,D,21.4,59.7
+Narayanpet,False,2026-09-22,3.4,3.5,0.0,N,24.4,61.5
+Narayanpet,False,2026-09-23,12.4,3.6,0.0,LE,36.6,46.7
+Narayanpet,False,2026-09-24,11.4,2.5,0.0,LE,48.0,56.3
+Narayanpet,False,2026-09-25,0.2,4.4,0.0,LD,48.2,56.1
+Narayanpet,False,2026-09-26,0.1,6.3,0.0,LD,42.6,56.2
+Narayanpet,False,2026-09-27,0.0,3.9,0.0,LD,29.3,56.2
+Narayanpet,False,2026-09-28,0.0,2.9,0.0,NR,27.5,56.0
+Narayanpet,False,2026-09-29,0.0,4.0,0.0,NR,24.1,55.2
+Narayanpet,False,2026-09-30,0.0,4.9,0.0,LD,11.7,55.2
+Narayanpet,False,2026-10-01,0.0,3.9,0.0,NR,0.3,55.2
+Narayanpet,False,2026-10-02,0.0,6.7,0.0,NR,0.1,55.2
+Narayanpet,False,2026-10-03,0.0,5.6,0.0,NR,0.0,55.0
+Narayanpet,False,2026-10-04,0.1,3.5,0.0,LD,0.1,52.6
+Narayanpet,False,2026-10-05,0.0,1.7,0.0,NR,0.1,52.6
+Narayanpet,False,2026-10-06,0.0,4.3,0.0,NR,0.1,52.6
+Narayanpet,False,2026-10-07,0.0,2.2,0.0,NR,0.1,52.6
+Narayanpet,False,2026-10-08,0.0,2.5,0.0,NR,0.1,52.0
+Narayanpet,False,2026-10-09,0.0,2.1,0.0,NR,0.1,52.0
+Narayanpet,False,2026-10-10,0.0,6.9,0.0,NR,0.1,52.0
+Narayanpet,False,2026-10-11,0.0,2.4,0.0,NR,0.0,52.0
+Narayanpet,False,2026-10-12,0.0,2.2,0.0,NR,0.0,49.2
+Narayanpet,False,2026-10-13,0.0,3.2,0.0,NR,0.0,49.0
+Narayanpet,False,2026-10-14,0.0,2.9,0.0,NR,0.0,49.0
+Narayanpet,False,2026-10-15,0.0,2.1,0.0,NR,0.0,48.6
+Narayanpet,False,2026-10-16,0.0,3.2,0.0,NR,0.0,48.4
+Narayanpet,False,2026-10-17,0.0,2.5,0.0,NR,0.0,48.4
+Narayanpet,False,2026-10-18,2.3,3.0,0.0,D,2.3,50.7
+Narayanpet,False,2026-10-19,1.4,2.0,0.0,D,3.7,46.4
+Narayanpet,False,2026-10-20,0.0,0.9,0.0,LD,3.7,33.1
+Narayanpet,False,2026-10-21,0.0,1.2,0.0,NR,3.7,31.3
+Narayanpet,False,2026-10-22,0.0,1.7,0.0,NR,3.7,27.9
+Narayanpet,False,2026-10-23,0.0,1.3,0.0,NR,3.7,15.5
+Narayanpet,False,2026-10-24,0.0,1.6,0.0,LD,3.7,4.1
+Narayanpet,False,2026-10-25,0.0,1.2,0.0,NR,1.4,3.9
+Narayanpet,False,2026-10-26,0.0,2.3,0.0,NR,0.0,3.8
+Narayanpet,False,2026-10-27,0.0,1.5,0.0,NR,0.0,3.8
+Narayanpet,False,2026-10-28,0.0,0.6,0.0,NR,0.0,3.8
+Narayanpet,False,2026-10-29,0.0,2.1,0.0,NR,0.0,3.8
+Narayanpet,False,2026-10-30,0.0,0.2,0.0,LD,0.0,3.8
+Narayanpet,False,2026-11-01,0.0,2.1,0.0,NR,0.0,3.8
+Narayanpet,False,2026-11-02,0.0,1.1,0.0,NR,0.0,3.8
+Narayanpet,False,2026-11-03,10.1,1.0,0.0,LE,10.1,13.9
+Narayanpet,False,2026-11-04,0.0,0.4,0.0,LD,10.1,13.8
+Narayanpet,False,2026-11-05,0.0,0.3,0.0,NR,10.1,13.8
+Narayanpet,False,2026-11-06,0.0,0.1,0.0,NR,10.1,13.8
+Narayanpet,False,2026-11-07,3.0,0.3,0.0,LE,13.1,16.8
+Narayanpet,False,2026-11-08,2.2,0.5,0.0,LE,15.3,19.0
+Narayanpet,False,2026-11-09,0.0,0.6,0.0,NR,15.3,19.0
+Narayanpet,False,2026-11-10,0.0,0.1,0.0,NR,5.2,19.0
+Narayanpet,False,2026-11-11,0.0,0.2,0.0,NR,5.2,19.0
+Narayanpet,False,2026-11-12,0.0,0.7,0.0,NR,5.2,19.0
+Narayanpet,False,2026-11-13,0.0,1.0,0.0,NR,5.2,19.0
+Narayanpet,False,2026-11-14,0.0,0.2,0.0,NR,2.2,19.0
+Narayanpet,False,2026-11-15,0.0,0.1,0.0,NR,0.0,19.0
+Narayanpet,False,2026-11-16,0.0,0.1,0.0,NR,0.0,19.0
+Narayanpet,False,2026-11-17,0.0,2.0,0.0,NR,0.0,19.0
+Narayanpet,False,2026-11-18,0.0,2.6,0.0,NR,0.0,16.7
+Narayanpet,False,2026-11-19,0.0,0.5,0.0,NR,0.0,15.3
+Narayanpet,False,2026-11-20,0.0,0.6,0.0,NR,0.0,15.3
+Narayanpet,False,2026-11-21,0.0,0.6,0.0,NR,0.0,15.3
+Narayanpet,False,2026-11-22,0.0,0.4,0.0,NR,0.0,15.3
+Narayanpet,False,2026-11-23,0.0,0.3,0.0,NR,0.0,15.3
+Narayanpet,False,2026-11-24,0.0,0.1,0.0,NR,0.0,15.3
+Narayanpet,False,2026-11-25,0.0,0.1,0.0,NR,0.0,15.3
+Narayanpet,False,2026-11-26,0.2,0.2,0.0,N,0.2,15.5
+Narayanpet,False,2026-11-27,0.0,0.1,0.0,NR,0.2,15.5
+Narayanpet,False,2026-11-28,0.0,0.3,0.0,NR,0.2,15.5
+Nirmal,False,2026-08-19,9.2,6.8,0.0,E,9.2,9.2
+Nirmal,False,2026-08-20,1.2,11.5,0.0,LD,10.4,10.4
+Nirmal,False,2026-08-21,1.2,8.8,0.0,LD,11.6,11.6
+Nirmal,False,2026-08-22,0.6,9.2,0.0,LD,12.2,12.2
+Nirmal,False,2026-08-23,3.3,11.8,0.0,LD,15.5,15.5
+Nirmal,False,2026-08-24,14.2,7.0,0.0,LE,29.7,29.7
+Nirmal,False,2026-08-25,4.8,8.7,0.0,D,34.5,34.5
+Nirmal,False,2026-08-26,1.5,6.5,0.0,LD,26.8,36.0
+Nirmal,False,2026-08-27,5.0,7.0,0.0,D,30.6,41.0
+Nirmal,False,2026-08-28,0.3,6.2,0.0,LD,29.7,41.3
+Nirmal,False,2026-08-29,0.2,6.5,0.0,LD,29.3,41.5
+Nirmal,False,2026-08-30,2.0,9.3,0.0,LD,28.0,43.5
+Nirmal,False,2026-08-31,2.0,10.2,0.0,LD,15.8,45.5
+Nirmal,False,2026-09-01,0.1,6.1,0.0,LD,11.1,45.6
+Nirmal,False,2026-09-02,0.2,6.0,0.0,LD,9.8,45.8
+Nirmal,False,2026-09-03,1.9,6.8,0.0,LD,6.7,47.7
+Nirmal,False,2026-09-04,0.3,5.6,0.0,LD,6.7,48.0
+Nirmal,False,2026-09-05,0.1,7.1,0.0,LD,6.6,48.1
+Nirmal,False,2026-09-06,0.4,7.0,0.0,LD,5.0,48.5
+Nirmal,False,2026-09-07,0.6,5.5,0.0,LD,3.6,49.1
+Nirmal,False,2026-09-08,0.6,11.8,0.0,LD,4.1,49.7
+Nirmal,False,2026-09-09,0.1,5.3,0.0,LD,4.0,49.8
+Nirmal,False,2026-09-10,3.7,5.4,0.0,D,5.8,53.5
+Nirmal,False,2026-09-11,0.4,4.5,0.0,LD,5.9,53.9
+Nirmal,False,2026-09-12,3.8,5.8,0.0,D,9.6,57.7
+Nirmal,False,2026-09-13,14.8,4.6,0.0,LE,24.0,72.5
+Nirmal,False,2026-09-14,4.8,2.1,0.0,LE,28.2,77.3
+Nirmal,False,2026-09-15,1.4,4.1,0.0,LD,29.0,78.7
+Nirmal,False,2026-09-16,0.6,4.7,0.0,LD,29.5,79.3
+Nirmal,False,2026-09-17,0.0,5.8,0.0,NR,25.8,79.3
+Nirmal,False,2026-09-18,3.5,5.2,0.0,D,28.9,73.6
+Nirmal,False,2026-09-19,0.0,5.4,0.0,NR,25.1,72.4
+Nirmal,False,2026-09-20,2.8,6.1,0.0,D,13.1,74.0
+Nirmal,False,2026-09-21,11.5,6.4,0.0,LE,19.8,84.9
+Nirmal,False,2026-09-22,5.6,6.5,0.0,N,24.0,87.2
+Nirmal,False,2026-09-23,4.9,7.0,0.0,D,28.3,77.9
+Nirmal,False,2026-09-24,6.3,5.2,0.0,E,34.6,79.4
+Nirmal,False,2026-09-25,1.0,4.4,0.0,LD,32.1,78.9
+Nirmal,False,2026-09-26,0.0,3.8,0.0,LD,32.1,73.9
+Nirmal,False,2026-09-27,0.0,2.6,0.0,LD,29.3,73.6
+Nirmal,False,2026-09-28,0.0,3.1,0.0,NR,17.8,73.4
+Nirmal,False,2026-09-29,0.0,3.5,0.0,NR,12.2,71.4
+Nirmal,False,2026-09-30,0.0,5.1,0.0,NR,7.3,69.4
+Nirmal,False,2026-10-01,0.0,4.3,0.0,LD,1.0,69.3
+Nirmal,False,2026-10-02,0.0,4.1,0.0,NR,0.0,69.1
+Nirmal,False,2026-10-03,0.0,6.5,0.0,NR,0.0,67.2
+Nirmal,False,2026-10-04,0.7,2.9,0.0,LD,0.7,67.6
+Nirmal,False,2026-10-05,0.0,2.9,0.0,NR,0.7,67.5
+Nirmal,False,2026-10-06,0.1,3.2,0.0,LD,0.8,67.2
+Nirmal,False,2026-10-07,0.0,3.8,0.0,NR,0.8,66.6
+Nirmal,False,2026-10-08,0.1,1.6,0.0,LD,0.9,66.1
+Nirmal,False,2026-10-09,0.0,1.9,0.0,NR,0.9,66.0
+Nirmal,False,2026-10-10,0.0,2.8,0.0,NR,0.9,62.3
+Nirmal,False,2026-10-11,0.0,3.1,0.0,NR,0.2,61.9
+Nirmal,False,2026-10-12,0.0,4.3,0.0,LD,0.2,58.1
+Nirmal,False,2026-10-13,0.1,1.1,0.0,LD,0.2,43.4
+Nirmal,False,2026-10-14,0.0,1.0,0.0,NR,0.2,38.6
+Nirmal,False,2026-10-15,0.0,1.1,0.0,NR,0.1,37.2
+Nirmal,False,2026-10-16,0.0,1.6,0.0,NR,0.1,36.6
+Nirmal,False,2026-10-17,0.0,3.4,0.0,NR,0.1,36.6
+Nirmal,False,2026-10-18,0.0,2.7,0.0,LD,0.1,33.1
+Nirmal,False,2026-10-19,0.5,5.8,0.0,LD,0.6,33.6
+Nirmal,False,2026-10-20,0.0,5.2,0.0,LD,0.5,30.8
+Nirmal,False,2026-10-21,0.0,4.5,0.0,LD,0.5,19.3
+Nirmal,False,2026-10-22,0.0,2.4,0.0,NR,0.5,13.7
+Nirmal,False,2026-10-23,0.0,2.5,0.0,NR,0.5,8.8
+Nirmal,False,2026-10-24,0.0,1.9,0.0,LD,0.5,2.5
+Nirmal,False,2026-10-25,0.0,1.5,0.0,NR,0.5,1.5
+Nirmal,False,2026-10-26,0.0,2.0,0.0,LD,0.0,1.5
+Nirmal,False,2026-10-27,0.0,1.7,0.0,LD,0.0,1.5
+Nirmal,False,2026-10-28,0.0,2.0,0.0,LD,0.0,1.5
+Nirmal,False,2026-10-29,0.1,1.2,0.0,LD,0.1,1.6
+Nirmal,False,2026-10-30,0.0,0.8,0.0,LD,0.1,1.6
+Nirmal,False,2026-11-01,0.1,1.2,0.0,LD,0.2,1.7
+Nirmal,False,2026-11-02,0.0,1.0,0.0,LD,0.2,1.7
+Nirmal,False,2026-11-03,0.0,1.1,0.0,NR,0.2,1.7
+Nirmal,False,2026-11-04,2.3,0.7,0.0,LE,2.5,3.3
+Nirmal,False,2026-11-05,0.1,0.5,0.0,LD,2.6,3.4
+Nirmal,False,2026-11-06,0.0,0.2,0.0,NR,2.5,3.3
+Nirmal,False,2026-11-07,0.0,0.0,0.0,NR,2.5,3.3
+Nirmal,False,2026-11-08,0.1,0.5,0.0,LD,2.5,3.3
+Nirmal,False,2026-11-09,0.0,0.5,0.0,NR,2.5,3.3
+Nirmal,False,2026-11-10,0.0,0.3,0.0,LD,2.5,3.3
+Nirmal,False,2026-11-11,0.0,0.1,0.0,LD,0.2,3.3
+Nirmal,False,2026-11-12,0.1,1.7,0.0,LD,0.2,3.4
+Nirmal,False,2026-11-13,0.1,0.4,0.0,LD,0.3,3.4
+Nirmal,False,2026-11-14,0.1,0.2,0.0,LD,0.4,3.5
+Nirmal,False,2026-11-15,0.0,0.4,0.0,LD,0.3,3.5
+Nirmal,False,2026-11-16,0.1,0.1,0.0,N,0.4,3.6
+Nirmal,False,2026-11-17,0.1,0.6,0.0,LD,0.5,3.7
+Nirmal,False,2026-11-18,1.2,1.0,0.0,E,1.7,4.9
+Nirmal,False,2026-11-19,0.1,1.7,0.0,LD,1.7,4.5
+Nirmal,False,2026-11-20,0.1,0.4,0.0,LD,1.7,4.6
+Nirmal,False,2026-11-21,0.1,0.2,0.0,D,1.7,4.7
+Nirmal,False,2026-11-22,0.1,0.1,0.0,N,1.8,4.8
+Nirmal,False,2026-11-23,0.1,0.4,0.0,LD,1.8,4.9
+Nirmal,False,2026-11-24,0.1,0.0,0.0,LE,1.8,5.0
+Nirmal,False,2026-11-25,0.0,0.2,0.0,NR,0.6,5.0
+Nirmal,False,2026-11-26,0.0,0.5,0.0,NR,0.5,5.0
+Nirmal,False,2026-11-27,0.0,0.2,0.0,NR,0.4,5.0
+Nirmal,False,2026-11-28,0.0,0.1,0.0,NR,0.3,5.0
+Nizamabad,False,2026-08-19,9.3,6.1,0.0,E,9.3,9.3
+Nizamabad,False,2026-08-20,1.0,12.9,0.0,LD,10.3,10.3
+Nizamabad,False,2026-08-21,0.1,12.4,0.0,LD,10.4,10.4
+Nizamabad,False,2026-08-22,0.5,8.5,0.0,LD,10.9,10.9
+Nizamabad,False,2026-08-23,9.6,9.9,0.0,N,20.5,20.5
+Nizamabad,False,2026-08-24,23.8,7.0,0.0,LE,44.3,44.3
+Nizamabad,False,2026-08-25,6.8,7.1,0.0,N,51.1,51.1
+Nizamabad,False,2026-08-26,3.9,6.1,0.0,D,45.7,55.0
+Nizamabad,False,2026-08-27,0.6,8.6,0.0,LD,45.3,55.6
+Nizamabad,False,2026-08-28,0.3,5.5,0.0,LD,45.5,55.9
+Nizamabad,False,2026-08-29,0.0,4.3,0.0,LD,45.0,55.9
+Nizamabad,False,2026-08-30,4.7,9.4,0.0,D,40.1,60.6
+Nizamabad,False,2026-08-31,0.4,10.8,0.0,LD,16.7,61.0
+Nizamabad,False,2026-09-01,0.1,5.6,0.0,LD,10.0,61.1
+Nizamabad,False,2026-09-02,0.7,6.9,0.0,LD,6.8,61.8
+Nizamabad,False,2026-09-03,1.5,7.0,0.0,LD,7.7,63.3
+Nizamabad,False,2026-09-04,0.1,4.8,0.0,LD,7.5,63.4
+Nizamabad,False,2026-09-05,0.7,6.2,0.0,LD,8.2,64.1
+Nizamabad,False,2026-09-06,5.5,7.1,0.0,D,9.0,69.6
+Nizamabad,False,2026-09-07,0.0,5.2,0.0,NR,8.6,69.6
+Nizamabad,False,2026-09-08,0.2,8.2,0.0,LD,8.7,69.8
+Nizamabad,False,2026-09-09,0.0,4.0,0.0,NR,8.0,69.8
+Nizamabad,False,2026-09-10,1.9,4.4,0.0,D,8.4,71.7
+Nizamabad,False,2026-09-11,5.0,5.1,0.0,N,13.3,76.7
+Nizamabad,False,2026-09-12,5.1,6.6,0.0,D,17.7,81.8
+Nizamabad,False,2026-09-13,11.4,4.0,0.0,LE,23.6,93.2
+Nizamabad,False,2026-09-14,16.6,2.5,0.0,LE,40.2,109.8
+Nizamabad,False,2026-09-15,1.9,4.9,0.0,LD,41.9,111.7
+Nizamabad,False,2026-09-16,0.0,3.9,0.0,NR,41.9,111.7
+Nizamabad,False,2026-09-17,0.2,4.9,0.0,LD,40.2,111.9
+Nizamabad,False,2026-09-18,18.5,5.9,0.0,LE,53.7,121.1
+Nizamabad,False,2026-09-19,0.1,3.4,0.0,LD,48.7,120.2
+Nizamabad,False,2026-09-20,0.9,6.0,0.0,LD,38.2,121.0
+Nizamabad,False,2026-09-21,7.1,7.7,0.0,N,28.7,127.6
+Nizamabad,False,2026-09-22,6.1,5.0,0.0,E,32.9,124.1
+Nizamabad,False,2026-09-23,4.9,5.1,0.0,N,37.8,105.2
+Nizamabad,False,2026-09-24,6.4,8.0,0.0,D,44.0,104.8
+Nizamabad,False,2026-09-25,0.9,4.3,0.0,LD,26.4,101.8
+Nizamabad,False,2026-09-26,0.6,4.0,0.0,LD,26.9,101.8
+Nizamabad,False,2026-09-27,0.0,3.6,0.0,NR,26.0,101.5
+Nizamabad,False,2026-09-28,0.0,2.6,0.0,NR,18.9,101.5
+Nizamabad,False,2026-09-29,0.0,3.2,0.0,NR,12.8,96.8
+Nizamabad,False,2026-09-30,0.0,4.4,0.0,NR,7.9,96.4
+Nizamabad,False,2026-10-01,0.0,5.0,0.0,NR,1.5,96.3
+Nizamabad,False,2026-10-02,0.0,4.5,0.0,NR,0.6,95.6
+Nizamabad,False,2026-10-03,0.0,3.7,0.0,NR,0.0,94.1
+Nizamabad,False,2026-10-04,0.0,1.9,0.0,NR,0.0,94.0
+Nizamabad,False,2026-10-05,0.0,1.4,0.0,NR,0.0,93.3
+Nizamabad,False,2026-10-06,0.0,6.7,0.0,NR,0.0,87.8
+Nizamabad,False,2026-10-07,0.0,4.5,0.0,NR,0.0,87.8
+Nizamabad,False,2026-10-08,0.0,2.2,0.0,NR,0.0,87.6
+Nizamabad,False,2026-10-09,0.0,2.0,0.0,NR,0.0,87.6
+Nizamabad,False,2026-10-10,0.0,4.4,0.0,NR,0.0,85.7
+Nizamabad,False,2026-10-11,0.0,2.9,0.0,NR,0.0,80.7
+Nizamabad,False,2026-10-12,0.0,1.4,0.0,NR,0.0,75.6
+Nizamabad,False,2026-10-13,0.0,2.0,0.0,NR,0.0,64.2
+Nizamabad,False,2026-10-14,0.0,2.5,0.0,NR,0.0,47.6
+Nizamabad,False,2026-10-15,0.0,1.4,0.0,NR,0.0,45.7
+Nizamabad,False,2026-10-16,0.0,2.1,0.0,NR,0.0,45.7
+Nizamabad,False,2026-10-17,0.0,5.8,0.0,NR,0.0,45.5
+Nizamabad,False,2026-10-18,0.0,2.9,0.0,NR,0.0,27.0
+Nizamabad,False,2026-10-19,0.0,7.9,0.0,NR,0.0,26.9
+Nizamabad,False,2026-10-20,0.0,2.3,0.0,NR,0.0,26.0
+Nizamabad,False,2026-10-21,0.0,2.4,0.0,NR,0.0,18.9
+Nizamabad,False,2026-10-22,0.0,2.4,0.0,NR,0.0,12.8
+Nizamabad,False,2026-10-23,0.0,2.4,0.0,NR,0.0,7.9
+Nizamabad,False,2026-10-24,0.0,0.8,0.0,NR,0.0,1.5
+Nizamabad,False,2026-10-25,0.0,1.5,0.0,NR,0.0,0.6
+Nizamabad,False,2026-10-26,0.0,1.4,0.0,LD,0.0,0.0
+Nizamabad,False,2026-10-27,0.0,1.4,0.0,NR,0.0,0.0
+Nizamabad,False,2026-10-28,0.0,0.7,0.0,NR,0.0,0.0
+Nizamabad,False,2026-10-29,0.0,2.1,0.0,NR,0.0,0.0
+Nizamabad,False,2026-10-30,0.0,0.8,0.0,NR,0.0,0.0
+Nizamabad,False,2026-11-01,0.0,1.3,0.0,NR,0.0,0.0
+Nizamabad,False,2026-11-02,0.0,2.1,0.0,NR,0.0,0.0
+Nizamabad,False,2026-11-03,0.3,2.4,0.0,LD,0.3,0.3
+Nizamabad,False,2026-11-04,0.0,1.1,0.0,NR,0.3,0.3
+Nizamabad,False,2026-11-05,0.0,0.3,0.0,NR,0.3,0.3
+Nizamabad,False,2026-11-06,0.0,0.2,0.0,NR,0.3,0.3
+Nizamabad,False,2026-11-07,0.0,0.1,0.0,NR,0.3,0.3
+Nizamabad,False,2026-11-08,0.0,0.4,0.0,NR,0.3,0.3
+Nizamabad,False,2026-11-09,0.0,0.0,0.0,NR,0.3,0.3
+Nizamabad,False,2026-11-10,0.0,0.2,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-11,0.0,0.1,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-12,0.0,1.0,0.0,LD,0.0,0.3
+Nizamabad,False,2026-11-13,0.0,0.3,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-14,0.0,0.4,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-15,0.0,0.4,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-16,0.0,0.5,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-17,0.0,0.2,0.0,LD,0.0,0.3
+Nizamabad,False,2026-11-18,0.0,1.8,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-19,0.0,1.8,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-20,0.0,0.0,0.0,NR,0.0,0.3
+Nizamabad,False,2026-11-21,0.2,0.8,0.0,LD,0.2,0.5
+Nizamabad,False,2026-11-22,0.0,0.1,0.0,NR,0.2,0.5
+Nizamabad,False,2026-11-23,0.0,0.3,0.0,NR,0.2,0.5
+Nizamabad,False,2026-11-24,0.0,0.1,0.0,NR,0.2,0.5
+Nizamabad,False,2026-11-25,0.0,0.1,0.0,NR,0.2,0.5
+Nizamabad,False,2026-11-26,0.0,0.2,0.0,NR,0.2,0.5
+Nizamabad,False,2026-11-27,0.0,0.1,0.0,NR,0.2,0.5
+Nizamabad,False,2026-11-28,0.0,0.1,0.0,NR,0.0,0.5
+Peddapalli,False,2026-08-19,8.6,7.1,0.0,E,8.6,8.6
+Peddapalli,False,2026-08-20,0.1,11.2,0.0,LD,8.7,8.7
+Peddapalli,False,2026-08-21,0.2,9.6,0.0,LD,8.9,8.9
+Peddapalli,False,2026-08-22,0.0,8.7,0.0,LD,8.9,8.9
+Peddapalli,False,2026-08-23,12.7,10.0,0.0,E,21.6,21.6
+Peddapalli,False,2026-08-24,15.5,5.9,0.0,LE,37.1,37.1
+Peddapalli,False,2026-08-25,4.3,5.2,0.0,N,41.4,41.4
+Peddapalli,False,2026-08-26,0.0,3.8,0.0,LD,32.8,41.4
+Peddapalli,False,2026-08-27,5.0,6.5,0.0,D,37.7,46.4
+Peddapalli,False,2026-08-28,0.5,6.4,0.0,LD,38.0,46.9
+Peddapalli,False,2026-08-29,0.1,7.1,0.0,LD,38.1,47.0
+Peddapalli,False,2026-08-30,8.7,7.3,0.0,E,34.1,55.7
+Peddapalli,False,2026-08-31,1.1,7.9,0.0,LD,19.7,56.8
+Peddapalli,False,2026-09-01,0.1,5.3,0.0,LD,15.5,56.9
+Peddapalli,False,2026-09-02,0.1,6.7,0.0,LD,15.6,57.0
+Peddapalli,False,2026-09-03,0.2,5.1,0.0,LD,10.8,57.2
+Peddapalli,False,2026-09-04,3.5,6.9,0.0,D,13.8,60.7
+Peddapalli,False,2026-09-05,0.1,3.4,0.0,LD,13.8,60.8
+Peddapalli,False,2026-09-06,2.0,6.2,0.0,LD,7.1,62.8
+Peddapalli,False,2026-09-07,0.1,9.1,0.0,LD,6.1,62.9
+Peddapalli,False,2026-09-08,0.0,6.8,0.0,LD,6.0,62.9
+Peddapalli,False,2026-09-09,0.6,3.0,0.0,LD,6.5,63.5
+Peddapalli,False,2026-09-10,2.5,5.6,0.0,D,8.8,66.0
+Peddapalli,False,2026-09-11,1.8,5.0,0.0,LD,7.1,67.8
+Peddapalli,False,2026-09-12,10.3,7.9,0.0,E,17.3,78.1
+Peddapalli,False,2026-09-13,31.9,3.6,0.0,LE,47.2,110.0
+Peddapalli,False,2026-09-14,29.5,4.3,0.0,LE,76.6,139.5
+Peddapalli,False,2026-09-15,7.2,6.0,0.0,E,83.8,146.7
+Peddapalli,False,2026-09-16,0.0,4.1,0.0,NR,83.2,146.7
+Peddapalli,False,2026-09-17,0.0,6.2,0.0,NR,80.7,146.7
+Peddapalli,False,2026-09-18,3.0,10.3,0.0,LD,81.9,141.1
+Peddapalli,False,2026-09-19,0.2,9.5,0.0,LD,71.8,141.2
+Peddapalli,False,2026-09-20,0.7,6.5,0.0,LD,40.6,141.7
+Peddapalli,False,2026-09-21,6.6,9.1,0.0,D,17.7,148.3
+Peddapalli,False,2026-09-22,0.0,5.1,0.0,NR,10.5,135.6
+Peddapalli,False,2026-09-23,3.2,5.5,0.0,D,13.7,123.3
+Peddapalli,False,2026-09-24,35.8,4.3,0.0,LE,49.5,154.8
+Peddapalli,False,2026-09-25,10.6,7.0,0.0,E,57.1,165.4
+Peddapalli,False,2026-09-26,7.6,5.2,0.0,E,64.5,168.0
+Peddapalli,False,2026-09-27,0.0,3.9,0.0,NR,63.8,167.5
+Peddapalli,False,2026-09-28,0.0,2.9,0.0,NR,57.2,167.4
+Peddapalli,False,2026-09-29,0.0,2.3,0.0,LD,57.2,158.7
+Peddapalli,False,2026-09-30,0.1,6.4,0.0,LD,54.1,157.7
+Peddapalli,False,2026-10-01,0.0,4.6,0.0,NR,18.3,157.6
+Peddapalli,False,2026-10-02,0.0,5.9,0.0,LD,7.7,157.5
+Peddapalli,False,2026-10-03,0.0,4.8,0.0,NR,0.1,157.3
+Peddapalli,False,2026-10-04,0.4,3.9,0.0,LD,0.5,154.2
+Peddapalli,False,2026-10-05,0.0,2.1,0.0,NR,0.5,154.1
+Peddapalli,False,2026-10-06,0.0,4.2,0.0,LD,0.5,152.1
+Peddapalli,False,2026-10-07,0.0,4.4,0.0,NR,0.4,152.0
+Peddapalli,False,2026-10-08,0.0,4.2,0.0,NR,0.4,152.0
+Peddapalli,False,2026-10-09,0.0,3.1,0.0,LD,0.4,151.4
+Peddapalli,False,2026-10-10,0.0,3.0,0.0,NR,0.4,148.9
+Peddapalli,False,2026-10-11,0.0,3.1,0.0,NR,0.0,147.1
+Peddapalli,False,2026-10-12,0.0,2.1,0.0,LD,0.0,136.8
+Peddapalli,False,2026-10-13,0.0,0.9,0.0,LD,0.0,104.9
+Peddapalli,False,2026-10-14,0.0,2.3,0.0,NR,0.0,75.4
+Peddapalli,False,2026-10-15,0.0,1.6,0.0,NR,0.0,68.2
+Peddapalli,False,2026-10-16,0.0,2.6,0.0,NR,0.0,68.2
+Peddapalli,False,2026-10-17,0.0,4.3,0.0,NR,0.0,68.2
+Peddapalli,False,2026-10-18,0.0,3.9,0.0,NR,0.0,65.2
+Peddapalli,False,2026-10-19,0.0,2.4,0.0,NR,0.0,65.0
+Peddapalli,False,2026-10-20,0.0,2.2,0.0,LD,0.0,64.3
+Peddapalli,False,2026-10-21,0.1,2.6,0.0,LD,0.1,57.8
+Peddapalli,False,2026-10-22,0.0,1.5,0.0,LD,0.1,57.8
+Peddapalli,False,2026-10-23,0.0,4.8,0.0,NR,0.1,54.6
+Peddapalli,False,2026-10-24,0.0,4.0,0.0,NR,0.1,18.8
+Peddapalli,False,2026-10-25,0.0,3.0,0.0,NR,0.1,8.2
+Peddapalli,False,2026-10-26,0.0,1.1,0.0,NR,0.1,0.6
+Peddapalli,False,2026-10-27,0.0,0.7,0.0,NR,0.1,0.6
+Peddapalli,False,2026-10-28,0.0,1.2,0.0,NR,0.0,0.6
+Peddapalli,False,2026-10-29,1.4,2.4,0.0,D,1.4,2.0
+Peddapalli,False,2026-10-30,0.1,0.9,0.0,LD,1.5,2.0
+Peddapalli,False,2026-11-01,0.0,2.4,0.0,NR,1.5,2.0
+Peddapalli,False,2026-11-02,0.1,1.4,0.0,LD,1.6,2.1
+Peddapalli,False,2026-11-03,0.0,2.0,0.0,LD,1.6,2.1
+Peddapalli,False,2026-11-04,0.0,0.9,0.0,LD,1.6,1.7
+Peddapalli,False,2026-11-05,1.7,0.2,0.0,LE,3.3,3.4
+Peddapalli,False,2026-11-06,0.0,0.1,0.0,NR,1.9,3.4
+Peddapalli,False,2026-11-07,0.0,0.1,0.0,NR,1.8,3.4
+Peddapalli,False,2026-11-08,0.0,0.4,0.0,NR,1.8,3.4
+Peddapalli,False,2026-11-09,0.0,0.4,0.0,NR,1.7,3.4
+Peddapalli,False,2026-11-10,0.0,0.7,0.0,NR,1.7,3.4
+Peddapalli,False,2026-11-11,0.0,0.1,0.0,NR,1.7,3.4
+Peddapalli,False,2026-11-12,0.0,1.4,0.0,NR,0.0,3.4
+Peddapalli,False,2026-11-13,0.0,0.6,0.0,NR,0.0,3.4
+Peddapalli,False,2026-11-14,0.0,0.6,0.0,NR,0.0,3.4
+Peddapalli,False,2026-11-15,0.0,0.3,0.0,NR,0.0,3.4
+Peddapalli,False,2026-11-16,0.0,0.8,0.0,NR,0.0,3.4
+Peddapalli,False,2026-11-17,0.0,0.5,0.0,NR,0.0,3.4
+Peddapalli,False,2026-11-18,0.0,2.0,0.0,NR,0.0,3.4
+Peddapalli,False,2026-11-19,0.0,0.3,0.0,LD,0.0,3.4
+Peddapalli,False,2026-11-20,0.0,0.1,0.0,NR,0.0,3.4
+Peddapalli,False,2026-11-21,0.0,0.3,0.0,NR,0.0,3.3
+Peddapalli,False,2026-11-22,0.0,0.1,0.0,NR,0.0,3.3
+Peddapalli,False,2026-11-23,0.0,0.6,0.0,NR,0.0,3.3
+Peddapalli,False,2026-11-24,0.0,0.1,0.0,NR,0.0,3.3
+Peddapalli,False,2026-11-25,0.0,0.1,0.0,NR,0.0,3.3
+Peddapalli,False,2026-11-26,0.0,0.1,0.0,NR,0.0,3.3
+Peddapalli,False,2026-11-27,0.4,0.4,0.0,N,0.4,3.7
+Peddapalli,False,2026-11-28,0.0,0.1,0.0,NR,0.4,3.7
+Rajanna Sircilla,False,2026-08-19,3.7,4.9,0.0,D,3.7,3.7
+Rajanna Sircilla,False,2026-08-20,1.8,9.6,0.0,LD,5.5,5.5
+Rajanna Sircilla,False,2026-08-21,0.0,5.4,0.0,LD,5.5,5.5
+Rajanna Sircilla,False,2026-08-22,0.0,6.3,0.0,LD,5.5,5.5
+Rajanna Sircilla,False,2026-08-23,19.8,7.7,0.0,LE,25.3,25.3
+Rajanna Sircilla,False,2026-08-24,11.1,6.5,0.0,LE,36.4,36.4
+Rajanna Sircilla,False,2026-08-25,5.8,5.4,0.0,N,42.2,42.2
+Rajanna Sircilla,False,2026-08-26,0.4,7.0,0.0,LD,38.9,42.6
+Rajanna Sircilla,False,2026-08-27,0.4,5.7,0.0,LD,37.5,43.0
+Rajanna Sircilla,False,2026-08-28,0.3,5.0,0.0,LD,37.8,43.3
+Rajanna Sircilla,False,2026-08-29,0.0,4.4,0.0,NR,37.8,43.3
+Rajanna Sircilla,False,2026-08-30,4.8,6.0,0.0,D,22.8,48.1
+Rajanna Sircilla,False,2026-08-31,0.7,9.0,0.0,LD,12.4,48.8
+Rajanna Sircilla,False,2026-09-01,0.0,5.7,0.0,NR,6.6,48.8
+Rajanna Sircilla,False,2026-09-02,0.2,6.3,0.0,LD,6.4,49.0
+Rajanna Sircilla,False,2026-09-03,0.5,4.6,0.0,LD,6.5,49.5
+Rajanna Sircilla,False,2026-09-04,0.5,4.0,0.0,LD,6.7,50.0
+Rajanna Sircilla,False,2026-09-05,1.2,3.8,0.0,LD,7.9,51.2
+Rajanna Sircilla,False,2026-09-06,3.0,3.5,0.0,N,6.1,54.2
+Rajanna Sircilla,False,2026-09-07,0.0,6.3,0.0,NR,5.4,54.2
+Rajanna Sircilla,False,2026-09-08,0.0,3.8,0.0,NR,5.4,54.2
+Rajanna Sircilla,False,2026-09-09,0.2,2.6,0.0,LD,5.4,54.4
+Rajanna Sircilla,False,2026-09-10,0.0,3.7,0.0,LD,4.9,54.4
+Rajanna Sircilla,False,2026-09-11,0.0,5.1,0.0,LD,4.4,54.4
+Rajanna Sircilla,False,2026-09-12,6.7,4.9,0.0,E,9.9,61.1
+Rajanna Sircilla,False,2026-09-13,14.0,4.5,0.0,LE,20.9,75.1
+Rajanna Sircilla,False,2026-09-14,26.5,3.2,0.0,LE,47.4,101.6
+Rajanna Sircilla,False,2026-09-15,9.1,5.3,0.0,LE,56.5,110.7
+Rajanna Sircilla,False,2026-09-16,0.7,5.6,0.0,LD,57.0,111.4
+Rajanna Sircilla,False,2026-09-17,0.0,7.6,0.0,LD,57.0,111.4
+Rajanna Sircilla,False,2026-09-18,5.6,4.9,0.0,N,62.6,113.3
+Rajanna Sircilla,False,2026-09-19,0.7,4.1,0.0,LD,56.6,112.2
+Rajanna Sircilla,False,2026-09-20,8.6,5.0,0.0,LE,51.2,120.8
+Rajanna Sircilla,False,2026-09-21,7.9,5.8,0.0,E,32.6,128.7
+Rajanna Sircilla,False,2026-09-22,7.3,4.5,0.0,LE,30.8,116.2
+Rajanna Sircilla,False,2026-09-23,2.7,7.9,0.0,LD,32.8,107.8
+Rajanna Sircilla,False,2026-09-24,47.4,6.5,0.0,LE,80.2,149.4
+Rajanna Sircilla,False,2026-09-25,7.3,6.0,0.0,E,81.9,156.3
+Rajanna Sircilla,False,2026-09-26,0.3,4.6,0.0,LD,81.5,156.2
+Rajanna Sircilla,False,2026-09-27,1.1,5.0,0.0,LD,74.0,157.0
+Rajanna Sircilla,False,2026-09-28,1.2,3.8,0.0,LD,67.3,158.2
+Rajanna Sircilla,False,2026-09-29,3.5,1.9,0.0,LE,63.5,156.9
+Rajanna Sircilla,False,2026-09-30,3.7,6.0,0.0,D,64.5,159.9
+Rajanna Sircilla,False,2026-10-01,15.9,3.2,0.0,LE,33.0,175.8
+Rajanna Sircilla,False,2026-10-02,1.9,6.5,0.0,LD,27.6,177.5
+Rajanna Sircilla,False,2026-10-03,6.7,5.6,0.0,E,34.0,183.7
+Rajanna Sircilla,False,2026-10-04,1.7,2.7,0.0,D,34.6,184.9
+Rajanna Sircilla,False,2026-10-05,0.7,0.9,0.0,D,34.1,184.4
+Rajanna Sircilla,False,2026-10-06,4.7,6.6,0.0,D,35.3,186.1
+Rajanna Sircilla,False,2026-10-07,1.0,2.1,0.0,D,32.6,187.1
+Rajanna Sircilla,False,2026-10-08,3.3,2.3,0.0,E,20.0,190.4
+Rajanna Sircilla,False,2026-10-09,10.2,2.7,0.0,LE,28.3,200.4
+Rajanna Sircilla,False,2026-10-10,1.0,5.1,0.0,LD,22.6,201.4
+Rajanna Sircilla,False,2026-10-11,1.4,2.6,0.0,D,22.3,202.8
+Rajanna Sircilla,False,2026-10-12,0.4,2.3,0.0,LD,22.0,196.5
+Rajanna Sircilla,False,2026-10-13,2.5,1.0,0.0,LE,19.8,185.0
+Rajanna Sircilla,False,2026-10-14,4.2,4.2,0.0,N,23.0,162.7
+Rajanna Sircilla,False,2026-10-15,1.1,2.3,0.0,D,20.8,154.7
+Rajanna Sircilla,False,2026-10-16,1.2,2.9,0.0,D,11.8,155.2
+Rajanna Sircilla,False,2026-10-17,0.6,3.7,0.0,LD,11.4,155.8
+Rajanna Sircilla,False,2026-10-18,1.5,5.1,0.0,LD,11.5,151.7
+Rajanna Sircilla,False,2026-10-19,0.7,4.0,0.0,LD,11.8,151.7
+Rajanna Sircilla,False,2026-10-20,0.3,1.4,0.0,LD,9.6,143.4
+Rajanna Sircilla,False,2026-10-21,1.6,3.1,0.0,D,7.0,137.1
+Rajanna Sircilla,False,2026-10-22,0.1,2.5,0.0,LD,6.0,129.9
+Rajanna Sircilla,False,2026-10-23,0.2,3.1,0.0,LD,5.0,127.4
+Rajanna Sircilla,False,2026-10-24,0.2,1.6,0.0,LD,4.6,80.2
+Rajanna Sircilla,False,2026-10-25,0.5,1.6,0.0,LD,3.6,73.4
+Rajanna Sircilla,False,2026-10-26,0.1,1.5,0.0,LD,3.0,73.2
+Rajanna Sircilla,False,2026-10-27,0.2,1.1,0.0,LD,2.9,72.3
+Rajanna Sircilla,False,2026-10-28,0.1,0.6,0.0,LD,1.4,71.2
+Rajanna Sircilla,False,2026-10-29,0.1,2.3,0.0,LD,1.4,67.8
+Rajanna Sircilla,False,2026-10-30,0.1,1.3,0.0,LD,1.3,64.2
+Rajanna Sircilla,False,2026-11-01,0.9,2.8,0.0,LD,2.0,49.2
+Rajanna Sircilla,False,2026-11-02,0.1,1.1,0.0,LD,1.6,47.4
+Rajanna Sircilla,False,2026-11-03,1.7,2.7,0.0,D,3.2,42.4
+Rajanna Sircilla,False,2026-11-04,6.7,1.7,0.0,LE,9.7,47.4
+Rajanna Sircilla,False,2026-11-05,0.1,0.4,0.0,LD,9.7,46.8
+Rajanna Sircilla,False,2026-11-06,0.5,0.4,0.0,E,10.1,42.6
+Rajanna Sircilla,False,2026-11-07,1.0,0.1,0.0,LE,11.0,42.6
+Rajanna Sircilla,False,2026-11-08,0.0,0.1,0.0,LD,10.1,39.3
+Rajanna Sircilla,False,2026-11-09,0.1,0.1,0.0,E,10.1,29.2
+Rajanna Sircilla,False,2026-11-10,0.2,0.2,0.0,N,8.6,28.4
+Rajanna Sircilla,False,2026-11-11,0.2,0.3,0.0,D,2.1,27.2
+Rajanna Sircilla,False,2026-11-12,1.2,0.2,0.0,LE,3.2,28.0
+Rajanna Sircilla,False,2026-11-13,0.1,0.2,0.0,D,2.8,25.6
+Rajanna Sircilla,False,2026-11-14,0.4,0.8,0.0,D,2.2,21.8
+Rajanna Sircilla,False,2026-11-15,0.0,0.1,0.0,NR,2.2,20.7
+Rajanna Sircilla,False,2026-11-16,1.0,0.3,0.0,LE,3.1,20.5
+Rajanna Sircilla,False,2026-11-17,0.3,0.7,0.0,D,3.2,20.2
+Rajanna Sircilla,False,2026-11-18,0.0,3.1,0.0,NR,3.0,18.7
+Rajanna Sircilla,False,2026-11-19,0.2,0.8,0.0,LD,2.0,18.2
+Rajanna Sircilla,False,2026-11-20,0.1,0.3,0.0,LD,2.0,18.0
+Rajanna Sircilla,False,2026-11-21,0.7,1.5,0.0,D,2.3,17.1
+Rajanna Sircilla,False,2026-11-22,0.1,0.1,0.0,E,2.4,17.1
+Rajanna Sircilla,False,2026-11-23,2.4,0.2,0.0,LE,3.8,19.3
+Rajanna Sircilla,False,2026-11-24,0.0,0.5,0.0,LD,3.5,19.1
+Rajanna Sircilla,False,2026-11-25,0.1,0.1,0.0,N,3.6,18.7
+Rajanna Sircilla,False,2026-11-26,0.2,0.8,0.0,LD,3.6,18.8
+Rajanna Sircilla,False,2026-11-27,0.2,0.2,0.0,N,3.7,18.8
+Rajanna Sircilla,False,2026-11-28,0.8,0.1,0.0,LE,3.8,19.5
+Rangareddy,True,2026-08-19,5.1,4.2,0.0,E,5.1,5.1
+Rangareddy,True,2026-08-20,3.2,8.1,0.0,LD,8.3,8.3
+Rangareddy,True,2026-08-21,0.2,4.3,0.0,LD,8.5,8.5
+Rangareddy,True,2026-08-22,0.0,5.9,0.0,LD,8.5,8.5
+Rangareddy,True,2026-08-23,6.6,5.2,0.0,E,15.1,15.1
+Rangareddy,True,2026-08-24,10.0,5.5,0.0,LE,25.1,25.1
+Rangareddy,True,2026-08-25,1.6,4.6,0.0,LD,26.7,26.7
+Rangareddy,True,2026-08-26,2.3,8.3,0.0,LD,23.9,29.0
+Rangareddy,True,2026-08-27,1.0,4.8,0.0,LD,21.7,30.0
+Rangareddy,True,2026-08-28,0.0,5.9,0.0,LD,21.5,30.0
+Rangareddy,True,2026-08-29,0.2,3.3,0.0,LD,21.7,30.2
+Rangareddy,True,2026-08-30,3.2,5.1,0.0,D,18.3,33.4
+Rangareddy,True,2026-08-31,1.2,5.0,0.0,LD,9.5,34.6
+Rangareddy,True,2026-09-01,0.0,3.7,0.0,LD,7.9,34.6
+Rangareddy,True,2026-09-02,2.6,5.0,0.0,D,8.2,37.2
+Rangareddy,True,2026-09-03,7.7,5.1,0.0,E,14.9,44.9
+Rangareddy,True,2026-09-04,0.1,3.9,0.0,LD,15.0,45.0
+Rangareddy,True,2026-09-05,0.1,2.8,0.0,LD,14.9,45.1
+Rangareddy,True,2026-09-06,0.0,3.1,0.0,LD,11.7,45.1
+Rangareddy,True,2026-09-07,3.9,3.9,0.0,N,14.4,49.0
+Rangareddy,True,2026-09-08,0.6,4.2,0.0,LD,15.0,49.6
+Rangareddy,True,2026-09-09,0.1,5.0,0.0,LD,12.5,49.7
+Rangareddy,True,2026-09-10,0.7,3.0,0.0,LD,5.5,50.4
+Rangareddy,True,2026-09-11,0.1,6.0,0.0,LD,5.5,50.5
+Rangareddy,True,2026-09-12,0.8,5.9,0.0,LD,6.2,51.3
+Rangareddy,True,2026-09-13,12.2,4.0,0.0,LE,18.4,63.5
+Rangareddy,True,2026-09-14,9.7,4.3,0.0,LE,24.2,73.2
+Rangareddy,True,2026-09-15,0.4,5.0,0.0,LD,24.0,73.6
+Rangareddy,True,2026-09-16,0.0,5.7,0.0,LD,23.9,73.6
+Rangareddy,True,2026-09-17,0.0,5.0,0.0,LD,23.2,73.6
+Rangareddy,True,2026-09-18,0.5,4.8,0.0,LD,23.6,69.0
+Rangareddy,True,2026-09-19,6.1,6.8,0.0,N,28.9,71.9
+Rangareddy,True,2026-09-20,9.7,6.3,0.0,E,26.4,81.4
+Rangareddy,True,2026-09-21,2.1,6.2,0.0,LD,18.8,83.5
+Rangareddy,True,2026-09-22,0.4,9.3,0.0,LD,18.8,77.3
+Rangareddy,True,2026-09-23,6.3,6.9,0.0,N,25.1,73.6
+Rangareddy,True,2026-09-24,7.1,4.4,0.0,LE,32.2,79.1
+Rangareddy,True,2026-09-25,0.6,5.1,0.0,LD,32.3,77.4
+Rangareddy,True,2026-09-26,0.1,6.6,0.0,LD,26.3,76.5
+Rangareddy,True,2026-09-27,0.0,4.3,0.0,LD,16.6,76.5
+Rangareddy,True,2026-09-28,0.0,3.4,0.0,NR,14.5,76.3
+Rangareddy,True,2026-09-29,0.4,3.7,0.0,LD,14.5,73.5
+Rangareddy,True,2026-09-30,0.0,7.5,0.0,NR,8.2,72.3
+Rangareddy,True,2026-10-01,0.0,6.4,0.0,NR,1.1,72.3
+Rangareddy,True,2026-10-02,0.0,3.9,0.0,LD,0.5,69.7
+Rangareddy,True,2026-10-03,0.0,6.9,0.0,LD,0.4,62.0
+Rangareddy,True,2026-10-04,0.8,3.7,0.0,LD,1.2,62.7
+Rangareddy,True,2026-10-05,0.0,2.0,0.0,LD,1.2,62.6
+Rangareddy,True,2026-10-06,0.0,6.4,0.0,NR,0.8,62.6
+Rangareddy,True,2026-10-07,0.0,4.3,0.0,LD,0.8,58.7
+Rangareddy,True,2026-10-08,0.0,4.4,0.0,LD,0.8,58.1
+Rangareddy,True,2026-10-09,0.3,4.1,0.0,LD,1.1,58.3
+Rangareddy,True,2026-10-10,0.0,5.4,0.0,LD,1.1,57.6
+Rangareddy,True,2026-10-11,0.0,2.7,0.0,LD,0.3,57.5
+Rangareddy,True,2026-10-12,0.0,2.9,0.0,LD,0.3,56.7
+Rangareddy,True,2026-10-13,0.0,2.6,0.0,LD,0.3,44.5
+Rangareddy,True,2026-10-14,0.0,6.9,0.0,LD,0.3,34.8
+Rangareddy,True,2026-10-15,0.0,4.4,0.0,LD,0.3,34.4
+Rangareddy,True,2026-10-16,0.0,2.9,0.0,NR,0.0,34.4
+Rangareddy,True,2026-10-17,0.0,3.5,0.0,NR,0.0,34.4
+Rangareddy,True,2026-10-18,3.4,4.0,0.0,N,3.4,37.3
+Rangareddy,True,2026-10-19,0.0,2.7,0.0,LD,3.4,31.2
+Rangareddy,True,2026-10-20,0.0,1.7,0.0,NR,3.4,21.5
+Rangareddy,True,2026-10-21,0.0,1.9,0.0,NR,3.4,19.4
+Rangareddy,True,2026-10-22,0.0,3.3,0.0,NR,3.4,19.0
+Rangareddy,True,2026-10-23,0.0,1.5,0.0,LD,3.4,12.7
+Rangareddy,True,2026-10-24,0.0,3.0,0.0,NR,3.4,5.6
+Rangareddy,True,2026-10-25,0.0,2.6,0.0,NR,0.0,5.0
+Rangareddy,True,2026-10-26,0.1,2.4,0.0,LD,0.1,5.0
+Rangareddy,True,2026-10-27,0.3,0.9,0.0,LD,0.4,5.3
+Rangareddy,True,2026-10-28,0.3,0.7,0.0,D,0.7,5.6
+Rangareddy,True,2026-10-29,0.0,4.7,0.0,LD,0.7,5.2
+Rangareddy,True,2026-10-30,0.0,1.7,0.0,LD,0.7,5.2
+Rangareddy,True,2026-11-01,0.0,1.4,0.0,LD,0.7,5.2
+Rangareddy,True,2026-11-02,0.0,2.6,0.0,LD,0.7,5.2
+Rangareddy,True,2026-11-03,0.4,1.7,0.0,LD,1.0,5.6
+Rangareddy,True,2026-11-04,0.0,2.1,0.0,LD,0.7,4.8
+Rangareddy,True,2026-11-05,0.0,0.4,0.0,NR,0.4,4.8
+Rangareddy,True,2026-11-06,0.0,0.4,0.0,LD,0.4,4.8
+Rangareddy,True,2026-11-07,0.1,0.5,0.0,LD,0.5,4.9
+Rangareddy,True,2026-11-08,0.1,0.9,0.0,LD,0.6,5.0
+Rangareddy,True,2026-11-09,0.0,0.6,0.0,NR,0.6,4.7
+Rangareddy,True,2026-11-10,0.0,0.2,0.0,NR,0.2,4.7
+Rangareddy,True,2026-11-11,0.0,0.0,0.0,LE,0.2,4.7
+Rangareddy,True,2026-11-12,0.0,0.2,0.0,LD,0.2,4.7
+Rangareddy,True,2026-11-13,0.0,0.9,0.0,LD,0.2,4.7
+Rangareddy,True,2026-11-14,0.0,0.7,0.0,NR,0.1,4.7
+Rangareddy,True,2026-11-15,0.0,0.6,0.0,NR,0.0,4.7
+Rangareddy,True,2026-11-16,0.0,0.4,0.0,LD,0.0,4.7
+Rangareddy,True,2026-11-17,0.0,2.3,0.0,NR,0.0,4.7
+Rangareddy,True,2026-11-18,0.0,3.4,0.0,LD,0.0,1.3
+Rangareddy,True,2026-11-19,0.0,0.4,0.0,NR,0.0,1.3
+Rangareddy,True,2026-11-20,0.0,0.3,0.0,LD,0.0,1.3
+Rangareddy,True,2026-11-21,0.0,0.1,0.0,NR,0.0,1.3
+Rangareddy,True,2026-11-22,0.0,0.0,0.0,NR,0.0,1.3
+Rangareddy,True,2026-11-23,0.0,0.2,0.0,NR,0.0,1.3
+Rangareddy,True,2026-11-24,0.0,1.6,0.0,LD,0.0,1.3
+Rangareddy,True,2026-11-25,0.3,0.4,0.0,D,0.3,1.6
+Rangareddy,True,2026-11-26,0.2,0.1,0.0,LE,0.5,1.7
+Rangareddy,True,2026-11-27,4.1,0.3,0.0,LE,4.6,5.5
+Rangareddy,True,2026-11-28,0.2,0.5,0.0,D,4.8,5.4
+Sangareddy,True,2026-08-19,2.4,6.1,0.0,LD,2.4,2.4
+Sangareddy,True,2026-08-20,1.0,8.6,0.0,LD,3.4,3.4
+Sangareddy,True,2026-08-21,0.2,5.8,0.0,LD,3.6,3.6
+Sangareddy,True,2026-08-22,0.0,5.6,0.0,LD,3.6,3.6
+Sangareddy,True,2026-08-23,7.7,4.2,0.0,LE,11.3,11.3
+Sangareddy,True,2026-08-24,17.8,3.0,0.0,LE,29.1,29.1
+Sangareddy,True,2026-08-25,4.8,5.8,0.0,N,33.9,33.9
+Sangareddy,True,2026-08-26,3.4,8.0,0.0,D,34.9,37.3
+Sangareddy,True,2026-08-27,0.5,5.3,0.0,LD,34.4,37.8
+Sangareddy,True,2026-08-28,0.0,8.3,0.0,LD,34.2,37.8
+Sangareddy,True,2026-08-29,0.7,6.8,0.0,LD,34.9,38.5
+Sangareddy,True,2026-08-30,3.5,5.3,0.0,D,30.7,42.0
+Sangareddy,True,2026-08-31,1.0,7.0,0.0,LD,13.9,43.0
+Sangareddy,True,2026-09-01,0.3,4.0,0.0,LD,9.4,43.3
+Sangareddy,True,2026-09-02,1.1,7.4,0.0,LD,7.1,44.4
+Sangareddy,True,2026-09-03,2.6,6.6,0.0,LD,9.2,47.0
+Sangareddy,True,2026-09-04,0.1,4.2,0.0,LD,9.3,47.1
+Sangareddy,True,2026-09-05,0.1,2.5,0.0,LD,8.7,47.2
+Sangareddy,True,2026-09-06,1.0,3.1,0.0,LD,6.2,48.2
+Sangareddy,True,2026-09-07,6.1,2.9,0.0,LE,11.3,54.3
+Sangareddy,True,2026-09-08,4.2,3.8,0.0,N,15.2,58.5
+Sangareddy,True,2026-09-09,0.1,8.5,0.0,LD,14.2,58.6
+Sangareddy,True,2026-09-10,0.9,3.8,0.0,LD,12.5,59.5
+Sangareddy,True,2026-09-11,0.0,7.2,0.0,LD,12.4,59.5
+Sangareddy,True,2026-09-12,0.5,6.1,0.0,LD,12.8,60.0
+Sangareddy,True,2026-09-13,13.9,3.9,0.0,LE,25.7,73.9
+Sangareddy,True,2026-09-14,10.4,3.9,0.0,LE,30.0,84.3
+Sangareddy,True,2026-09-15,1.7,6.9,0.0,LD,27.5,86.0
+Sangareddy,True,2026-09-16,0.2,5.7,0.0,LD,27.6,86.2
+Sangareddy,True,2026-09-17,0.1,8.6,0.0,LD,26.8,86.3
+Sangareddy,True,2026-09-18,6.0,6.3,0.0,N,32.8,89.9
+Sangareddy,True,2026-09-19,0.0,4.9,0.0,LD,32.3,88.9
+Sangareddy,True,2026-09-20,8.7,6.0,0.0,E,27.1,97.4
+Sangareddy,True,2026-09-21,4.0,5.0,0.0,D,20.7,101.4
+Sangareddy,True,2026-09-22,0.5,3.5,0.0,LD,19.5,94.2
+Sangareddy,True,2026-09-23,17.1,6.5,0.0,LE,36.4,93.5
+Sangareddy,True,2026-09-24,1.4,9.3,0.0,LD,37.7,90.1
+Sangareddy,True,2026-09-25,0.3,6.2,0.0,LD,32.0,87.0
+Sangareddy,True,2026-09-26,0.0,6.1,0.0,NR,32.0,86.5
+Sangareddy,True,2026-09-27,0.1,4.6,0.0,LD,23.4,86.6
+Sangareddy,True,2026-09-28,0.0,2.5,0.0,NR,19.4,85.9
+Sangareddy,True,2026-09-29,0.0,3.9,0.0,NR,18.9,82.4
+Sangareddy,True,2026-09-30,0.0,5.5,0.0,NR,1.8,81.4
+Sangareddy,True,2026-10-01,0.0,5.9,0.0,NR,0.4,81.1
+Sangareddy,True,2026-10-02,0.0,6.9,0.0,LD,0.1,80.0
+Sangareddy,True,2026-10-03,0.2,7.7,0.0,LD,0.3,77.6
+Sangareddy,True,2026-10-04,0.2,3.5,0.0,LD,0.4,77.7
+Sangareddy,True,2026-10-05,0.0,1.4,0.0,NR,0.4,77.6
+Sangareddy,True,2026-10-06,0.0,7.4,0.0,NR,0.4,76.6
+Sangareddy,True,2026-10-07,0.0,2.6,0.0,LD,0.4,70.5
+Sangareddy,True,2026-10-08,0.0,2.3,0.0,NR,0.4,66.3
+Sangareddy,True,2026-10-09,0.0,1.7,0.0,NR,0.4,66.2
+Sangareddy,True,2026-10-10,0.1,3.1,0.0,LD,0.3,65.4
+Sangareddy,True,2026-10-11,0.0,3.5,0.0,NR,0.1,65.4
+Sangareddy,True,2026-10-12,0.0,2.6,0.0,NR,0.1,64.9
+Sangareddy,True,2026-10-13,0.0,1.3,0.0,LD,0.1,51.0
+Sangareddy,True,2026-10-14,0.0,4.3,0.0,NR,0.1,40.6
+Sangareddy,True,2026-10-15,0.0,1.9,0.0,LD,0.1,38.9
+Sangareddy,True,2026-10-16,0.0,1.4,0.0,LD,0.1,38.7
+Sangareddy,True,2026-10-17,0.0,3.6,0.0,NR,0.0,38.6
+Sangareddy,True,2026-10-18,0.0,4.8,0.0,NR,0.0,32.6
+Sangareddy,True,2026-10-19,0.0,2.0,0.0,NR,0.0,32.6
+Sangareddy,True,2026-10-20,0.0,2.0,0.0,NR,0.0,23.9
+Sangareddy,True,2026-10-21,0.0,1.4,0.0,NR,0.0,19.9
+Sangareddy,True,2026-10-22,0.0,0.9,0.0,LD,0.0,19.4
+Sangareddy,True,2026-10-23,0.0,4.3,0.0,NR,0.0,2.3
+Sangareddy,True,2026-10-24,0.0,3.4,0.0,LD,0.0,0.9
+Sangareddy,True,2026-10-25,0.0,4.0,0.0,NR,0.0,0.6
+Sangareddy,True,2026-10-26,0.0,1.8,0.0,NR,0.0,0.6
+Sangareddy,True,2026-10-27,0.0,1.6,0.0,NR,0.0,0.5
+Sangareddy,True,2026-10-28,0.0,1.5,0.0,LD,0.0,0.5
+Sangareddy,True,2026-10-29,0.0,3.1,0.0,NR,0.0,0.5
+Sangareddy,True,2026-10-30,0.0,1.1,0.0,LD,0.0,0.5
+Sangareddy,True,2026-11-01,0.2,0.9,0.0,LD,0.2,0.7
+Sangareddy,True,2026-11-02,0.2,1.5,0.0,LD,0.4,0.9
+Sangareddy,True,2026-11-03,3.7,1.0,0.0,LE,4.1,4.4
+Sangareddy,True,2026-11-04,0.0,2.4,0.0,NR,4.1,4.2
+Sangareddy,True,2026-11-05,0.2,0.7,0.0,LD,4.3,4.4
+Sangareddy,True,2026-11-06,0.0,0.6,0.0,NR,4.3,4.4
+Sangareddy,True,2026-11-07,0.0,0.2,0.0,NR,4.3,4.4
+Sangareddy,True,2026-11-08,0.0,1.3,0.0,NR,4.1,4.4
+Sangareddy,True,2026-11-09,0.0,0.1,0.0,LD,3.9,4.4
+Sangareddy,True,2026-11-10,0.2,0.2,0.0,D,0.4,4.5
+Sangareddy,True,2026-11-11,0.0,0.1,0.0,LD,0.4,4.5
+Sangareddy,True,2026-11-12,0.0,0.1,0.0,LD,0.2,4.5
+Sangareddy,True,2026-11-13,0.0,0.9,0.0,NR,0.2,4.5
+Sangareddy,True,2026-11-14,0.0,0.8,0.0,LD,0.2,4.5
+Sangareddy,True,2026-11-15,0.0,0.3,0.0,NR,0.2,4.5
+Sangareddy,True,2026-11-16,0.0,0.2,0.0,NR,0.2,4.5
+Sangareddy,True,2026-11-17,0.0,0.6,0.0,NR,0.0,4.5
+Sangareddy,True,2026-11-18,0.0,1.9,0.0,NR,0.0,4.5
+Sangareddy,True,2026-11-19,0.0,0.5,0.0,LD,0.0,4.5
+Sangareddy,True,2026-11-20,0.0,0.3,0.0,NR,0.0,4.5
+Sangareddy,True,2026-11-21,0.3,0.1,0.0,LE,0.3,4.8
+Sangareddy,True,2026-11-22,0.2,0.5,0.0,LD,0.5,5.0
+Sangareddy,True,2026-11-23,0.1,0.1,0.0,N,0.6,5.1
+Sangareddy,True,2026-11-24,0.0,2.1,0.0,LD,0.6,5.1
+Sangareddy,True,2026-11-25,0.1,1.1,0.0,LD,0.7,5.2
+Sangareddy,True,2026-11-26,0.8,0.2,0.0,LE,1.5,6.0
+Sangareddy,True,2026-11-27,5.7,0.3,0.0,LE,7.2,11.7
+Sangareddy,True,2026-11-28,1.6,0.0,16200.0,LE,8.5,13.3
+Siddipet,True,2026-08-19,1.7,3.8,0.0,D,1.7,1.7
+Siddipet,True,2026-08-20,1.0,5.8,0.0,LD,2.7,2.7
+Siddipet,True,2026-08-21,0.8,6.3,0.0,LD,3.5,3.5
+Siddipet,True,2026-08-22,1.9,4.9,0.0,LD,5.4,5.4
+Siddipet,True,2026-08-23,6.2,6.2,0.0,N,11.6,11.6
+Siddipet,True,2026-08-24,15.2,4.5,0.0,LE,26.8,26.8
+Siddipet,True,2026-08-25,9.6,5.2,0.0,LE,36.4,36.4
+Siddipet,True,2026-08-26,2.8,5.5,0.0,D,37.5,39.2
+Siddipet,True,2026-08-27,1.2,4.6,0.0,LD,37.7,40.4
+Siddipet,True,2026-08-28,0.0,6.3,0.0,LD,36.9,40.4
+Siddipet,True,2026-08-29,0.3,4.3,0.0,LD,35.3,40.7
+Siddipet,True,2026-08-30,0.3,2.6,0.0,LD,29.4,41.0
+Siddipet,True,2026-08-31,1.0,5.1,0.0,LD,15.2,42.0
+Siddipet,True,2026-09-01,0.0,3.4,0.0,NR,5.6,42.0
+Siddipet,True,2026-09-02,0.1,7.1,0.0,LD,2.9,42.1
+Siddipet,True,2026-09-03,6.1,5.2,0.0,N,7.8,48.2
+Siddipet,True,2026-09-04,0.0,3.7,0.0,NR,7.8,48.2
+Siddipet,True,2026-09-05,0.0,4.0,0.0,NR,7.5,48.2
+Siddipet,True,2026-09-06,0.1,3.6,0.0,LD,7.3,48.3
+Siddipet,True,2026-09-07,0.0,3.4,0.0,NR,6.3,48.3
+Siddipet,True,2026-09-08,0.0,4.0,0.0,NR,6.3,48.3
+Siddipet,True,2026-09-09,0.0,5.8,0.0,NR,6.2,48.3
+Siddipet,True,2026-09-10,0.0,4.2,0.0,NR,0.1,48.3
+Siddipet,True,2026-09-11,0.0,6.1,0.0,LD,0.1,48.3
+Siddipet,True,2026-09-12,1.1,5.0,0.0,LD,1.2,49.4
+Siddipet,True,2026-09-13,24.2,3.1,0.0,LE,25.3,73.6
+Siddipet,True,2026-09-14,46.1,3.2,0.0,LE,71.4,119.7
+Siddipet,True,2026-09-15,16.1,6.7,0.0,LE,87.5,135.8
+Siddipet,True,2026-09-16,1.0,5.8,0.0,LD,88.5,136.8
+Siddipet,True,2026-09-17,0.1,6.1,0.0,LD,88.6,136.9
+Siddipet,True,2026-09-18,28.4,3.6,0.0,LE,117.0,163.6
+Siddipet,True,2026-09-19,0.6,6.7,0.0,LD,116.5,163.2
+Siddipet,True,2026-09-20,4.8,6.2,0.0,D,97.1,167.2
+Siddipet,True,2026-09-21,10.9,7.5,0.0,E,61.9,176.2
+Siddipet,True,2026-09-22,0.3,3.5,0.0,LD,46.1,170.3
+Siddipet,True,2026-09-23,3.9,7.3,0.0,D,49.0,159.0
+Siddipet,True,2026-09-24,35.2,4.9,0.0,LE,84.1,184.6
+Siddipet,True,2026-09-25,3.7,5.0,0.0,D,59.4,185.5
+Siddipet,True,2026-09-26,0.5,5.1,0.0,LD,59.3,184.8
+Siddipet,True,2026-09-27,0.2,4.6,0.0,LD,54.7,185.0
+Siddipet,True,2026-09-28,0.2,4.4,0.0,LD,44.0,184.9
+Siddipet,True,2026-09-29,0.1,2.2,0.0,LD,43.8,184.7
+Siddipet,True,2026-09-30,0.0,5.4,0.0,LD,39.9,183.7
+Siddipet,True,2026-10-01,0.0,5.0,0.0,LD,4.7,183.7
+Siddipet,True,2026-10-02,0.0,6.5,0.0,LD,1.0,183.6
+Siddipet,True,2026-10-03,0.0,4.8,0.0,NR,0.5,177.5
+Siddipet,True,2026-10-04,0.0,2.5,0.0,LD,0.3,177.5
+Siddipet,True,2026-10-05,0.0,1.9,0.0,LD,0.1,177.5
+Siddipet,True,2026-10-06,0.0,6.1,0.0,NR,0.0,177.4
+Siddipet,True,2026-10-07,0.0,3.2,0.0,NR,0.0,177.4
+Siddipet,True,2026-10-08,0.0,2.3,0.0,LD,0.0,177.4
+Siddipet,True,2026-10-09,0.0,1.8,0.0,NR,0.0,177.4
+Siddipet,True,2026-10-10,0.0,2.7,0.0,NR,0.0,177.4
+Siddipet,True,2026-10-11,0.0,3.2,0.0,LD,0.0,177.4
+Siddipet,True,2026-10-12,0.0,2.9,0.0,LD,0.0,176.3
+Siddipet,True,2026-10-13,0.0,1.0,0.0,NR,0.0,152.1
+Siddipet,True,2026-10-14,0.0,4.0,0.0,NR,0.0,106.0
+Siddipet,True,2026-10-15,0.0,1.4,0.0,NR,0.0,89.9
+Siddipet,True,2026-10-16,0.0,1.2,0.0,NR,0.0,88.9
+Siddipet,True,2026-10-17,0.0,2.8,0.0,NR,0.0,88.8
+Siddipet,True,2026-10-18,0.0,3.4,0.0,LD,0.0,60.4
+Siddipet,True,2026-10-19,0.0,3.2,0.0,NR,0.0,59.8
+Siddipet,True,2026-10-20,0.0,2.9,0.0,NR,0.0,55.0
+Siddipet,True,2026-10-21,0.0,2.7,0.0,NR,0.0,44.1
+Siddipet,True,2026-10-22,0.0,1.1,0.0,LD,0.0,43.8
+Siddipet,True,2026-10-23,0.0,2.8,0.0,NR,0.0,39.9
+Siddipet,True,2026-10-24,0.0,2.6,0.0,LD,0.0,4.7
+Siddipet,True,2026-10-25,0.0,2.8,0.0,NR,0.0,1.0
+Siddipet,True,2026-10-26,0.0,0.9,0.0,LD,0.0,0.5
+Siddipet,True,2026-10-27,0.0,1.3,0.0,NR,0.0,0.3
+Siddipet,True,2026-10-28,0.0,1.1,0.0,NR,0.0,0.1
+Siddipet,True,2026-10-29,1.1,2.6,0.0,D,1.1,1.1
+Siddipet,True,2026-10-30,0.0,1.3,0.0,NR,1.1,1.1
+Siddipet,True,2026-11-01,1.2,4.2,0.0,LD,2.3,2.3
+Siddipet,True,2026-11-02,0.4,1.8,0.0,LD,2.7,2.7
+Siddipet,True,2026-11-03,0.3,2.2,0.0,LD,3.0,3.0
+Siddipet,True,2026-11-04,0.1,3.0,0.0,LD,3.1,3.1
+Siddipet,True,2026-11-05,0.0,2.2,0.0,LD,3.1,3.1
+Siddipet,True,2026-11-06,0.6,0.2,0.0,LE,2.6,3.7
+Siddipet,True,2026-11-07,0.3,0.1,0.0,LE,2.9,4.0
+Siddipet,True,2026-11-08,0.0,0.4,0.0,NR,1.7,4.0
+Siddipet,True,2026-11-09,0.0,0.3,0.0,LD,1.3,4.0
+Siddipet,True,2026-11-10,0.0,0.2,0.0,NR,1.0,4.0
+Siddipet,True,2026-11-11,0.0,0.0,0.0,NR,0.9,4.0
+Siddipet,True,2026-11-12,0.0,0.1,0.0,NR,0.9,4.0
+Siddipet,True,2026-11-13,0.0,1.0,0.0,NR,0.3,4.0
+Siddipet,True,2026-11-14,0.0,0.7,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-15,0.0,0.8,0.0,LD,0.0,4.0
+Siddipet,True,2026-11-16,0.0,0.2,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-17,0.0,0.5,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-18,0.0,2.7,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-19,0.0,0.4,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-20,0.0,0.3,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-21,0.0,1.2,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-22,0.0,0.1,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-23,0.0,0.1,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-24,0.0,0.0,0.0,LE,0.0,4.0
+Siddipet,True,2026-11-25,0.0,0.3,0.0,NR,0.0,4.0
+Siddipet,True,2026-11-26,0.1,0.1,0.0,D,0.1,4.1
+Siddipet,True,2026-11-27,0.0,0.6,0.0,NR,0.1,4.1
+Siddipet,True,2026-11-28,0.0,0.3,0.0,NR,0.1,4.1
+Suryapet,False,2026-08-19,1.1,4.8,0.0,LD,1.1,1.1
+Suryapet,False,2026-08-20,4.0,6.5,0.0,D,5.1,5.1
+Suryapet,False,2026-08-21,3.1,5.1,0.0,D,8.2,8.2
+Suryapet,False,2026-08-22,0.0,6.0,0.0,LD,8.2,8.2
+Suryapet,False,2026-08-23,10.6,9.1,0.0,N,18.8,18.8
+Suryapet,False,2026-08-24,1.9,4.5,0.0,D,20.7,20.7
+Suryapet,False,2026-08-25,1.1,4.5,0.0,LD,21.8,21.8
+Suryapet,False,2026-08-26,0.3,4.3,0.0,LD,21.0,22.1
+Suryapet,False,2026-08-27,3.5,6.9,0.0,D,20.5,25.6
+Suryapet,False,2026-08-28,0.1,5.5,0.0,LD,17.5,25.7
+Suryapet,False,2026-08-29,0.0,3.2,0.0,LD,17.5,25.7
+Suryapet,False,2026-08-30,0.6,5.5,0.0,LD,7.5,26.3
+Suryapet,False,2026-08-31,0.4,5.3,0.0,LD,6.0,26.7
+Suryapet,False,2026-09-01,0.1,2.8,0.0,LD,5.0,26.8
+Suryapet,False,2026-09-02,2.2,3.7,0.0,D,6.9,29.0
+Suryapet,False,2026-09-03,0.6,3.4,0.0,LD,4.0,29.6
+Suryapet,False,2026-09-04,0.3,6.3,0.0,LD,4.2,29.9
+Suryapet,False,2026-09-05,0.2,2.8,0.0,LD,4.4,30.1
+Suryapet,False,2026-09-06,1.2,4.4,0.0,LD,5.0,31.3
+Suryapet,False,2026-09-07,5.7,3.2,0.0,LE,10.3,37.0
+Suryapet,False,2026-09-08,1.6,4.5,0.0,LD,11.8,38.6
+Suryapet,False,2026-09-09,0.1,3.7,0.0,LD,9.7,38.7
+Suryapet,False,2026-09-10,0.3,5.0,0.0,LD,9.4,39.0
+Suryapet,False,2026-09-11,0.8,6.0,0.0,LD,9.9,39.8
+Suryapet,False,2026-09-12,0.3,6.0,0.0,LD,10.0,40.1
+Suryapet,False,2026-09-13,14.0,3.5,0.0,LE,22.8,54.1
+Suryapet,False,2026-09-14,0.3,4.1,0.0,LD,17.4,54.4
+Suryapet,False,2026-09-15,4.2,4.7,0.0,N,20.0,58.6
+Suryapet,False,2026-09-16,0.1,5.0,0.0,LD,20.0,58.7
+Suryapet,False,2026-09-17,0.0,3.7,0.0,NR,19.7,58.7
+Suryapet,False,2026-09-18,1.5,5.8,0.0,LD,20.4,59.1
+Suryapet,False,2026-09-19,0.1,4.8,0.0,LD,20.2,55.2
+Suryapet,False,2026-09-20,0.2,11.7,0.0,LD,6.4,52.3
+Suryapet,False,2026-09-21,0.0,7.2,0.0,LD,6.1,52.3
+Suryapet,False,2026-09-22,0.0,7.4,0.0,NR,1.9,41.7
+Suryapet,False,2026-09-23,0.6,6.0,0.0,LD,2.4,40.4
+Suryapet,False,2026-09-24,59.9,5.4,0.0,LE,62.3,99.2
+Suryapet,False,2026-09-25,29.9,4.5,0.0,LE,90.7,128.8
+Suryapet,False,2026-09-26,0.5,5.1,0.0,LD,91.1,125.8
+Suryapet,False,2026-09-27,0.1,4.3,0.0,LD,91.0,125.8
+Suryapet,False,2026-09-28,0.0,6.4,0.0,LD,91.0,125.8
+Suryapet,False,2026-09-29,0.1,5.7,0.0,LD,91.1,125.3
+Suryapet,False,2026-09-30,0.0,9.0,0.0,LD,90.5,124.9
+Suryapet,False,2026-10-01,0.0,3.2,0.0,LD,30.6,124.8
+Suryapet,False,2026-10-02,0.0,7.4,0.0,NR,0.7,122.6
+Suryapet,False,2026-10-03,0.0,7.6,0.0,NR,0.2,122.0
+Suryapet,False,2026-10-04,0.0,4.9,0.0,NR,0.1,121.7
+Suryapet,False,2026-10-05,0.0,5.6,0.0,LD,0.1,121.5
+Suryapet,False,2026-10-06,0.0,6.9,0.0,LD,0.0,120.3
+Suryapet,False,2026-10-07,0.0,2.3,0.0,NR,0.0,114.6
+Suryapet,False,2026-10-08,0.0,2.7,0.0,NR,0.0,113.0
+Suryapet,False,2026-10-09,0.0,4.7,0.0,NR,0.0,112.9
+Suryapet,False,2026-10-10,0.0,3.5,0.0,NR,0.0,112.6
+Suryapet,False,2026-10-11,0.0,4.9,0.0,NR,0.0,111.8
+Suryapet,False,2026-10-12,0.0,4.2,0.0,NR,0.0,111.5
+Suryapet,False,2026-10-13,0.0,4.0,0.0,LD,0.0,97.5
+Suryapet,False,2026-10-14,0.0,4.8,0.0,NR,0.0,97.2
+Suryapet,False,2026-10-15,0.0,3.1,0.0,NR,0.0,93.0
+Suryapet,False,2026-10-16,0.4,1.9,0.0,LD,0.4,93.3
+Suryapet,False,2026-10-17,0.0,2.3,0.0,NR,0.4,93.3
+Suryapet,False,2026-10-18,1.7,2.7,0.0,D,2.1,93.5
+Suryapet,False,2026-10-19,0.0,2.8,0.0,NR,2.1,93.4
+Suryapet,False,2026-10-20,0.0,3.7,0.0,LD,2.1,93.2
+Suryapet,False,2026-10-21,0.3,2.3,0.0,LD,2.4,93.5
+Suryapet,False,2026-10-22,0.3,2.4,0.0,LD,2.7,93.8
+Suryapet,False,2026-10-23,0.3,3.4,0.0,LD,2.6,93.5
+Suryapet,False,2026-10-24,0.0,3.8,0.0,NR,2.6,33.6
+Suryapet,False,2026-10-25,0.0,2.7,0.0,NR,0.9,3.7
+Suryapet,False,2026-10-26,0.0,2.4,0.0,NR,0.9,3.2
+Suryapet,False,2026-10-27,0.0,1.1,0.0,NR,0.9,3.1
+Suryapet,False,2026-10-28,0.6,2.5,0.0,LD,1.2,3.7
+Suryapet,False,2026-10-29,9.2,3.5,0.0,LE,10.1,12.8
+Suryapet,False,2026-10-30,0.0,2.1,0.0,LD,9.8,12.8
+Suryapet,False,2026-11-01,0.2,1.8,0.0,LD,10.0,13.0
+Suryapet,False,2026-11-02,0.3,2.4,0.0,LD,10.3,13.3
+Suryapet,False,2026-11-03,0.9,2.9,0.0,LD,11.2,14.2
+Suryapet,False,2026-11-04,8.2,3.4,0.0,LE,19.4,22.4
+Suryapet,False,2026-11-05,0.5,2.7,0.0,LD,19.3,22.9
+Suryapet,False,2026-11-06,0.0,1.3,0.0,NR,10.1,22.9
+Suryapet,False,2026-11-07,5.2,0.6,0.0,LE,15.3,28.1
+Suryapet,False,2026-11-08,0.5,1.0,0.0,D,15.6,28.6
+Suryapet,False,2026-11-09,0.0,0.2,0.0,NR,15.3,28.6
+Suryapet,False,2026-11-10,0.0,0.1,0.0,NR,14.4,28.6
+Suryapet,False,2026-11-11,0.0,0.2,0.0,NR,6.2,28.6
+Suryapet,False,2026-11-12,0.0,0.6,0.0,LD,5.7,28.6
+Suryapet,False,2026-11-13,0.0,1.8,0.0,LD,5.7,28.6
+Suryapet,False,2026-11-14,0.0,0.4,0.0,NR,0.5,28.6
+Suryapet,False,2026-11-15,0.0,0.2,0.0,NR,0.0,28.6
+Suryapet,False,2026-11-16,0.0,1.8,0.0,LD,0.0,28.2
+Suryapet,False,2026-11-17,0.0,1.2,0.0,NR,0.0,28.2
+Suryapet,False,2026-11-18,0.0,0.4,0.0,NR,0.0,26.5
+Suryapet,False,2026-11-19,0.0,1.3,0.0,LD,0.0,26.5
+Suryapet,False,2026-11-20,0.0,1.2,0.0,NR,0.0,26.5
+Suryapet,False,2026-11-21,0.0,0.2,0.0,NR,0.0,26.2
+Suryapet,False,2026-11-22,0.0,0.7,0.0,NR,0.0,25.9
+Suryapet,False,2026-11-23,0.1,0.9,0.0,LD,0.1,25.7
+Suryapet,False,2026-11-24,0.0,0.5,0.0,NR,0.1,25.7
+Suryapet,False,2026-11-25,6.0,0.1,0.0,LE,6.1,31.7
+Suryapet,False,2026-11-26,0.0,0.7,0.0,NR,6.1,31.7
+Suryapet,False,2026-11-27,0.0,2.2,0.0,NR,6.1,31.7
+Suryapet,False,2026-11-28,0.0,0.2,0.0,NR,6.1,31.1
+Vikarabad,False,2026-08-19,0.7,4.6,0.0,LD,0.7,0.7
+Vikarabad,False,2026-08-20,3.0,8.3,0.0,LD,3.7,3.7
+Vikarabad,False,2026-08-21,0.1,6.9,0.0,LD,3.8,3.8
+Vikarabad,False,2026-08-22,0.0,7.0,0.0,LD,3.8,3.8
+Vikarabad,False,2026-08-23,4.0,7.7,0.0,D,7.8,7.8
+Vikarabad,False,2026-08-24,31.9,8.2,0.0,LE,39.7,39.7
+Vikarabad,False,2026-08-25,0.9,5.6,0.0,LD,40.6,40.6
+Vikarabad,False,2026-08-26,4.1,9.7,0.0,D,44.0,44.7
+Vikarabad,False,2026-08-27,0.7,6.0,0.0,LD,41.7,45.4
+Vikarabad,False,2026-08-28,0.1,6.7,0.0,LD,41.7,45.5
+Vikarabad,False,2026-08-29,0.6,4.0,0.0,LD,42.3,46.1
+Vikarabad,False,2026-08-30,3.6,4.8,0.0,D,41.9,49.7
+Vikarabad,False,2026-08-31,0.2,7.6,0.0,LD,10.2,49.9
+Vikarabad,False,2026-09-01,0.0,5.5,0.0,NR,9.3,49.9
+Vikarabad,False,2026-09-02,0.3,6.2,0.0,LD,5.5,50.2
+Vikarabad,False,2026-09-03,3.5,6.7,0.0,D,8.3,53.7
+Vikarabad,False,2026-09-04,0.1,4.2,0.0,LD,8.3,53.8
+Vikarabad,False,2026-09-05,0.0,3.8,0.0,NR,7.7,53.8
+Vikarabad,False,2026-09-06,0.1,3.5,0.0,LD,4.2,53.9
+Vikarabad,False,2026-09-07,1.1,3.1,0.0,LD,5.1,55.0
+Vikarabad,False,2026-09-08,1.6,4.4,0.0,LD,6.7,56.6
+Vikarabad,False,2026-09-09,0.9,5.8,0.0,LD,7.3,57.5
+Vikarabad,False,2026-09-10,0.3,4.7,0.0,LD,4.1,57.8
+Vikarabad,False,2026-09-11,0.1,6.8,0.0,LD,4.1,57.9
+Vikarabad,False,2026-09-12,0.4,5.0,0.0,LD,4.5,58.3
+Vikarabad,False,2026-09-13,9.9,3.8,0.0,LE,14.3,68.2
+Vikarabad,False,2026-09-14,0.5,6.4,0.0,LD,13.7,68.7
+Vikarabad,False,2026-09-15,0.1,6.9,0.0,LD,12.2,68.8
+Vikarabad,False,2026-09-16,0.1,5.1,0.0,LD,11.4,68.9
+Vikarabad,False,2026-09-17,0.0,8.0,0.0,LD,11.1,68.9
+Vikarabad,False,2026-09-18,2.7,6.3,0.0,D,13.7,70.9
+Vikarabad,False,2026-09-19,6.9,4.9,0.0,E,20.2,74.8
+Vikarabad,False,2026-09-20,6.0,6.4,0.0,N,16.3,80.7
+Vikarabad,False,2026-09-21,3.6,7.2,0.0,D,19.4,84.3
+Vikarabad,False,2026-09-22,0.7,6.0,0.0,LD,20.0,81.0
+Vikarabad,False,2026-09-23,12.2,6.5,0.0,LE,32.1,61.3
+Vikarabad,False,2026-09-24,11.5,5.3,0.0,LE,43.6,71.9
+Vikarabad,False,2026-09-25,1.1,7.3,0.0,LD,42.0,68.9
+Vikarabad,False,2026-09-26,0.1,6.9,0.0,LD,35.2,68.3
+Vikarabad,False,2026-09-27,0.0,6.0,0.0,LD,29.2,68.2
+Vikarabad,False,2026-09-28,0.0,2.9,0.0,LD,25.6,67.6
+Vikarabad,False,2026-09-29,0.0,3.6,0.0,LD,24.9,64.0
+Vikarabad,False,2026-09-30,0.0,4.9,0.0,NR,12.7,63.8
+Vikarabad,False,2026-10-01,0.0,7.7,0.0,LD,1.2,63.8
+Vikarabad,False,2026-10-02,0.0,5.0,0.0,NR,0.1,63.5
+Vikarabad,False,2026-10-03,0.0,7.2,0.0,NR,0.0,60.0
+Vikarabad,False,2026-10-04,0.0,4.0,0.0,NR,0.0,59.9
+Vikarabad,False,2026-10-05,0.0,2.2,0.0,NR,0.0,59.9
+Vikarabad,False,2026-10-06,0.0,5.0,0.0,LD,0.0,59.8
+Vikarabad,False,2026-10-07,0.0,3.5,0.0,NR,0.0,58.7
+Vikarabad,False,2026-10-08,0.0,3.8,0.0,NR,0.0,57.1
+Vikarabad,False,2026-10-09,0.0,3.9,0.0,NR,0.0,56.2
+Vikarabad,False,2026-10-10,0.0,5.3,0.0,NR,0.0,55.9
+Vikarabad,False,2026-10-11,0.0,2.7,0.0,NR,0.0,55.8
+Vikarabad,False,2026-10-12,0.0,2.6,0.0,NR,0.0,55.4
+Vikarabad,False,2026-10-13,0.0,2.4,0.0,NR,0.0,45.5
+Vikarabad,False,2026-10-14,0.0,5.4,0.0,NR,0.0,45.0
+Vikarabad,False,2026-10-15,0.0,3.3,0.0,NR,0.0,44.9
+Vikarabad,False,2026-10-16,0.0,3.5,0.0,NR,0.0,44.8
+Vikarabad,False,2026-10-17,0.0,3.4,0.0,NR,0.0,44.8
+Vikarabad,False,2026-10-18,0.0,2.4,0.0,NR,0.0,42.1
+Vikarabad,False,2026-10-19,0.5,3.3,0.0,LD,0.5,35.7
+Vikarabad,False,2026-10-20,0.0,1.7,0.0,NR,0.5,29.7
+Vikarabad,False,2026-10-21,0.0,1.4,0.0,LD,0.5,26.1
+Vikarabad,False,2026-10-22,0.0,2.9,0.0,NR,0.5,25.4
+Vikarabad,False,2026-10-23,0.0,2.2,0.0,NR,0.5,13.2
+Vikarabad,False,2026-10-24,0.0,2.9,0.0,NR,0.5,1.7
+Vikarabad,False,2026-10-25,0.0,1.4,0.0,NR,0.5,0.6
+Vikarabad,False,2026-10-26,0.0,2.5,0.0,NR,0.0,0.5
+Vikarabad,False,2026-10-27,0.0,1.1,0.0,NR,0.0,0.5
+Vikarabad,False,2026-10-28,0.0,1.2,0.0,NR,0.0,0.5
+Vikarabad,False,2026-10-29,0.0,4.0,0.0,LD,0.0,0.5
+Vikarabad,False,2026-10-30,0.0,1.5,0.0,LD,0.0,0.5
+Vikarabad,False,2026-11-01,1.3,1.6,0.0,N,1.3,1.8
+Vikarabad,False,2026-11-02,0.3,1.3,0.0,LD,1.6,2.1
+Vikarabad,False,2026-11-03,0.8,1.3,0.0,D,2.4,2.9
+Vikarabad,False,2026-11-04,0.0,0.9,0.0,NR,2.4,2.9
+Vikarabad,False,2026-11-05,0.0,0.6,0.0,NR,2.4,2.9
+Vikarabad,False,2026-11-06,0.0,0.5,0.0,NR,2.4,2.9
+Vikarabad,False,2026-11-07,0.7,0.6,0.0,E,3.1,3.6
+Vikarabad,False,2026-11-08,0.0,0.4,0.0,NR,1.8,3.6
+Vikarabad,False,2026-11-09,0.0,0.1,0.0,NR,1.5,3.6
+Vikarabad,False,2026-11-10,0.0,0.1,0.0,NR,0.7,3.6
+Vikarabad,False,2026-11-11,0.0,0.1,0.0,NR,0.7,3.6
+Vikarabad,False,2026-11-12,0.0,0.3,0.0,NR,0.7,3.6
+Vikarabad,False,2026-11-13,0.0,1.0,0.0,NR,0.7,3.6
+Vikarabad,False,2026-11-14,0.0,0.6,0.0,NR,0.0,3.6
+Vikarabad,False,2026-11-15,0.0,0.8,0.0,NR,0.0,3.6
+Vikarabad,False,2026-11-16,0.0,0.2,0.0,NR,0.0,3.6
+Vikarabad,False,2026-11-17,0.0,1.6,0.0,NR,0.0,3.6
+Vikarabad,False,2026-11-18,0.0,2.7,0.0,NR,0.0,3.6
+Vikarabad,False,2026-11-19,0.0,0.4,0.0,NR,0.0,3.1
+Vikarabad,False,2026-11-20,0.0,0.0,0.0,NR,0.0,3.1
+Vikarabad,False,2026-11-21,0.1,0.2,0.0,LD,0.1,3.2
+Vikarabad,False,2026-11-22,0.0,1.1,0.0,NR,0.1,3.2
+Vikarabad,False,2026-11-23,0.0,0.1,0.0,LD,0.1,3.2
+Vikarabad,False,2026-11-24,0.0,0.7,0.0,NR,0.1,3.2
+Vikarabad,False,2026-11-25,0.0,0.1,0.0,NR,0.1,3.2
+Vikarabad,False,2026-11-26,0.2,0.2,0.0,N,0.3,3.4
+Vikarabad,False,2026-11-27,0.0,0.2,0.0,NR,0.3,3.4
+Vikarabad,False,2026-11-28,0.1,0.2,0.0,LD,0.3,3.5
+Wanaparthy,False,2026-08-19,9.9,5.8,0.0,LE,9.9,9.9
+Wanaparthy,False,2026-08-20,1.0,6.0,0.0,LD,10.9,10.9
+Wanaparthy,False,2026-08-21,0.6,5.3,0.0,LD,11.5,11.5
+Wanaparthy,False,2026-08-22,0.0,4.3,0.0,NR,11.5,11.5
+Wanaparthy,False,2026-08-23,0.0,3.6,0.0,LD,11.5,11.5
+Wanaparthy,False,2026-08-24,16.3,3.8,0.0,LE,27.8,27.8
+Wanaparthy,False,2026-08-25,0.3,3.3,0.0,LD,28.1,28.1
+Wanaparthy,False,2026-08-26,1.2,4.9,0.0,LD,19.4,29.3
+Wanaparthy,False,2026-08-27,0.7,6.1,0.0,LD,19.1,30.0
+Wanaparthy,False,2026-08-28,0.0,6.1,0.0,NR,18.5,30.0
+Wanaparthy,False,2026-08-29,0.4,4.8,0.0,LD,18.9,30.4
+Wanaparthy,False,2026-08-30,0.8,4.4,0.0,LD,19.7,31.2
+Wanaparthy,False,2026-08-31,0.2,3.7,0.0,LD,3.6,31.4
+Wanaparthy,False,2026-09-01,0.0,4.9,0.0,LD,3.3,31.4
+Wanaparthy,False,2026-09-02,0.0,5.2,0.0,NR,2.1,31.4
+Wanaparthy,False,2026-09-03,0.2,8.2,0.0,LD,1.6,31.6
+Wanaparthy,False,2026-09-04,2.8,3.4,0.0,N,4.4,34.4
+Wanaparthy,False,2026-09-05,0.0,2.9,0.0,LD,4.0,34.4
+Wanaparthy,False,2026-09-06,0.0,2.5,0.0,NR,3.2,34.4
+Wanaparthy,False,2026-09-07,0.0,3.9,0.0,NR,3.0,34.4
+Wanaparthy,False,2026-09-08,0.9,3.4,0.0,LD,3.9,35.3
+Wanaparthy,False,2026-09-09,0.2,5.5,0.0,LD,4.1,35.5
+Wanaparthy,False,2026-09-10,0.2,2.7,0.0,LD,4.1,35.7
+Wanaparthy,False,2026-09-11,0.1,5.9,0.0,LD,1.4,35.8
+Wanaparthy,False,2026-09-12,0.3,5.6,0.0,LD,1.7,36.1
+Wanaparthy,False,2026-09-13,1.2,2.1,0.0,D,2.9,37.3
+Wanaparthy,False,2026-09-14,0.0,3.8,0.0,NR,2.9,37.3
+Wanaparthy,False,2026-09-15,0.0,5.0,0.0,LD,2.0,37.3
+Wanaparthy,False,2026-09-16,0.0,5.9,0.0,NR,1.8,37.3
+Wanaparthy,False,2026-09-17,1.7,4.9,0.0,LD,3.3,39.0
+Wanaparthy,False,2026-09-18,15.9,7.9,0.0,LE,19.1,45.0
+Wanaparthy,False,2026-09-19,0.9,6.2,0.0,LD,19.7,44.9
+Wanaparthy,False,2026-09-20,19.7,4.8,0.0,LE,38.2,64.0
+Wanaparthy,False,2026-09-21,0.3,4.2,0.0,LD,38.5,64.3
+Wanaparthy,False,2026-09-22,2.5,5.9,0.0,D,41.0,66.8
+Wanaparthy,False,2026-09-23,5.6,3.1,0.0,LE,46.6,56.1
+Wanaparthy,False,2026-09-24,35.6,7.1,0.0,LE,80.5,91.4
+Wanaparthy,False,2026-09-25,0.2,5.0,0.0,LD,64.8,90.4
+Wanaparthy,False,2026-09-26,0.0,7.6,0.0,LD,63.9,89.7
+Wanaparthy,False,2026-09-27,0.0,4.8,0.0,NR,44.2,89.7
+Wanaparthy,False,2026-09-28,0.0,5.9,0.0,NR,43.9,89.3
+Wanaparthy,False,2026-09-29,0.0,5.0,0.0,NR,41.4,88.5
+Wanaparthy,False,2026-09-30,0.0,8.3,0.0,NR,35.8,88.3
+Wanaparthy,False,2026-10-01,0.0,9.8,0.0,NR,0.2,88.3
+Wanaparthy,False,2026-10-02,0.0,8.2,0.0,LD,0.0,88.3
+Wanaparthy,False,2026-10-03,0.0,6.3,0.0,NR,0.0,88.1
+Wanaparthy,False,2026-10-04,0.0,5.6,0.0,NR,0.0,85.3
+Wanaparthy,False,2026-10-05,0.0,4.1,0.0,NR,0.0,85.3
+Wanaparthy,False,2026-10-06,0.0,7.1,0.0,LD,0.0,85.3
+Wanaparthy,False,2026-10-07,0.0,3.7,0.0,NR,0.0,85.3
+Wanaparthy,False,2026-10-08,0.0,2.9,0.0,NR,0.0,84.4
+Wanaparthy,False,2026-10-09,0.0,2.6,0.0,NR,0.0,84.2
+Wanaparthy,False,2026-10-10,0.0,5.7,0.0,NR,0.0,84.0
+Wanaparthy,False,2026-10-11,0.0,2.7,0.0,NR,0.0,83.9
+Wanaparthy,False,2026-10-12,0.0,2.3,0.0,NR,0.0,83.6
+Wanaparthy,False,2026-10-13,0.0,1.7,0.0,NR,0.0,82.4
+Wanaparthy,False,2026-10-14,0.0,1.7,0.0,NR,0.0,82.4
+Wanaparthy,False,2026-10-15,0.0,1.0,0.0,NR,0.0,82.4
+Wanaparthy,False,2026-10-16,1.1,2.0,0.0,D,1.1,83.5
+Wanaparthy,False,2026-10-17,11.1,4.3,0.0,LE,12.2,92.9
+Wanaparthy,False,2026-10-18,0.2,2.7,0.0,LD,12.4,77.2
+Wanaparthy,False,2026-10-19,3.1,2.1,0.0,E,15.5,79.4
+Wanaparthy,False,2026-10-20,0.0,3.4,0.0,NR,15.5,59.7
+Wanaparthy,False,2026-10-21,0.0,2.2,0.0,NR,15.5,59.4
+Wanaparthy,False,2026-10-22,0.0,3.9,0.0,NR,15.5,56.9
+Wanaparthy,False,2026-10-23,0.0,2.9,0.0,NR,14.4,51.3
+Wanaparthy,False,2026-10-24,0.0,1.5,0.0,NR,3.3,15.7
+Wanaparthy,False,2026-10-25,0.0,2.2,0.0,NR,3.1,15.5
+Wanaparthy,False,2026-10-26,0.0,1.5,0.0,NR,0.0,15.5
+Wanaparthy,False,2026-10-27,0.0,1.1,0.0,NR,0.0,15.5
+Wanaparthy,False,2026-10-28,0.0,0.5,0.0,NR,0.0,15.5
+Wanaparthy,False,2026-10-29,0.0,2.1,0.0,NR,0.0,15.5
+Wanaparthy,False,2026-10-30,0.0,0.9,0.0,LD,0.0,15.5
+Wanaparthy,False,2026-11-01,0.0,1.2,0.0,NR,0.0,15.5
+Wanaparthy,False,2026-11-02,0.0,1.8,0.0,LD,0.0,15.5
+Wanaparthy,False,2026-11-03,0.1,2.4,0.0,LD,0.1,15.6
+Wanaparthy,False,2026-11-04,0.0,3.4,0.0,LD,0.1,15.6
+Wanaparthy,False,2026-11-05,0.0,0.7,0.0,LD,0.1,15.6
+Wanaparthy,False,2026-11-06,0.0,1.3,0.0,NR,0.1,15.6
+Wanaparthy,False,2026-11-07,0.0,0.5,0.0,NR,0.1,15.6
+Wanaparthy,False,2026-11-08,0.2,0.6,0.0,LD,0.3,15.8
+Wanaparthy,False,2026-11-09,0.0,0.2,0.0,NR,0.3,15.8
+Wanaparthy,False,2026-11-10,0.1,0.4,0.0,LD,0.3,15.9
+Wanaparthy,False,2026-11-11,2.0,0.4,0.0,LE,2.3,17.9
+Wanaparthy,False,2026-11-12,0.0,0.3,0.0,NR,2.3,17.9
+Wanaparthy,False,2026-11-13,0.0,1.0,0.0,NR,2.3,17.9
+Wanaparthy,False,2026-11-14,0.0,0.3,0.0,NR,2.3,17.9
+Wanaparthy,False,2026-11-15,0.0,0.0,0.0,NR,2.1,17.9
+Wanaparthy,False,2026-11-16,0.0,0.2,0.0,NR,2.1,16.8
+Wanaparthy,False,2026-11-17,0.0,1.7,0.0,NR,2.0,5.7
+Wanaparthy,False,2026-11-18,0.1,1.4,0.0,LD,0.1,5.6
+Wanaparthy,False,2026-11-19,0.0,0.3,0.0,NR,0.1,2.5
+Wanaparthy,False,2026-11-20,0.0,0.7,0.0,NR,0.1,2.5
+Wanaparthy,False,2026-11-21,0.0,0.7,0.0,NR,0.1,2.5
+Wanaparthy,False,2026-11-22,0.0,0.2,0.0,NR,0.1,2.5
+Wanaparthy,False,2026-11-23,0.0,0.3,0.0,NR,0.1,2.5
+Wanaparthy,False,2026-11-24,0.0,0.2,0.0,NR,0.1,2.5
+Wanaparthy,False,2026-11-25,0.2,0.2,0.0,N,0.2,2.7
+Wanaparthy,False,2026-11-26,1.8,1.1,0.0,LE,2.0,4.5
+Wanaparthy,False,2026-11-27,1.4,0.2,0.0,LE,3.4,5.9
+Wanaparthy,False,2026-11-28,0.0,0.8,0.0,NR,3.4,5.9
+Warangal,False,2026-08-19,8.3,9.6,0.0,N,8.3,8.3
+Warangal,False,2026-08-20,1.4,13.6,0.0,LD,9.7,9.7
+Warangal,False,2026-08-21,0.4,9.7,0.0,LD,10.1,10.1
+Warangal,False,2026-08-22,0.5,5.3,0.0,LD,10.6,10.6
+Warangal,False,2026-08-23,9.8,9.9,0.0,N,20.4,20.4
+Warangal,False,2026-08-24,12.8,10.9,0.0,N,33.2,33.2
+Warangal,False,2026-08-25,2.7,6.7,0.0,D,35.9,35.9
+Warangal,False,2026-08-26,1.9,3.9,0.0,D,29.5,37.8
+Warangal,False,2026-08-27,7.5,10.5,0.0,D,35.6,45.3
+Warangal,False,2026-08-28,0.0,5.3,0.0,NR,35.2,45.3
+Warangal,False,2026-08-29,0.0,9.2,0.0,LD,34.7,45.3
+Warangal,False,2026-08-30,6.6,7.6,0.0,N,31.5,51.9
+Warangal,False,2026-08-31,2.8,10.0,0.0,LD,21.5,54.7
+Warangal,False,2026-09-01,0.1,6.0,0.0,LD,18.9,54.8
+Warangal,False,2026-09-02,1.0,10.5,0.0,LD,18.0,55.8
+Warangal,False,2026-09-03,2.8,6.3,0.0,D,13.3,58.6
+Warangal,False,2026-09-04,0.8,6.4,0.0,LD,14.1,59.4
+Warangal,False,2026-09-05,0.1,7.4,0.0,LD,14.2,59.5
+Warangal,False,2026-09-06,2.0,7.7,0.0,LD,9.6,61.5
+Warangal,False,2026-09-07,0.7,5.8,0.0,LD,7.5,62.2
+Warangal,False,2026-09-08,0.1,5.5,0.0,LD,7.5,62.3
+Warangal,False,2026-09-09,0.0,4.0,0.0,LD,6.5,62.3
+Warangal,False,2026-09-10,0.1,6.1,0.0,LD,3.8,62.4
+Warangal,False,2026-09-11,0.2,6.1,0.0,LD,3.2,62.6
+Warangal,False,2026-09-12,5.7,7.1,0.0,D,8.8,68.3
+Warangal,False,2026-09-13,48.6,4.4,0.0,LE,55.4,116.9
+Warangal,False,2026-09-14,3.6,5.8,0.0,D,58.3,120.5
+Warangal,False,2026-09-15,33.5,6.9,0.0,LE,91.7,154.0
+Warangal,False,2026-09-16,0.4,3.3,0.0,LD,92.1,154.4
+Warangal,False,2026-09-17,0.0,8.5,0.0,NR,92.0,154.4
+Warangal,False,2026-09-18,0.0,5.9,0.0,NR,91.8,146.1
+Warangal,False,2026-09-19,0.0,5.9,0.0,NR,86.1,144.7
+Warangal,False,2026-09-20,0.3,6.7,0.0,LD,37.8,144.6
+Warangal,False,2026-09-21,0.2,9.6,0.0,LD,34.4,144.3
+Warangal,False,2026-09-22,1.1,4.1,0.0,LD,2.0,135.6
+Warangal,False,2026-09-23,0.2,6.0,0.0,LD,1.8,123.0
+Warangal,False,2026-09-24,75.7,4.5,0.0,LE,77.5,196.0
+Warangal,False,2026-09-25,7.9,5.4,0.0,E,85.4,202.0
+Warangal,False,2026-09-26,2.8,5.5,0.0,D,88.2,197.3
+Warangal,False,2026-09-27,0.0,2.7,0.0,NR,87.9,197.3
+Warangal,False,2026-09-28,0.0,5.1,0.0,NR,87.7,197.3
+Warangal,False,2026-09-29,0.0,2.8,0.0,LD,86.6,190.7
+Warangal,False,2026-09-30,0.0,8.1,0.0,NR,86.4,187.9
+Warangal,False,2026-10-01,0.0,4.8,0.0,NR,10.7,187.8
+Warangal,False,2026-10-02,0.0,4.9,0.0,NR,2.8,186.8
+Warangal,False,2026-10-03,0.1,3.7,0.0,LD,0.1,184.1
+Warangal,False,2026-10-04,0.2,1.8,0.0,LD,0.3,183.5
+Warangal,False,2026-10-05,0.0,2.0,0.0,NR,0.3,183.4
+Warangal,False,2026-10-06,0.0,4.0,0.0,NR,0.3,181.4
+Warangal,False,2026-10-07,0.0,3.6,0.0,NR,0.3,180.7
+Warangal,False,2026-10-08,0.1,3.2,0.0,LD,0.4,180.7
+Warangal,False,2026-10-09,0.0,2.2,0.0,NR,0.4,180.7
+Warangal,False,2026-10-10,0.0,1.6,0.0,LD,0.3,180.6
+Warangal,False,2026-10-11,0.0,2.7,0.0,NR,0.1,180.4
+Warangal,False,2026-10-12,0.0,3.2,0.0,NR,0.1,174.7
+Warangal,False,2026-10-13,0.0,2.3,0.0,NR,0.1,126.1
+Warangal,False,2026-10-14,0.0,4.9,0.0,NR,0.1,122.5
+Warangal,False,2026-10-15,0.0,1.0,0.0,NR,0.0,89.0
+Warangal,False,2026-10-16,0.0,2.6,0.0,NR,0.0,88.6
+Warangal,False,2026-10-17,0.0,3.9,0.0,NR,0.0,88.6
+Warangal,False,2026-10-18,1.0,4.3,0.0,LD,1.0,89.6
+Warangal,False,2026-10-19,0.0,4.9,0.0,NR,1.0,89.6
+Warangal,False,2026-10-20,0.0,4.7,0.0,NR,1.0,89.3
+Warangal,False,2026-10-21,0.0,1.2,0.0,NR,1.0,89.1
+Warangal,False,2026-10-22,0.0,2.0,0.0,NR,1.0,88.0
+Warangal,False,2026-10-23,0.0,2.3,0.0,NR,1.0,87.8
+Warangal,False,2026-10-24,0.0,3.7,0.0,NR,1.0,12.1
+Warangal,False,2026-10-25,0.1,1.4,0.0,LD,0.1,4.3
+Warangal,False,2026-10-26,0.0,1.1,0.0,NR,0.1,1.5
+Warangal,False,2026-10-27,0.4,0.9,0.0,D,0.5,1.9
+Warangal,False,2026-10-28,0.3,2.5,0.0,LD,0.8,2.2
+Warangal,False,2026-10-29,3.6,2.6,0.0,E,4.4,5.8
+Warangal,False,2026-10-30,0.0,1.6,0.0,NR,4.4,5.8
+Warangal,False,2026-11-01,0.0,2.1,0.0,NR,4.4,5.8
+Warangal,False,2026-11-02,8.8,3.0,0.0,LE,13.1,14.6
+Warangal,False,2026-11-03,0.2,3.7,0.0,LD,13.3,14.7
+Warangal,False,2026-11-04,2.3,1.6,0.0,E,15.2,16.8
+Warangal,False,2026-11-05,0.3,1.7,0.0,LD,15.2,17.1
+Warangal,False,2026-11-06,0.1,0.0,0.0,LE,11.7,17.2
+Warangal,False,2026-11-07,0.5,0.7,0.0,D,12.2,17.7
+Warangal,False,2026-11-08,0.0,0.4,0.0,NR,12.2,17.6
+Warangal,False,2026-11-09,0.0,0.4,0.0,NR,3.4,17.6
+Warangal,False,2026-11-10,0.0,0.2,0.0,NR,3.2,17.6
+Warangal,False,2026-11-11,0.0,0.3,0.0,NR,0.9,17.6
+Warangal,False,2026-11-12,0.0,0.2,0.0,NR,0.6,17.6
+Warangal,False,2026-11-13,0.0,0.4,0.0,NR,0.5,17.6
+Warangal,False,2026-11-14,0.0,0.5,0.0,NR,0.0,17.6
+Warangal,False,2026-11-15,0.0,1.4,0.0,NR,0.0,17.6
+Warangal,False,2026-11-16,0.0,0.3,0.0,NR,0.0,17.6
+Warangal,False,2026-11-17,0.0,0.7,0.0,NR,0.0,17.6
+Warangal,False,2026-11-18,0.0,1.3,0.0,NR,0.0,16.6
+Warangal,False,2026-11-19,0.0,0.7,0.0,NR,0.0,16.6
+Warangal,False,2026-11-20,0.0,0.7,0.0,NR,0.0,16.6
+Warangal,False,2026-11-21,0.0,0.4,0.0,NR,0.0,16.6
+Warangal,False,2026-11-22,0.0,0.2,0.0,NR,0.0,16.6
+Warangal,False,2026-11-23,0.0,0.1,0.0,NR,0.0,16.6
+Warangal,False,2026-11-24,0.0,0.4,0.0,NR,0.0,16.6
+Warangal,False,2026-11-25,0.0,0.0,0.0,NR,0.0,16.5
+Warangal,False,2026-11-26,0.0,0.1,0.0,NR,0.0,16.5
+Warangal,False,2026-11-27,0.1,0.3,0.0,LD,0.1,16.2
+Warangal,False,2026-11-28,0.0,0.4,0.0,NR,0.1,15.9
+Yadadri Bhuvanagiri,False,2026-08-19,3.7,2.8,0.0,E,3.7,3.7
+Yadadri Bhuvanagiri,False,2026-08-20,1.2,4.0,0.0,LD,4.9,4.9
+Yadadri Bhuvanagiri,False,2026-08-21,0.7,3.9,0.0,LD,5.6,5.6
+Yadadri Bhuvanagiri,False,2026-08-22,3.2,3.3,0.0,N,8.8,8.8
+Yadadri Bhuvanagiri,False,2026-08-23,2.1,4.3,0.0,D,10.9,10.9
+Yadadri Bhuvanagiri,False,2026-08-24,8.4,4.3,0.0,LE,19.3,19.3
+Yadadri Bhuvanagiri,False,2026-08-25,8.9,3.9,0.0,LE,28.2,28.2
+Yadadri Bhuvanagiri,False,2026-08-26,0.6,3.4,0.0,LD,25.1,28.8
+Yadadri Bhuvanagiri,False,2026-08-27,0.5,4.0,0.0,LD,24.4,29.3
+Yadadri Bhuvanagiri,False,2026-08-28,0.0,4.2,0.0,NR,23.7,29.3
+Yadadri Bhuvanagiri,False,2026-08-29,0.0,1.7,0.0,LD,20.5,29.3
+Yadadri Bhuvanagiri,False,2026-08-30,0.4,4.3,0.0,LD,18.8,29.7
+Yadadri Bhuvanagiri,False,2026-08-31,3.0,4.8,0.0,D,13.4,32.7
+Yadadri Bhuvanagiri,False,2026-09-01,0.0,1.6,0.0,LD,4.5,32.7
+Yadadri Bhuvanagiri,False,2026-09-02,4.1,4.5,0.0,N,8.0,36.8
+Yadadri Bhuvanagiri,False,2026-09-03,0.8,3.8,0.0,LD,8.3,37.6
+Yadadri Bhuvanagiri,False,2026-09-04,0.1,4.5,0.0,LD,8.4,37.7
+Yadadri Bhuvanagiri,False,2026-09-05,0.0,3.0,0.0,NR,8.4,37.7
+Yadadri Bhuvanagiri,False,2026-09-06,1.2,2.8,0.0,D,9.2,38.9
+Yadadri Bhuvanagiri,False,2026-09-07,16.2,4.9,0.0,LE,22.4,55.1
+Yadadri Bhuvanagiri,False,2026-09-08,5.3,3.1,0.0,LE,27.7,60.4
+Yadadri Bhuvanagiri,False,2026-09-09,0.0,4.1,0.0,NR,23.6,60.4
+Yadadri Bhuvanagiri,False,2026-09-10,0.0,3.1,0.0,LD,22.8,60.4
+Yadadri Bhuvanagiri,False,2026-09-11,1.5,4.6,0.0,LD,24.2,61.9
+Yadadri Bhuvanagiri,False,2026-09-12,0.2,5.6,0.0,LD,24.4,62.1
+Yadadri Bhuvanagiri,False,2026-09-13,57.5,3.6,0.0,LE,80.7,119.6
+Yadadri Bhuvanagiri,False,2026-09-14,8.1,4.5,0.0,LE,72.6,127.7
+Yadadri Bhuvanagiri,False,2026-09-15,3.7,7.4,0.0,D,71.0,131.4
+Yadadri Bhuvanagiri,False,2026-09-16,1.2,5.1,0.0,LD,72.2,132.6
+Yadadri Bhuvanagiri,False,2026-09-17,0.0,5.5,0.0,NR,72.2,132.6
+Yadadri Bhuvanagiri,False,2026-09-18,11.7,5.0,0.0,LE,82.4,140.6
+Yadadri Bhuvanagiri,False,2026-09-19,10.6,5.2,0.0,LE,92.8,150.0
+Yadadri Bhuvanagiri,False,2026-09-20,3.3,6.6,0.0,D,38.6,152.6
+Yadadri Bhuvanagiri,False,2026-09-21,1.7,7.8,0.0,LD,32.2,151.1
+Yadadri Bhuvanagiri,False,2026-09-22,0.0,5.4,0.0,LD,28.5,149.0
+Yadadri Bhuvanagiri,False,2026-09-23,1.0,8.8,0.0,LD,28.3,141.6
+Yadadri Bhuvanagiri,False,2026-09-24,27.4,3.9,0.0,LE,55.7,160.1
+Yadadri Bhuvanagiri,False,2026-09-25,5.3,4.9,0.0,N,49.3,164.8
+Yadadri Bhuvanagiri,False,2026-09-26,0.0,2.7,0.0,NR,38.7,164.3
+Yadadri Bhuvanagiri,False,2026-09-27,0.0,3.3,0.0,LD,35.4,164.3
+Yadadri Bhuvanagiri,False,2026-09-28,0.0,3.2,0.0,NR,33.7,164.3
+Yadadri Bhuvanagiri,False,2026-09-29,0.0,3.5,0.0,NR,33.7,163.9
+Yadadri Bhuvanagiri,False,2026-09-30,0.0,7.1,0.0,NR,32.7,160.9
+Yadadri Bhuvanagiri,False,2026-10-01,0.0,4.3,0.0,NR,5.3,160.9
+Yadadri Bhuvanagiri,False,2026-10-02,0.0,7.0,0.0,NR,0.0,156.8
+Yadadri Bhuvanagiri,False,2026-10-03,0.0,7.3,0.0,NR,0.0,156.0
+Yadadri Bhuvanagiri,False,2026-10-04,0.0,3.6,0.0,NR,0.0,155.9
+Yadadri Bhuvanagiri,False,2026-10-05,0.0,3.6,0.0,NR,0.0,155.9
+Yadadri Bhuvanagiri,False,2026-10-06,0.0,7.9,0.0,NR,0.0,154.7
+Yadadri Bhuvanagiri,False,2026-10-07,0.0,3.1,0.0,NR,0.0,138.5
+Yadadri Bhuvanagiri,False,2026-10-08,0.0,3.6,0.0,NR,0.0,133.2
+Yadadri Bhuvanagiri,False,2026-10-09,0.0,3.0,0.0,NR,0.0,133.2
+Yadadri Bhuvanagiri,False,2026-10-10,0.0,4.7,0.0,NR,0.0,133.2
+Yadadri Bhuvanagiri,False,2026-10-11,0.0,4.3,0.0,NR,0.0,131.7
+Yadadri Bhuvanagiri,False,2026-10-12,0.0,4.2,0.0,NR,0.0,131.5
+Yadadri Bhuvanagiri,False,2026-10-13,0.0,2.7,0.0,NR,0.0,74.0
+Yadadri Bhuvanagiri,False,2026-10-14,0.0,5.0,0.0,NR,0.0,65.9
+Yadadri Bhuvanagiri,False,2026-10-15,0.0,3.8,0.0,NR,0.0,62.2
+Yadadri Bhuvanagiri,False,2026-10-16,0.0,3.9,0.0,NR,0.0,61.0
+Yadadri Bhuvanagiri,False,2026-10-17,0.0,3.5,0.0,NR,0.0,61.0
+Yadadri Bhuvanagiri,False,2026-10-18,7.9,2.5,0.0,LE,7.9,57.2
+Yadadri Bhuvanagiri,False,2026-10-19,0.0,2.2,0.0,NR,7.9,46.6
+Yadadri Bhuvanagiri,False,2026-10-20,0.0,2.8,0.0,NR,7.9,43.3
+Yadadri Bhuvanagiri,False,2026-10-21,0.0,1.6,0.0,NR,7.9,41.6
+Yadadri Bhuvanagiri,False,2026-10-22,0.1,3.8,0.0,LD,8.0,41.7
+Yadadri Bhuvanagiri,False,2026-10-23,0.0,4.0,0.0,LD,8.0,40.7
+Yadadri Bhuvanagiri,False,2026-10-24,0.0,4.9,0.0,NR,8.0,13.3
+Yadadri Bhuvanagiri,False,2026-10-25,0.0,3.4,0.0,NR,0.1,8.0
+Yadadri Bhuvanagiri,False,2026-10-26,0.0,4.5,0.0,NR,0.1,8.0
+Yadadri Bhuvanagiri,False,2026-10-27,0.0,2.3,0.0,NR,0.1,8.0
+Yadadri Bhuvanagiri,False,2026-10-28,0.1,1.6,0.0,LD,0.2,8.1
+Yadadri Bhuvanagiri,False,2026-10-29,0.5,5.4,0.0,LD,0.6,8.6
+Yadadri Bhuvanagiri,False,2026-10-30,0.0,3.1,0.0,NR,0.6,8.6
+Yadadri Bhuvanagiri,False,2026-11-01,1.0,2.2,0.0,D,1.6,9.6
+Yadadri Bhuvanagiri,False,2026-11-02,0.1,2.6,0.0,LD,1.7,9.7
+Yadadri Bhuvanagiri,False,2026-11-03,0.2,2.4,0.0,LD,1.9,9.9
+Yadadri Bhuvanagiri,False,2026-11-04,0.2,5.2,0.0,LD,2.1,10.1
+Yadadri Bhuvanagiri,False,2026-11-05,0.0,2.0,0.0,LD,2.0,10.1
+Yadadri Bhuvanagiri,False,2026-11-06,0.0,1.6,0.0,NR,1.5,10.1
+Yadadri Bhuvanagiri,False,2026-11-07,6.8,1.0,0.0,LE,8.3,16.9
+Yadadri Bhuvanagiri,False,2026-11-08,0.5,2.4,0.0,LD,7.8,17.4
+Yadadri Bhuvanagiri,False,2026-11-09,0.0,0.8,0.0,NR,7.7,17.4
+Yadadri Bhuvanagiri,False,2026-11-10,0.0,1.4,0.0,LD,7.5,17.4
+Yadadri Bhuvanagiri,False,2026-11-11,0.0,0.0,0.0,NR,7.3,17.4
+Yadadri Bhuvanagiri,False,2026-11-12,0.0,0.7,0.0,LD,7.3,17.4
+Yadadri Bhuvanagiri,False,2026-11-13,0.0,1.8,0.0,NR,7.3,17.4
+Yadadri Bhuvanagiri,False,2026-11-14,0.0,0.5,0.0,NR,0.5,17.4
+Yadadri Bhuvanagiri,False,2026-11-15,0.0,0.3,0.0,NR,0.0,17.4
+Yadadri Bhuvanagiri,False,2026-11-16,0.0,0.9,0.0,NR,0.0,17.4
+Yadadri Bhuvanagiri,False,2026-11-17,0.0,0.9,0.0,LD,0.0,17.4
+Yadadri Bhuvanagiri,False,2026-11-18,0.0,1.3,0.0,NR,0.0,9.5
+Yadadri Bhuvanagiri,False,2026-11-19,0.0,0.3,0.0,NR,0.0,9.5
+Yadadri Bhuvanagiri,False,2026-11-20,0.0,0.2,0.0,NR,0.0,9.5
+Yadadri Bhuvanagiri,False,2026-11-21,0.0,0.2,0.0,NR,0.0,9.5
+Yadadri Bhuvanagiri,False,2026-11-22,0.0,0.5,0.0,NR,0.0,9.4
+Yadadri Bhuvanagiri,False,2026-11-23,0.0,0.4,0.0,NR,0.0,9.4
+Yadadri Bhuvanagiri,False,2026-11-24,0.0,0.1,0.0,NR,0.0,9.4
+Yadadri Bhuvanagiri,False,2026-11-25,0.6,0.1,0.0,LE,0.6,10.0
+Yadadri Bhuvanagiri,False,2026-11-26,0.2,0.6,0.0,LD,0.8,10.2
+Yadadri Bhuvanagiri,False,2026-11-27,28.1,0.6,0.0,LE,28.9,38.3
+Yadadri Bhuvanagiri,False,2026-11-28,0.0,0.9,0.0,LD,28.9,38.2

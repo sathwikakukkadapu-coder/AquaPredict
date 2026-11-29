@@ -1,0 +1,72 @@
+{
+  "rainfall-daily-imd": {
+    "success": true,
+    "title": "Rainfall Daily IMD",
+    "resources": [
+      {
+        "name": "Rainfall DistrictWise Daily IMD",
+        "format": "CSV",
+        "url": "https://nwdp.nwic.gov.in/dataset/9380580f-9bf0-4708-9773-0cea3cbc595a/resource/8752174f-1d17-4aaf-8058-2eb396f50157/download/rainfall_districtwise_daily_imd.csv",
+        "id": "8752174f-1d17-4aaf-8058-2eb396f50157"
+      },
+      {
+        "name": "Rainfall StateWise Daily IMD",
+        "format": "CSV",
+        "url": "https://nwdp.nwic.gov.in/dataset/9380580f-9bf0-4708-9773-0cea3cbc595a/resource/acd3023c-df96-4af8-8815-a7393cb80839/download/rainfall_statewise_daily_imd.csv",
+        "id": "acd3023c-df96-4af8-8815-a7393cb80839"
+      }
+    ]
+  },
+  "ground-water-level-manual-quarterly-telangana-gw-department": {
+    "success": true,
+    "title": "Ground Water Level (Manual - Quarterly), Telangana GW Department",
+    "resources": [
+      {
+        "name": "Ground Water Level Manual Quarterly Telangana GW (1991-2020)",
+        "format": "CSV",
+        "url": "https://nwdp.nwic.gov.in/dataset/10cce234-b474-4870-aa37-42169296442b/resource/b6df164e-e86c-43a1-837f-bd94f846b694/download/gwl_manual_quarterly_telangana-gw_ts_1991_2020.csv",
+        "id": "b6df164e-e86c-43a1-837f-bd94f846b694"
+      },
+      {
+        "name": "Ground Water Level Telangana_GW Telangana (2021 - 2025) Manual Quarterly",
+        "format": "CSV",
+        "url": "https://nwdp.nwic.gov.in/dataset/10cce234-b474-4870-aa37-42169296442b/resource/1290f7be-81f7-4d21-88f6-c608c8800b57/download/gwl_manual_quarterly_telangana_gw_ts_2021_2025.csv",
+        "id": "1290f7be-81f7-4d21-88f6-c608c8800b57"
+      },
+      {
+        "name": "Ground Water Level Telangana_GW Telangana (2026 - 2030) Manual Quarterly",
+        "format": "CSV",
+        "url": "https://nwdp.nwic.gov.in/dataset/10cce234-b474-4870-aa37-42169296442b/resource/11dfacb3-a801-4257-aa05-b0d79c669764/download/gwl_manual_quarterly_telangana_gw_ts_2026_2030.csv",
+        "id": "11dfacb3-a801-4257-aa05-b0d79c669764"
+      }
+    ]
+  },
+  "district-boundary": {
+    "success": true,
+    "title": "District Boundary",
+    "resources": [
+      {
+        "name": "District NWIC",
+        "format": "KML",
+        "url": "https://nwdp.nwic.gov.in/dataset/6c1af675-1dec-4927-882c-c1ba9d73f76b/resource/3c992b18-6548-4b3a-a6bb-e0720d0cf696/download/district_nwic.kmz",
+        "id": "3c992b18-6548-4b3a-a6bb-e0720d0cf696"
+      },
+      {
+        "name": "District NWIC",
+        "format": "GeoJSON",
+        "url": "https://nwdp.nwic.gov.in/dataset/6c1af675-1dec-4927-882c-c1ba9d73f76b/resource/8d9aa2e9-9806-4f26-a4ac-48ba21e9b96d/download/district_nwic_geojson.zip",
+        "id": "8d9aa2e9-9806-4f26-a4ac-48ba21e9b96d"
+      },
+      {
+        "name": "District NWIC",
+        "format": "SHP",
+        "url": "https://nwdp.nwic.gov.in/dataset/6c1af675-1dec-4927-882c-c1ba9d73f76b/resource/afc566a0-b3ff-4562-af8d-4f0a908670f7/download/district_nwic_shp.zip",
+        "id": "afc566a0-b3ff-4562-af8d-4f0a908670f7"
+      }
+    ]
+  },
+  "reservoir-storage": {
+    "success": false,
+    "status_code": 404
+  }
+}

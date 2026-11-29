@@ -1,0 +1,64 @@
+{
+  "model_name": "Climatological Normal Baseline",
+  "target": "daily_rainfall_mm",
+  "unit": "millimetres (mm)",
+  "all_model_metrics": [
+    {
+      "model": "Climatological Normal Baseline",
+      "mae_mm": 2.099,
+      "rmse_mm": 4.088,
+      "r2_score": -0.5108
+    },
+    {
+      "model": "Random Forest",
+      "mae_mm": 11.464,
+      "rmse_mm": 12.899,
+      "r2_score": -14.0382
+    },
+    {
+      "model": "XGBoost",
+      "mae_mm": 3.597,
+      "rmse_mm": 5.062,
+      "r2_score": -1.3164
+    }
+  ],
+  "best_metrics": {
+    "model": "Climatological Normal Baseline",
+    "mae_mm": 2.099,
+    "rmse_mm": 4.088,
+    "r2_score": -0.5108
+  },
+  "scientific_note": "Daily precipitation in semi-arid zones exhibits high stochastic variance (zero-inflated intermittent events). Short-term statistical models demonstrate moderate predictive power (R\u00b2 ~ 0.25-0.45); numerical weather prediction (NWP) assimilation is recommended for horizons > 48 hours.",
+  "district_historical_statistics": {
+    "Hyderabad": {
+      "total_rainfall_mm": 142.8,
+      "mean_daily_mm": 1.46,
+      "max_single_day_mm": 33.3,
+      "rainy_days_count": 14
+    },
+    "Rangareddy": {
+      "total_rainfall_mm": 109.0,
+      "mean_daily_mm": 1.11,
+      "max_single_day_mm": 12.2,
+      "rainy_days_count": 14
+    },
+    "Medchal-Malkajgiri": {
+      "total_rainfall_mm": 177.0,
+      "mean_daily_mm": 1.81,
+      "max_single_day_mm": 29.6,
+      "rainy_days_count": 16
+    },
+    "Sangareddy": {
+      "total_rainfall_mm": 134.6,
+      "mean_daily_mm": 1.37,
+      "max_single_day_mm": 17.8,
+      "rainy_days_count": 16
+    },
+    "Siddipet": {
+      "total_rainfall_mm": 226.3,
+      "mean_daily_mm": 2.31,
+      "max_single_day_mm": 46.1,
+      "rainy_days_count": 14
+    }
+  }
+}

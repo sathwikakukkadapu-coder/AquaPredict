@@ -1,0 +1,106 @@
+[
+  {
+    "res_name": "Nagarjunsagar Tail Pond",
+    "river": "Halia",
+    "basin": "Krishna",
+    "PIC": "AP168HH0183",
+    "dm_name": "Nagarjuna Sagar Tail Pond",
+    "area": 793.892237862
+  },
+  {
+    "res_name": "Srisailam Dam",
+    "river": "Ballammachelva Kalva",
+    "basin": "Krishna",
+    "PIC": "AP01VH0059",
+    "dm_name": "Srisailam Project (N.S.R.S.P)",
+    "area": 48554.2003983
+  },
+  {
+    "res_name": "Bazarthathnur Project",
+    "river": "Kaddam",
+    "basin": "Godavari",
+    "PIC": "TL47LH0081",
+    "dm_name": "Bazarthathnur Project",
+    "area": 218.186740056
+  },
+  {
+    "res_name": "Upper Manair Dam",
+    "river": "Kodil",
+    "basin": "Godavari",
+    "PIC": "TL47HH0034",
+    "dm_name": "Upper Manair",
+    "area": 1228.53656387
+  },
+  {
+    "res_name": "Nizamsagar",
+    "river": "Manjra",
+    "basin": "Godavari",
+    "PIC": "TL47HH0028",
+    "dm_name": "Nizam Sagar",
+    "area": 13134.9287242
+  },
+  {
+    "res_name": "Sri Ramsagar Reservoir",
+    "river": "Godavari",
+    "basin": "Godavari",
+    "PIC": "TL47HH0059",
+    "dm_name": "Sriram Sagar Project (SRSP)",
+    "area": 32764.9541293
+  },
+  {
+    "res_name": "Kaddam Reserevoir",
+    "river": "Balli Vagu",
+    "basin": "Godavari",
+    "PIC": "TL47HH0039",
+    "dm_name": "Kaddem Project (K.N.R.Project)",
+    "area": 2109.39763601
+  },
+  {
+    "res_name": "Singur Dam",
+    "river": "Dabba Vagu",
+    "basin": "Godavari",
+    "PIC": "TL47HH0176",
+    "dm_name": "Singur",
+    "area": 14848.4458731
+  },
+  {
+    "res_name": "Nagarjuna Sagar Dam",
+    "river": "Chennavaram Vagu",
+    "basin": "Krishna",
+    "PIC": "TL47VH0057",
+    "dm_name": "Nagarjuna Sagar Project",
+    "area": 25347.0331337
+  },
+  {
+    "res_name": "Osman Sagar",
+    "river": "Musi",
+    "basin": "Krishna",
+    "PIC": "TL47HH0018",
+    "dm_name": "Osman Sagar",
+    "area": 1648.59632654
+  },
+  {
+    "res_name": "Himayatsagar",
+    "river": "Esi",
+    "basin": "Krishna",
+    "PIC": "TL47HH0023",
+    "dm_name": "Himayatsagar",
+    "area": 1450.3708781
+  },
+  {
+    "res_name": "Lower Manneru Dam",
+    "river": "Manair",
+    "basin": "Godavari",
+    "PIC": "TL47HH0065",
+    "dm_name": "Lower Manair Dam",
+    "area": 7635.05502636
+  },
+  {
+    "res_name": "Mid-Maniar Reservoir",
+    "river": "Maner",
+    "basin": "Godavari",
+    "PIC": "TL47HH0168",
+    "dm_name": "Mid Manair Project",
+    "area": 2812.64158261
+  }
+]

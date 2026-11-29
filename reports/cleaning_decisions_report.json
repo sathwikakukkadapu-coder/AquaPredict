@@ -1,0 +1,67 @@
+[
+  {
+    "module": "Boundaries",
+    "decision": "Filtered 33 Telangana district features from 733 national polygons",
+    "records_affected": 33
+  },
+  {
+    "module": "Boundaries",
+    "decision": "All 33 Telangana boundary geometries are topologically valid",
+    "records_affected": 0
+  },
+  {
+    "module": "Boundaries",
+    "decision": "Exported 33 cleaned districts to AquaPredict/data/processed\\telangana_districts.geojson",
+    "records_affected": 33
+  },
+  {
+    "module": "Rainfall",
+    "decision": "Filtered 3333 Telangana daily records from 73471 national records",
+    "records_affected": 3333
+  },
+  {
+    "module": "Rainfall",
+    "decision": "Exported 3333 cleaned rainfall records to AquaPredict/data/processed\\rainfall_cleaned.csv",
+    "records_affected": 3333
+  },
+  {
+    "module": "Groundwater",
+    "decision": "Ingested 153621 historical records and 888 recent records",
+    "records_affected": 154509
+  },
+  {
+    "module": "Groundwater",
+    "decision": "Combined into 154509 raw records",
+    "records_affected": 154509
+  },
+  {
+    "module": "Groundwater",
+    "decision": "Flagged 874 records with coordinates outside Telangana",
+    "records_affected": 874
+  },
+  {
+    "module": "Groundwater",
+    "decision": "Spatially joined 153635 wells with official polygons",
+    "records_affected": 153635
+  },
+  {
+    "module": "Groundwater",
+    "decision": "Exported 153635 cleaned groundwater records to AquaPredict/data/processed\\groundwater_cleaned.csv",
+    "records_affected": 153635
+  },
+  {
+    "module": "Reservoir",
+    "decision": "Removed 57 duplicate reservoir observations",
+    "records_affected": 57
+  },
+  {
+    "module": "Reservoir",
+    "decision": "Exported 98823 cleaned reservoir records to AquaPredict/data/processed\\reservoir_cleaned.csv",
+    "records_affected": 98823
+  },
+  {
+    "module": "Feature Engineering",
+    "decision": "Exported 1749 district-quarter features to AquaPredict/data/processed\\groundwater_features.csv",
+    "records_affected": 1749
+  }
+]

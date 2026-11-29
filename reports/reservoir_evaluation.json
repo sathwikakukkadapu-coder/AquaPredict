@@ -1,0 +1,68 @@
+{
+  "model_name": "Random Forest",
+  "target": "storage_mcm",
+  "unit": "Million Cubic Metres (MCM)",
+  "training_period": "2006 to 2020",
+  "testing_period": "2021 to 2025",
+  "all_model_metrics": [
+    {
+      "model": "Persistence Baseline",
+      "mae_mcm": 3.48,
+      "rmse_mcm": 41.869,
+      "r2_score": 0.9974,
+      "mape_percent": 2.03
+    },
+    {
+      "model": "Linear Regression",
+      "mae_mcm": 20.594,
+      "rmse_mcm": 98.43,
+      "r2_score": 0.9856,
+      "mape_percent": 72.02
+    },
+    {
+      "model": "Random Forest",
+      "mae_mcm": 3.572,
+      "rmse_mcm": 41.205,
+      "r2_score": 0.9975,
+      "mape_percent": 2.6
+    },
+    {
+      "model": "XGBoost",
+      "mae_mcm": 7.698,
+      "rmse_mcm": 51.258,
+      "r2_score": 0.9961,
+      "mape_percent": 9.04
+    }
+  ],
+  "best_metrics": {
+    "model": "Random Forest",
+    "mae_mcm": 3.572,
+    "rmse_mcm": 41.205,
+    "r2_score": 0.9975,
+    "mape_percent": 2.6
+  },
+  "feature_names": [
+    "lag_1d_storage",
+    "lag_7d_storage",
+    "lag_30d_storage",
+    "rolling_mean_7d",
+    "rolling_mean_30d",
+    "month",
+    "day_of_year",
+    "st_BAHUDA",
+    "st_BHAIRAVANITIPPA PROJECT",
+    "st_CHENNARAJASWAMY GUDI",
+    "st_KALANGI",
+    "st_KALYANI DAM",
+    "st_KRISHNAPURAM.",
+    "st_MALLI MADUGU.",
+    "st_MID PENNAR",
+    "st_PEDDERU",
+    "st_PENNAR KUMUDVATHY",
+    "st_SRI SAILAM PROJECT",
+    "st_SUNKESULA",
+    "st_UPPER PENNAR PROJECT",
+    "st_YOGIVEMANA RESERVOIR PROJECT",
+    "st_Zurreru Reservoir"
+  ]
+}

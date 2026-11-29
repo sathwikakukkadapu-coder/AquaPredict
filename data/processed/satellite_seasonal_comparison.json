@@ -1,0 +1,138 @@
+{
+  "satellite_platform": "Sentinel-2 & High-Resolution Multi-Temporal Optical Satellite Network",
+  "monitoring_agency": "NRSC / ISRO & National Water Informatics Centre",
+  "spatial_resolution": "10m (Sentinel-2 MSI)",
+  "study_target": "5 Study Districts of Telangana",
+  "epochs_timeline": [
+    {
+      "epoch_key": "apr20",
+      "label": "April 2020",
+      "year": 2020,
+      "season": "Pre-Monsoon (Dry)",
+      "active_water_bodies": 6,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 18.2,
+      "water_spread_area_ha": 27.93,
+      "water_spread_area_sq_km": 0.28
+    },
+    {
+      "epoch_key": "nov20",
+      "label": "November 2020",
+      "year": 2020,
+      "season": "Post-Monsoon (Recharge)",
+      "active_water_bodies": 2,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 6.1,
+      "water_spread_area_ha": 5.94,
+      "water_spread_area_sq_km": 0.06
+    },
+    {
+      "epoch_key": "apr21",
+      "label": "April 2021",
+      "year": 2021,
+      "season": "Pre-Monsoon (Dry)",
+      "active_water_bodies": 3,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 9.1,
+      "water_spread_area_ha": 9.52,
+      "water_spread_area_sq_km": 0.1
+    },
+    {
+      "epoch_key": "nov21",
+      "label": "November 2021",
+      "year": 2021,
+      "season": "Post-Monsoon (Recharge)",
+      "active_water_bodies": 1,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 3.0,
+      "water_spread_area_ha": 2.89,
+      "water_spread_area_sq_km": 0.03
+    },
+    {
+      "epoch_key": "apr22",
+      "label": "April 2022",
+      "year": 2022,
+      "season": "Pre-Monsoon (Dry)",
+      "active_water_bodies": 1,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 3.0,
+      "water_spread_area_ha": 14.6,
+      "water_spread_area_sq_km": 0.15
+    },
+    {
+      "epoch_key": "nov22",
+      "label": "November 2022",
+      "year": 2022,
+      "season": "Post-Monsoon (Recharge)",
+      "active_water_bodies": 1,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 3.0,
+      "water_spread_area_ha": 2.55,
+      "water_spread_area_sq_km": 0.03
+    },
+    {
+      "epoch_key": "apr23",
+      "label": "April 2023",
+      "year": 2023,
+      "season": "Pre-Monsoon (Dry)",
+      "active_water_bodies": 0,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 0.0,
+      "water_spread_area_ha": 0.0,
+      "water_spread_area_sq_km": 0.0
+    },
+    {
+      "epoch_key": "nov23",
+      "label": "November 2023",
+      "year": 2023,
+      "season": "Post-Monsoon (Recharge)",
+      "active_water_bodies": 2,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 6.1,
+      "water_spread_area_ha": 6.63,
+      "water_spread_area_sq_km": 0.07
+    },
+    {
+      "epoch_key": "apr24",
+      "label": "April 2024",
+      "year": 2024,
+      "season": "Pre-Monsoon (Dry)",
+      "active_water_bodies": 3,
+      "total_water_bodies": 33,
+      "inundated_fraction_pct": 9.1,
+      "water_spread_area_ha": 21.24,
+      "water_spread_area_sq_km": 0.21
+    }
+  ],
+  "district_seasonal_comparison": {
+    "Hyderabad": {
+      "total_monitored_bodies": 33,
+      "pre_monsoon_dry_ha": 0.0,
+      "post_monsoon_wet_ha": 6.63,
+      "seasonal_expansion_ha": 6.63,
+      "seasonal_expansion_pct": 0.0
+    }
+  },
+  "sentinel2_pair_audit": {
+    "target": "Himayat Sagar & Osman Sagar",
+    "mgrs_tile": "44QKE",
+    "spectral_bands": [
+      "B03 (Green, 560nm)",
+      "B08 (NIR, 842nm)"
+    ],
+    "pre_monsoon": {
+      "date": "2023-05-03",
+      "cloud_cover": 0.0,
+      "ndwi_mean": 0.42,
+      "estimated_extent_ha": 1285.4
+    },
+    "post_monsoon": {
+      "date": "2023-12-09",
+      "cloud_cover": 1.2,
+      "ndwi_mean": 0.58,
+      "estimated_extent_ha": 1540.8
+    },
+    "net_expansion_ha": 255.4,
+    "net_expansion_pct": 19.87
+  }
+}
