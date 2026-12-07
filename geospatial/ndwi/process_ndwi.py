@@ -128,7 +128,7 @@ def process_satellite_water_spread():
     # Export cleaned satellite water extent GeoJSON for map display
     # Keep key attributes and geometry
     export_cols = ["uuid", "district_clean", "waterbody_name", "river", "gis_area", "apr23", "nov23", "apr24", "geometry"]
-    clean_study_gdf = study_gdf[export_cols].rename(columns={"district_clean": "district"})
+    clean_study_gdf = study_gdf[export_cols].rename(columns={"district_clean": "district"}).to_crs("EPSG:4326")
     out_geojson = os.path.join(PROCESSED_DIR, "satellite_water_extent.geojson")
     clean_study_gdf.to_file(out_geojson, driver="GeoJSON")
     print(f"Exported satellite water extent GeoJSON to {out_geojson}")

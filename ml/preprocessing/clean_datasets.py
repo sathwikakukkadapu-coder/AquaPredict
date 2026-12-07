@@ -172,6 +172,9 @@ def process_boundaries():
     cols_to_keep = ["district_canonical", "is_study_district", "area_sq_km", "geometry"]
     clean_gdf = ts_gdf[cols_to_keep].rename(columns={"district_canonical": "district"})
     
+    # Reproject to WGS84 (EPSG:4326) for RFC 7946 GeoJSON / Leaflet compatibility
+    clean_gdf = clean_gdf.to_crs("EPSG:4326")
+
     # Export cleaned GeoJSON
     out_path = os.path.join(PROCESSED_DIR, "telangana_districts.geojson")
     clean_gdf.to_file(out_path, driver="GeoJSON")
